@@ -126,6 +126,51 @@
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/audio-cpp/TalkingHead-GGUF",
       "publishedAt": "2026-11-29T00:11:05Z"
+    },
+    {
+      "id": "15",
+      "title": "오디오.cpp용 로컬 노래 합성·보컬 변환 GGUF 'SoulX-Singer' 공개",
+      "summary": "[Audio] 11월 16일 공개된 SoulX-Singer-GGUF는 Apache-2.0 라이선스로 노래 합성(SVS)·노래 음색 변환(SVC)을 audio.cpp용으로 양자화한 패키지다. 모델 카드 기준 24kHz 모노로 중국어·영어·광둥어를 지원하며 오프라인(비실시간) 추론만 제공한다. cocy.io에서 쓸모: 서버 호출 없이 로컬에서 캐릭터 보컬·노래 트랙을 만드는 파이프라인 후보로 검증할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/audio-cpp/SoulX-Singer-GGUF",
+      "publishedAt": "2026-11-16T04:35:38Z"
+    },
+    {
+      "id": "16",
+      "title": "64x64 픽셀아트 전용 text-to-image 모델 'RD Flow 64' 공개",
+      "summary": "[Image] 11월 24일 공개된 RD Flow 64는 2.71억 파라미터로 64×64 픽셀 그리드에 직접 스프라이트·장면을 그리는 모델이다. Retro Diffusion 자체 라이선스(license:other)로, 모델 자체는 비상업 용도로만 쓸 수 있지만 라이선스 문서에 생성된 출력물은 게임 등 상업 제품 자산으로 포함해 판매까지 가능하다고 명시돼 있다. cocy.io에서 쓸모: 서비스에서 실시간 호출은 라이선스상 금지되지만, 오프라인에서 픽셀아트 에셋을 미리 뽑아 게임에 넣는 용도로는 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Retro-Diffusion/rd-flow-64",
+      "publishedAt": "2026-11-24T17:01:07Z"
+    },
+    {
+      "id": "17",
+      "title": "8.2M 파라미터 온디바이스 TTS 'tiny-ava v2' 공개",
+      "summary": "[Edge] 11월 23일 공개되고 11월 26일 v2로 갱신된 tiny-ava는 CC BY 4.0 라이선스의 페르시아어·영어 TTS다. 모델 카드 기준 8.2M 파라미터(ONNX 34.4MB)이며 1코어 CPU에서 실시간의 34.1배 속도로 동작한다. 브라우저·Android 완전 오프라인 실행 예제를 제공한다. cocy.io에서 쓸모: 저전력 온디바이스 TTS 아키텍처(tiny-voca 계열) 레퍼런스로, 설치형 앱의 가벼운 음성 기능 설계에 참고할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/mehdi-hf/tiny-ava",
+      "publishedAt": "2026-11-23T05:26:32Z"
+    },
+    {
+      "id": "18",
+      "title": "646개 언어 태그의 제로샷 보이스클로닝 모델 'OmniVoice' 최근 업데이트",
+      "summary": "[Tool] k2-fsa의 OmniVoice는 Qwen3-0.6B 기반 제로샷 보이스클로닝·보이스디자인 TTS로, 11월 20일 갱신 기준 모델 카드에 646개 언어 태그가 달려 있고 좋아요 1,762개를 받았다. 리포지토리 루트에 라이선스 표기가 없어 라이선스 미확인이다. cocy.io에서 쓸모: 다국어 더빙 실험에 흥미롭지만, 상업 적용 전 라이선스를 직접 문의해 확인해야 한다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/k2-fsa/OmniVoice",
+      "publishedAt": "2026-11-20T08:11:48Z"
+    },
+    {
+      "id": "19",
+      "title": "Android NPU에서 돌아가는 온디바이스 비디오생성 LTX-Video LiteRT 실험판 공개",
+      "summary": "[Video] 11월 28일 공개된 LTX-Video-2B-0.9.8-distilled LiteRT 빌드는 Lightricks LTX-Video를 구글 텐서(G3~G6)·미디어텍 디멘시티 NPU에서 돌리도록 변환한 실험(test) 패키지다. 모델 카드 기준 512×320 해상도로 약 1초(25프레임)·4초(97프레임) 클립을 생성한다. 라이선스(LTXV Open Weights License)는 연매출 1,000만 달러 미만 사업자에게 무료 상업 이용을 허용한다. cocy.io에서 쓸모: 모바일 앱 내 온디바이스 비디오 생성 가능성을 가늠하는 참고 사례로 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/timmyboy26/LTX-Video-2B-0.9.8-distilled-LiteRT-NPU",
+      "publishedAt": "2026-11-28T13:48:32Z"
     }
   ]
 }
