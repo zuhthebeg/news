@@ -2029,6 +2029,45 @@
         "agent-skill"
       ],
       "addedAt": "2026-11-28"
+    },
+    {
+      "title": "riffsheet",
+      "description": "짧은 영상을 로컬에서 샷 단위로 분석해 리프시트를 작성하는 SKILL.md 기반 스킬.\n편집 리듬과 장면 구조를 빠르게 검토해 영상 제작 피드백에 활용할 수 있다.",
+      "icon": "🎬",
+      "category": "media",
+      "url": "https://clawhub.com/riffkit/riffsheet",
+      "tags": [
+        "video-analysis",
+        "shot-breakdown",
+        "local"
+      ],
+      "addedAt": "2026-11-29"
+    },
+    {
+      "title": "deslop-writing",
+      "description": "AI 특유의 상투적 표현을 걷어내고 평이한 사람 문장으로 고치는 SKILL.md 기반 글쓰기 스킬.\n게시물·문서 초안의 과장과 반복을 정리하는 후처리 단계에 적합하다.",
+      "icon": "✍️",
+      "category": "productivity",
+      "url": "https://clawhub.com/jasonericsiegel/deslop-writing",
+      "tags": [
+        "writing",
+        "humanize",
+        "editing"
+      ],
+      "addedAt": "2026-11-29"
+    },
+    {
+      "title": "AgentBus",
+      "description": "여러 에이전트가 공유 폴더를 통해 작업을 배정·수령·회신하고 이력을 남기는 SKILL.md 기반 작업 버스.\n특정 제품에 묶이지 않아 로컬 멀티에이전트 협업 흐름을 단순하게 연결한다.",
+      "icon": "🚌",
+      "category": "dev",
+      "url": "https://clawhub.com/lisong2003-lgtm/agentbus",
+      "tags": [
+        "multi-agent",
+        "task-bus",
+        "coordination"
+      ],
+      "addedAt": "2026-11-29"
     }
   ]
 }

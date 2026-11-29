@@ -81,6 +81,51 @@
       "source": "지디넷코리아",
       "sourceUrl": "https://zdnet.co.kr/view?no=20261118174441",
       "publishedAt": "2026-11-18T17:44:00+09:00"
+    },
+    {
+      "id": "10",
+      "title": "MOSS 이미지 생성을 4스텝으로 줄이는 증류 LoRA 공개",
+      "summary": "[Image] MOSS-Image SFT용 4스텝 증류 LoRA가 11월 19일 공개됐다. Apache-2.0 라이선스이며, 공식 모델 카드 기준 CFG 없이 4회 호출로 동작하고 diffusers용 가중치와 ComfyUI용 가중치·워크플로를 함께 제공한다. cocy.io에서 쓸모: 로컬 이미지 에셋 생성의 반복 시간을 줄이는 대체 파이프라인으로 시험할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA",
+      "publishedAt": "2026-11-19T08:45:40Z"
+    },
+    {
+      "id": "11",
+      "title": "14.8MB 온디바이스 TTS 'kale-tts-1-nano' 공개",
+      "summary": "[Edge] 11월 16일 공개된 kale-tts-1-nano는 Apache-2.0의 750만 파라미터 영어 TTS 모델로, CPU용 INT8 ONNX 파일은 14.8MB이며 브라우저 WebGPU·WASM과 Android·Python·Node.js 실행 예제를 제공한다. 모델 카드는 현재 초안 상태라고 명시돼 있다. cocy.io에서 쓸모: 설치형 앱이나 웹게임에서 서버 호출 없는 가벼운 영어 내레이션 후보로 검증할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/KaleComputer/kale-tts-1-nano",
+      "publishedAt": "2026-11-16T10:10:18Z"
+    },
+    {
+      "id": "12",
+      "title": "4B 실시간 양방향 음성 모델 'Sophon-Realtime-4B-Flash' 공개",
+      "summary": "[Audio] 11월 16일 공개된 Sophon-Realtime-4B-Flash는 Apache-2.0의 중·영 양방향 음성 대화 모델이다. 공식 카드 기준 한 장의 24GB GPU에서 약 21GB를 사용하며, 말 끊기와 턴테이킹을 지원하는 vLLM-Omni 기반 실시간 API를 제공한다. cocy.io에서 쓸모: 게임 NPC나 캐릭터의 로컬 실시간 음성 대화 프로토타입에 적용할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/adventists-ai/Sophon-Realtime-4B-Flash",
+      "publishedAt": "2026-11-16T01:59:59Z"
+    },
+    {
+      "id": "13",
+      "title": "48kHz 음성 잡음 제거 모델의 동적 길이 ONNX판 공개",
+      "summary": "[Audio] 11월 28일 공개된 MossFormer2_SE_48K-ONNX는 Apache-2.0 음성 향상 모델을 PyTorch 없이 onnxruntime으로 실행하도록 변환한 패키지다. 모델 카드에는 가변 길이 입력 지원과 48kHz 전처리·후처리 구현이 공개돼 있다. cocy.io에서 쓸모: 녹음 음성, TTS 후처리, 영상 대사의 배경 잡음을 로컬 파이프라인에서 제거하는 데 바로 연결할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Oulasong/MossFormer2_SE_48K-ONNX",
+      "publishedAt": "2026-11-28T22:44:47Z"
+    },
+    {
+      "id": "14",
+      "title": "초상화를 음성으로 움직이는 TalkingHead GGUF 패키지 공개",
+      "summary": "[Video] 11월 29일 공개된 TalkingHead-GGUF는 Apache-2.0 기반으로 음성에 맞춰 초상화를 애니메이션하는 audio.cpp용 GGUF 패키지다. 186MB부터 519MB까지 실시간·고품질 가중치를 제공하며 CUDA·CPU·Vulkan 백엔드를 지원하지만 Metal은 아직 실험 단계다. cocy.io에서 쓸모: 캐릭터 대사에 맞춘 로컬 립싱크 초상화와 NPC 영상 생성 파이프라인을 가볍게 구성할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/audio-cpp/TalkingHead-GGUF",
+      "publishedAt": "2026-11-29T00:11:05Z"
     }
   ]
 }
