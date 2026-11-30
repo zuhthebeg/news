@@ -81,6 +81,51 @@
       "source": "Fox Business",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3h3NF9NV2JiQ0t6Q3dVbnJDOU1oOG55eHAteHFCcXpQZlU5dThzY0JnNm1OMF9qT2g3MXFLNzVFRFNXczlfZGZUTUlraVZCOHJ3ZkZ6OW9XTkVCTS1fVEJhdWlUal9sNkRlc0xCclZJT29CcDNfSmZqV2JJTWVaNlJnSXBGeXFLRnBOUjJFQWdhMVlrekNOcjNmTl84cENrVm1LLVZwV1NiTWVtZ2o5VnZlazI5Z9IBuwFBVV95cUxQbHRhUkhiQ01uNVlKMjlEelA3RDRTOFRiTjctZTJBRDAtUjNnM3MyakR0bDg3bEswekFRTmtfWEVoWnNkMlJUU21xTzE3d1dUVDQzTDVXODRFTWJYRVdiMHRJMVdxOGFnaGdSZmFSREo1clctZ19SenpUYTdnNG1ucHo1RGhZSTZ0NDd6engtNU5VWUpBOWlkZlpQSnUxa0syQkhnR0hRazItSTFSbUduT0ZzcmRfTnpheVhn?oc=5",
       "publishedAt": "2026-11-29T22:23:00Z"
+    },
+    {
+      "id": "10",
+      "title": "Ant Group, 디자인 특화 통합 이미지 생성 모델 'Ming-Image-0.2-Design' 공개",
+      "summary": "[Image] Ant Group inclusionAI가 레이아웃·타이포까지 포함한 디자인 중심 이미지 생성 모델을 MIT 라이선스로 공개(HF createdAt 2026-11-25, 이번 주 공개). cocy.io에서 쓸모: page.cocy.io 조공 페이지·배너용 레이아웃 목업을 로컬 생성 파이프라인에 추가 후보.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "publishedAt": "2026-11-25T04:02:44Z"
+    },
+    {
+      "id": "11",
+      "title": "범용 오디오 생성 모델 'MFlowAudio' 공개",
+      "summary": "[Audio] flow-matching 기반 text-to-audio 모델이 CC-BY-4.0(상업 이용 가능, 출처표시 필요)로 공개(HF createdAt 2026-11-27, 이번 주 공개). cocy.io에서 쓸모: 기존 TangoFlux/Stable Audio 3 로컬 SFX 파이프라인과 품질 비교 테스트 후보.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/mflowaudio/MFlowAudio",
+      "publishedAt": "2026-11-27T10:44:36Z"
+    },
+    {
+      "id": "12",
+      "title": "초경량 온디바이스 TTS 'Kitten TTS 2 Mini' 공개",
+      "summary": "[Audio][Edge] KittenML이 CoreML 변환판도 함께 제공하는 초소형 TTS 모델을 Apache-2.0으로 공개(HF createdAt 2026-11-13, 11월 중순 공개). cocy.io에서 쓸모: 게임 인게임 보이스라인처럼 초저지연 온디바이스 TTS가 필요한 곳에 클라우드 TTS 대체 후보.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/KittenML/kitten-tts-2-mini",
+      "publishedAt": "2026-11-13T03:34:38Z"
+    },
+    {
+      "id": "13",
+      "title": "구글 Magenta RealTime 2, ONNX 엣지 빌드로 포팅",
+      "summary": "[Audio][Edge] 구글 Magenta RealTime 2(CC-BY-4.0, 음악 생성)의 소형 ONNX 변환판이 커뮤니티에서 공개(HF createdAt 2026-11-26, 이번 주 공개). cocy.io에서 쓸모: 기존 WSL/JAX 기반 로컬 BGM 생성(Magenta RT2 memory 기록) 대신 브라우저/WebGPU 단 실시간 추론 데모 검토 가치.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/moonbox-dev/magenta-realtime-2-small-ONNX",
+      "publishedAt": "2026-11-26T18:47:32Z"
+    },
+    {
+      "id": "14",
+      "title": "NVIDIA SANA-Video, LiteRT NPU 엣지 변환판 등장",
+      "summary": "[Video][Edge] NVIDIA SANA-Video를 모바일/엣지 NPU 구동용 LiteRT 포맷으로 변환한 빌드가 Apache-2.0으로 공개(HF createdAt 2026-11-28, 이번 주 공개). cocy.io에서 쓸모: 현재 FLUX 로컬 이미지 파이프라인처럼 추후 캐릭터 모션/트레일러 영상 생성에 NPU 가속 로컬 옵션으로 검토 가치.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/timmyboy26/SANA-Video-LiteRT-NPU",
+      "publishedAt": "2026-11-28T13:48:32Z"
     }
   ]
 }
