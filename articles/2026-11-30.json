@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "id": "1",
+      "title": "김정은-시진핑 초밀착… 올해 두번째 회담 임박",
+      "summary": "김정은 북한 국무위원장과 시진핑 중국 국가주석이 올해 두 번째 정상회담을 앞두고 밀착 행보를 보이고 있다는 보도. 북미 회담 입장 조율 등이 논의될 가능성이 제기된다.",
+      "category": "domestic",
+      "source": "동아일보",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SM25ydDFtbDJ3LVROOUU0WktJTWVyVzRmSThvaklWOFZFbzNEeHZwUWZqQ0NYVG9vdXNqR093MVo3a1Eyd2M1dEp2MTMxejdYRHRZclBOR0FoRmdvZkJGZFFaOUNyNUQ4Mk1EbXdMbDJPQU9lMXpn0gFmQVVfeXFMTzZKajZYdThoNWFVTnJuM21wdHhNN0hCVFFISUU1MnAwSmQzN0I3QWZFbm1IZVpMdktZNXVrR2pqQWp4Y2JIbGhPdXBzU2JobEhLNTZuR0FxQVp4Q3hJTUIyNlc0NlhR?oc=5",
+      "publishedAt": "2026-11-29T19:30:00Z"
+    },
+    {
+      "id": "2",
+      "title": "\"12월 코스피 탈탈 털릴 수도?\"…젠슨 황 청문회·연준 금리 인상 주목",
+      "summary": "12월 미국 의회의 엔비디아 젠슨 황 청문회와 연준 금리 결정이 겹치면서 코스피 변동성이 커질 수 있다는 전망이 나왔다.",
+      "category": "economy",
+      "source": "KBS 뉴스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbUJmU2VpNnh4WmM3dDJHaU9IOF8waXp2MnhFZWdKQ2tibFQ3bW0zdlFFSl9Wb01hZ3pZcXcycWhkS2tQTWVuR2M2MVRja2FmVnZWVnpNT1QzT2s?oc=5",
+      "publishedAt": "2026-11-29T21:53:00Z"
+    },
+    {
+      "id": "3",
+      "title": "트럼프, 스페인 총선 결과에 \"훌륭한 뉴스…산체스, 일 끔찍하게 해\"",
+      "summary": "스페인 총선에서 보수 PP가 극우 Vox의 지지를 받아 과반 집권이 가능해진 가운데, 트럼프 전 대통령이 결과를 반기며 산체스 전 총리를 비판했다.",
+      "category": "world",
+      "source": "연합뉴스TV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3Sndvel8tX0ptWkdsSzRMYTlHYnJsZnNMNmdpbWwtekFteHZWZlF5MEQ2SUZnMWlsUEJoU0N2R0ZaeWVoNUxlbFRQdFpoY3QxMExmWkhKYWJ4NVlCX19TalN3Wk5Ha3M?oc=5",
+      "publishedAt": "2026-11-29T22:55:00Z"
+    },
+    {
+      "id": "4",
+      "title": "LG유플러스, 30일부터 5G 단독모드 전국망 상용화",
+      "summary": "LG유플러스가 11월 30일부터 5G SA(단독모드) 전국망 상용 서비스를 시작한다고 밝혔다.",
+      "category": "tech",
+      "source": "연합인포맥스",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oc092dFFCeHhQaU1BSWRmck1yQkw1MFVORVV2RGpjODJDbGw4WnFTeE5OVnhWNTJZVGg3MmxoM19nUnNzRTc2ckk3UmEzX1JpM1RRSjRyd3Y3aWI4Qm9FTWVmVHdNbHY3Vkt2V0JaQWU?oc=5",
+      "publishedAt": "2026-11-29T00:00:21Z"
+    },
+    {
+      "id": "5",
+      "title": "美SAT 시행기관, 해킹에 일부 개인정보 노출…\"AI 공격 정황\"",
+      "summary": "미국 SAT 시행기관이 해킹 공격을 받아 일부 개인정보가 노출됐으며, AI를 활용한 공격 정황이 포착됐다는 보도가 나왔다.",
+      "category": "tech",
+      "source": "연합뉴스TV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JX1BFUmh6cnNrQzROTFB3UVNYYWZ2NmhzOWRqUG9KSVVhbEFJWkQ4T0pVUFZDR2NUTEQzcG5adEtyZXhad29fMS1za2tHQUdhd2NyQjVWSnZ2ZzlVME80MlhpdHlERzA?oc=5",
+      "publishedAt": "2026-11-29T20:41:00Z"
+    },
+    {
+      "id": "6",
+      "title": "SpaceX launches Northrop Grumman cargo ship on flight to International Space Station",
+      "summary": "스페이스X가 노스롭그루먼의 시그너스 화물우주선을 발사해 국제우주정거장(ISS)으로 보냈다.",
+      "category": "science",
+      "source": "CBS News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWVPY2JsNWFReHJPbDQzRDdYaWJnS2lQUUxfSGlocGRYMkhBQlNacldTbHVOdjJOZ2M5V0puN3lQb3h0Skh2LUVSVlI1NUkyNHp2UDVwcEN0YnVmUzNzVVBiMDVGWnY0ckNzaDRtbXVEbDI3ZWNYeGtvZ0luQU1zRkJYTkF1aGdlNndlaF80X2JuUUdvSmY0?oc=5",
+      "publishedAt": "2026-11-29T16:46:43Z"
+    },
+    {
+      "id": "7",
+      "title": "NASA flattened half of asteroid Dimorphos and left a 'big surprise' behind, new images reveal",
+      "summary": "NASA의 DART 충돌 임무 이후 새로 공개된 이미지에서 소행성 디모르포스의 절반이 평탄해졌고 예상치 못한 흔적이 남은 것으로 확인됐다.",
+      "category": "science",
+      "source": "Live Science",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSHZlV2JKTWkwOGMzRnliNXdOZ2laN3RQRTNRSFBsNGRBZXktTkxPRVNiM2pyRzFFQUJZcHdhT3BZalE0aWk1NE5lb2Q2RTBKQW56aE5jSFB3eTNibnN5S24yckFHVko4UGFqODJsa050YmRFc1RTVHV4a2VwVDJuZkNtR0huNDBJT2ZUN3lyc3lCUldFdTlKUFJhdkg0T1NmSVR6VTV1WE52Z04za3JTXzBNOE1VMGM0bGNGOVdUdjdPeEhCd1AxSEUzamtzZVg0OVNIUGFTMFY0eXJOSzBrZS1kNnRmSGdXZjQtSWlxNEZ5M2NaWFA3U1phOUZkdw?oc=5",
+      "publishedAt": "2026-11-29T11:00:00Z"
+    },
+    {
+      "id": "8",
+      "title": "Rockstar workers vote overwhelmingly against union recognition",
+      "summary": "록스타 게임즈 직원들이 노조 인정 투표에서 압도적으로 반대표를 던졌다고 보도됐다.",
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa2hMazQzRHluenUwUFItY01iOUkzSUptWlpOZU5XWl8wTmRlQXoxX1M2cEhpYVdIWVZmREdscy1FX2ozNkNsVkJhZ0FwZDZERS1RTFctTVBCdWEyMnhDUko0cV9JX2tqLXZ5aEJYRDJDczZSSjZQZDBMcXlmajV3VGdNMDFJV0lGZ3ByT1FEOXEwUEhLX0R3dHFGbE9JeHpoMlJWSkpB?oc=5",
+      "publishedAt": "2026-11-26T16:13:54Z"
+    },
+    {
+      "id": "9",
+      "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry",
+      "summary": "GTA 6가 출시 첫날 37억9천만 달러의 매출을 올리며 역대 최대 엔터테인먼트 출시로 기록, 게임 산업의 영향력을 보여줬다.",
+      "category": "gaming",
+      "source": "Fox Business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3h3NF9NV2JiQ0t6Q3dVbnJDOU1oOG55eHAteHFCcXpQZlU5dThzY0JnNm1OMF9qT2g3MXFLNzVFRFNXczlfZGZUTUlraVZCOHJ3ZkZ6OW9XTkVCTS1fVEJhdWlUal9sNkRlc0xCclZJT29CcDNfSmZqV2JJTWVaNlJnSXBGeXFLRnBOUjJFQWdhMVlrekNOcjNmTl84cENrVm1LLVZwV1NiTWVtZ2o5VnZlazI5Z9IBuwFBVV95cUxQbHRhUkhiQ01uNVlKMjlEelA3RDRTOFRiTjctZTJBRDAtUjNnM3MyakR0bDg3bEswekFRTmtfWEVoWnNkMlJUU21xTzE3d1dUVDQzTDVXODRFTWJYRVdiMHRJMVdxOGFnaGdSZmFSREo1clctZ19SenpUYTdnNG1ucHo1RGhZSTZ0NDd6engtNU5VWUpBOWlkZlpQSnUxa0syQkhnR0hRazItSTFSbUduT0ZzcmRfTnpheVhn?oc=5",
+      "publishedAt": "2026-11-29T22:23:00Z"
+    }
+  ]
+}
