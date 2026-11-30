@@ -2068,6 +2068,48 @@
         "coordination"
       ],
       "addedAt": "2026-11-29"
+    },
+    {
+      "title": "Auto Captions Skill",
+      "description": "로컬 Whisper 계열로 영상 음성을 받아쓰고 이름·숫자를 교정한 뒤 자막을 입히는 SKILL.md 패키지.\nSRT·VTT·번역본과 세로형 영상용 자막 프리뷰까지 한 흐름에서 만든다.",
+      "icon": "💬",
+      "category": "media",
+      "url": "https://github.com/social-media-skills/auto-captions-skill",
+      "tags": [
+        "captions",
+        "whisper",
+        "video",
+        "local"
+      ],
+      "addedAt": "2026-11-30"
+    },
+    {
+      "title": "Decision Engine Distill",
+      "description": "대화형 심층 인터뷰로 사용자의 가치 우선순위·제약·판단 기준을 추출하는 SKILL.md 패키지.\n결과를 에이전트가 실행할 수 있는 개인 운영 매뉴얼과 협업 규칙으로 정리한다.",
+      "icon": "🧭",
+      "category": "productivity",
+      "url": "https://github.com/jhaizhou-ops/decision-engine-distill",
+      "tags": [
+        "decision-making",
+        "personalization",
+        "interview",
+        "agent-memory"
+      ],
+      "addedAt": "2026-11-30"
+    },
+    {
+      "title": "Telegram Widget Skill",
+      "description": "가격·투표·체크리스트·차트 같은 정보를 텔레그램 메시지 안의 HTML 위젯으로 보여주는 OpenClaw 호환 스킬.\n전송 전 검증기를 거치고 데이터만 갱신해 기존 위젯을 업데이트할 수 있다.",
+      "icon": "🧩",
+      "category": "productivity",
+      "url": "https://github.com/HappySean2845/telegram-widget-skill",
+      "tags": [
+        "telegram",
+        "widget",
+        "openclaw",
+        "ui"
+      ],
+      "addedAt": "2026-11-30"
     }
   ]
 }
