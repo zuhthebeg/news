@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "articles": [
+    {
+      "id": "1",
+      "title": "강릉 산불에 국가소방동원령 발령···주민·학생 수백명 대피",
+      "summary": "강원 강릉에서 발생한 산불이 확산되면서 소방청이 국가소방동원령을 발령했다. 주민과 학생 수백 명이 긴급 대피했다.",
+      "category": "domestic",
+      "source": "경향신문",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBndVZ2a3k1dFpIdFZhRHZ2QjRVbHZXRjdEWG4wNEVjUk9pZEVyOENYbHVVNElzN01aWGlZNzRTU3g3NXJGUS1iSlBOZXdjaHJ1TFYxNDBXelNFd9IBX0FVX3lxTE1ITFItWko0MUNOYUtPemdMT2RkQzdvbmFHazVWVUN4UUVnM19NZExlMUZ3MXhSR2VPSnNuMEpIWUxBT0ZKVmNwdTBXS3hpd2Vwa1dLakdxcTFkVG1TaERV?oc=5",
+      "publishedAt": "2026-11-30T22:33:00Z"
+    },
+    {
+      "id": "2",
+      "title": "코스피, 증안펀드 납입 소식에 6% 넘게 상승 마감...매수 사이드카",
+      "summary": "증시안정펀드 1차 납입 소식에 코스피가 6% 넘게 급등하며 마감했고, 장중 매수 사이드카가 발동됐다.",
+      "category": "economy",
+      "source": "YTN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNjB2OVN0VU54R0RkamM5WkVobnpqZGpHRnVNZDA1RmFVTnV6VkZTU0Z1bG4xeWgwNGh0dng2bGlmTThaTzdOUXVFeDk3bHc4OTF3b2ZfTkZvZUs4SHc?oc=5",
+      "publishedAt": "2026-11-30T06:48:00Z"
+    },
+    {
+      "id": "3",
+      "title": "北, 미-중 경쟁 속 '중국편 서겠다' 과시…경협 강화도 예고",
+      "summary": "김정은 북한 국무위원장이 전용열차로 중국을 방문하며 미중 경쟁 국면에서 중국 쪽에 서겠다는 입장을 과시했다. 북중 경제협력 강화도 예고됐다.",
+      "category": "world",
+      "source": "한겨레",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QTGVJTURwR3FQcFBhMmx5UTgxMnU5RFF5QlQ0T2pvMEVEdzJSNHdlWUhLNHBDZFBqek9JMThpQkVSNWN5S1FQblNaV3l3X0lJaUJDMDVIUmtFNElNUzBGaWRxbnhncjZnQjQxejc1bGVCclRt?oc=5",
+      "publishedAt": "2026-11-30T11:44:00Z"
+    },
+    {
+      "id": "4",
+      "title": "SAT 주관사 College Board, AI 지원 공격으로 해킹 피해",
+      "summary": "SAT·AP 시험을 주관하는 비영리기관 College Board가 AI의 지원을 받은 사이버공격으로 계정 생성 시스템과 재정지원 신청 시스템 등이 뚫렸다고 밝히고 신규 계정 생성을 중단했다.",
+      "category": "tech",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "publishedAt": "2026-11-30T18:27:07Z"
+    },
+    {
+      "id": "5",
+      "title": "해커, GoDaddy 대규모 데이터 유출 주장…37.5GB·1만여 파일 공개",
+      "summary": "해커 그룹이 도메인·호스팅 업체 GoDaddy에서 약 37.5GB, 1만여 개 파일을 탈취해 온라인에 공개했다고 주장했다.",
+      "category": "tech",
+      "source": "TechRadar",
+      "sourceUrl": "https://www.techradar.com/pro/security/hackers-claim-major-godaddy-data-breach-roughly-37-5gb-leaked-around-10-500-files-stolen-published-online",
+      "publishedAt": "2026-11-30T21:05:00Z"
+    },
+    {
+      "id": "6",
+      "title": "콩고민주공화국 에볼라 사망자 6천 명 넘어…백신 새 임상 단계 진입",
+      "summary": "콩고민주공화국(DRC)에서 진행 중인 에볼라 발병으로 사망자가 6천 명을 넘었다. 분디부교 변종을 겨냥한 옥스퍼드대·인도 세럼연구소의 백신 ChAdOx1 BDBV의 효능 임상시험이 부니아에서 시작됐다.",
+      "category": "science",
+      "source": "CIDRAP",
+      "sourceUrl": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
+      "publishedAt": "2026-11-30T20:24:00Z"
+    },
+    {
+      "id": "7",
+      "title": "우주 나이 5억년 시기의 초거대질량 블랙홀 관측…역대 가장 먼 '작고 붉은 점'",
+      "summary": "국제 천문학자팀이 우주 나이가 5억 년도 안 됐을 때 이미 존재했던 초거대질량 블랙홀을 지닌 '작고 붉은 점(Little Red Dot)' 은하를 역대 가장 먼 거리에서 측정했다. 이렇게 짧은 시간에 거대한 블랙홀이 형성된 경위가 새로운 의문을 던진다.",
+      "category": "science",
+      "source": "Universe Today",
+      "sourceUrl": "https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
+      "publishedAt": "2026-11-30T21:38:00Z"
+    },
+    {
+      "id": "8",
+      "title": "GTA 6, 출시 후 첫 대형 패치로 최악의 버그 수정",
+      "summary": "록스타게임즈가 '그랜드 테프트 오토 6' 출시 후 첫 대형 패치를 배포해 가장 심각한 버그를 수정했다.",
+      "category": "gaming",
+      "source": "Polygon.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tM0MwYVJ0bWFBWUJyZ2xueV9scDE3RGczUEF2VUlBdzAwUlowemt0NVhNLUxGV2tJOWYzX01VWVdob1gyOGc5RkswNlNucTZKUE5TYWpQTUNxZDFzVDdiUGE0UFVrOWNpclhoLXloQmhXMUQ5Vzd2bW5ZSDU?oc=5",
+      "publishedAt": "2026-11-30T15:13:15Z"
+    },
+    {
+      "id": "9",
+      "title": "'헤비 레인' 개발사, 스타워즈 게임 제작 난항 속 정리해고",
+      "summary": "'헤비 레인'을 만든 개발사가 진행 중인 스타워즈 게임 프로젝트의 제작 난항 속에 정리해고를 단행했다.",
+      "category": "gaming",
+      "source": "GameSpot",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0c0QTQwV3pOX3FfUTFtd2ZhUEprWlZ3Q2N5LWU5TWs3MnJKOTE4aGVMaHY1M3E0anlJaXBMVVhOTFRkd3ZZRUo4bW9JV256TUhWNC1aVFZhSWhOd2swVTBZZHIxWjdzSXBZTUtUZE8yTXVHM2R4Um1lV3ViSXY3OXFZUzhfMVY3M2JjNFNZX2o5Q3F1c2swWWxfQlR5NU90LXdNOFFKMTAyYVJXMXZPQQ?oc=5",
+      "publishedAt": "2026-11-30T21:09:11Z"
+    }
+  ]
+}
