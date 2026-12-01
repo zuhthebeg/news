@@ -2110,6 +2110,33 @@
         "ui"
       ],
       "addedAt": "2026-11-30"
+    },
+    {
+      "title": "DeepClaw Research Pipeline",
+      "description": "arXiv/Semantic Scholar 논문탐색부터 정독·인용검증·수치검증·관련연구 종합·보고서 작성·동료평가·발표슬라이드까지 11개 스킬로 이어지는 학술 연구 파이프라인. 각 단계를 독립 스킬로 쪼개 순서대로 호출한다.",
+      "icon": "🔬",
+      "category": "productivity",
+      "url": "https://clawhub.ai/yihanghu2004",
+      "tags": [
+        "research",
+        "arxiv",
+        "literature-review",
+        "report-writing"
+      ],
+      "addedAt": "2026-12-01"
+    },
+    {
+      "title": "Bilingual Annotated Reader",
+      "description": "외국어 원서와 번역본 EPUB(또는 대조 텍스트)을 '고서 주석풍' 단일 HTML 정독 페이지로 변환하는 스킬. 2단/교차/단일언어 보기, 낮/밤 테마, 5종 학술 주석을 지원.",
+      "icon": "📖",
+      "category": "productivity",
+      "url": "https://clawhub.ai/ogiksuckie/bilingual-annotated-reader",
+      "tags": [
+        "epub",
+        "bilingual-reading",
+        "annotation"
+      ],
+      "addedAt": "2026-12-01"
     }
   ]
 }

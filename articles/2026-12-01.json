@@ -81,6 +81,24 @@
       "source": "GameSpot",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0c0QTQwV3pOX3FfUTFtd2ZhUEprWlZ3Q2N5LWU5TWs3MnJKOTE4aGVMaHY1M3E0anlJaXBMVVhOTFRkd3ZZRUo4bW9JV256TUhWNC1aVFZhSWhOd2swVTBZZHIxWjdzSXBZTUtUZE8yTXVHM2R4Um1lV3ViSXY3OXFZUzhfMVY3M2JjNFNZX2o5Q3F1c2swWWxfQlR5NU90LXdNOFFKMTAyYVJXMXZPQQ?oc=5",
       "publishedAt": "2026-11-30T21:09:11Z"
+    },
+    {
+      "id": "10",
+      "title": "[Edge] kandinskylab, 오디오·이미지·비디오 통합 토크나이저 'KVAE-3.0' 공개 — Stable Audio 3·FLUX.2·MiniMax-H3 VAE 능가",
+      "summary": "KVAE-3.0은 생성모델의 핵심부품인 VAE(토크나이저) 3종 세트로, latent alignment 기법으로 재구성 품질을 끌어올렸다. 48kHz 스테레오 오디오용 KVAE-Audio-Stereo는 Stable Audio 3·LTX-2.5 대비 70% 이상 승률을 기록했고, 이미지용 KVAE-2D-3.0은 FLUX.2-VAE보다 높은 PSNR/SSIM과 더 빠른 FID 수렴을 보였으며, 비디오용 KVAE-3D-3.0은 MiniMax-H3 VAE를 전 항목에서 앞섰다. MIT 라이선스로 추론 코드·가중치·학습 코드가 모두 공개됐다. cocy.io에서 쓸모: 자체 오디오/이미지/비디오 생성 파이프라인을 만들 때 VAE만 교체해 품질을 올릴 수 있는 드롭인 토크나이저 후보.",
+      "category": "ai-tech",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/kandinskylab/kvae-3",
+      "publishedAt": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "11",
+      "title": "[Edge] 완전 오프라인 안드로이드 AI 스위트 'Box' v3.5.8 — Qwen3 소형모델·Kokoro TTS 온디바이스 탑재",
+      "summary": "오픈소스 안드로이드 앱 Box가 v3.5.8 업데이트로 Qwen3-0.6B/1.7B/4B-Instruct(Apache-2.0) 소형 LLM과 Kokoro 온디바이스 TTS, 실시간 번역기를 전부 기기 내 처리로 구동한다. MCP 권한 기억·마이크 감도 개선·커스텀 TTS 엔진 인식 등도 함께 반영됐다. 저장소 라이선스는 'Other'로 명시돼 상업적 재사용 여부는 미확인. cocy.io에서 쓸모: 클라우드 호출 없이 동작하는 소형 LLM+TTS 조합의 실제 구현 레퍼런스로 참고 가능.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/jegly/Box",
+      "publishedAt": "2026-11-30T21:19:26Z"
     }
   ]
 }
