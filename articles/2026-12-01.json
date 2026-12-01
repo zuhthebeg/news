@@ -99,6 +99,51 @@
       "source": "GitHub",
       "sourceUrl": "https://github.com/jegly/Box",
       "publishedAt": "2026-11-30T21:19:26Z"
+    },
+    {
+      "id": "12",
+      "title": "[Image] inclusionAI 'Ming-Image-0.2-Design' 공개 — 캐릭터 파츠까지 분해하는 디자인 특화 생성모델",
+      "summary": "Ant Group 산하 inclusionAI가 디자인 특화 이미지 생성모델 Ming-Image-0.2-Design(6B, MIT)을 공개했다. 복잡한 레이아웃·조명·텍스트 렌더링을 개선했고, 전작 Ming-Image-0.1-Design-Layer의 투명 레이어 분해 기능을 캐릭터 파츠 단위까지 세분화해 후속 편집·애니메이션용 에셋을 바로 뽑아낼 수 있다. 전자상거래 히어로 이미지·UI 디자인 초안·공간 렌더링 용도로 설계됐다. HF 확인: createdAt 2026-11-25, license mit. cocy.io에서 쓸모: 조공 페이지나 홍보 포스터에 쓸 레이어 분리형(투명 배경) 디자인 에셋을 FLUX보다 텍스트 렌더링에 강한 모델로 뽑아볼 수 있음.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "publishedAt": "2026-11-25T04:02:44.000Z"
+    },
+    {
+      "id": "13",
+      "title": "[Image] kandinskylab 'Kandinsky-ImageSR-2.0' 공개 — ×2/×4 업스케일 + ComfyUI 노드·GGUF Q8_0 동시 제공",
+      "summary": "kandinskylab이 이미지 초해상 모델 Kandinsky-ImageSR-2.0(MIT)을 공개했다. 네이티브 해상도 보정(×1)부터 ×2/×4 업스케일까지 지원하며, BF16 Diffusers 체크포인트(디스크 7.39GiB)와 경량 GGUF Q8_0, ComfyUI 노드(`comfy node registry-install kandinsky-imagesr`)를 함께 제공해 로컬 워크플로 적용이 쉽다. 비디오 초해상용 Kandinsky 6.0 VSR도 같은 날 함께 공개됨. HF 확인: createdAt 2026-11-24, license mit. cocy.io에서 쓸모: 로컬 SDXL/FLUX로 뽑은 게임 카드·캐릭터 아트를 스토어 등록용 고해상도로 업스케일하는 후처리 단계에 드롭인 가능.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "publishedAt": "2026-11-24T08:51:19.000Z"
+    },
+    {
+      "id": "14",
+      "title": "[Audio] Inworld AI 'Voice Isolator v1' 공개 — 48kHz 보이스 분리, 오프라인·실시간 2종 동시 출시",
+      "summary": "Inworld AI가 노이즈 음성에서 목소리만 분리하는 Voice Isolator v1(Apache-2.0)을 공개했다. 녹음 전체(8초 청크)를 보고 최고 품질을 내는 오프라인 모델(64M)과 20ms 룩어헤드로 돌아가는 실시간 스트리밍 모델(58M)을 함께 제공한다. 분리된 목소리를 원본에서 빼면 배경음/반주만 남겨 보컬-악기 분리에도 쓸 수 있다고 설명한다. HF 확인: createdAt 2026-11-14, license apache-2.0. cocy.io에서 쓸모: 쇼츠·음성 콘텐츠 녹음의 배경 노이즈 제거, voicematch 파이프라인의 보컬/반주 분리 전처리 단계에 적용 가능.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/inworld/voice-isolator",
+      "publishedAt": "2026-11-14T02:14:35.000Z"
+    },
+    {
+      "id": "15",
+      "title": "[Audio] higurashi-ai 'Haru-4B' 공개 — 7.5Hz 풀듀플렉스 동시 듣기·말하기 음성 파운데이션 모델",
+      "summary": "higurashi-ai가 전화 통화처럼 듣기와 말하기를 동시에 처리하는 풀듀플렉스 음성 대화 모델 Haru-4B를 공개했다. 133ms마다 사용자 오디오 1프레임을 받아 자기 오디오·텍스트 1프레임을 내보내며, 별도 오디오 토크나이저 없이 MeanFlow 샘플링으로 64차원 연속 오디오를 1-step 생성한다. 텍스트 카드로 캐릭터, 짧은 레퍼런스 클립으로 목소리를 지정할 수 있고 한국어 포함 9개 언어를 지원한다. 모델카드는 '연구용 공개(pretrained base model, released for research)'라고 명시하지만 HF 라이선스 태그는 apache-2.0. HF 확인: createdAt 2026-11-12, license apache-2.0(단 연구용 공개 문구 있어 상업 적용 전 재확인 필요). cocy.io에서 쓸모: 실시간 끼어들기가 되는 음성 캐릭터 챗봇(방카 AI비서 등) 레퍼런스로 참고할 가치.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/higurashi-ai/Haru-4B",
+      "publishedAt": "2026-11-12T11:05:59.000Z"
+    },
+    {
+      "id": "16",
+      "title": "[Video] Lightricks 'LTX-2.5' 업데이트 — 멀티샷 연속 장면 생성·신규 비디오 디코더 추가",
+      "summary": "Lightricks가 영상+오디오 동시 생성 모델 LTX-2.x 계열의 최신판 LTX-2.5를 업데이트했다. 이전 버전이 단일 샷만 만들었던 것과 달리 캐릭터·환경·조명·목소리·스타일을 유지한 채 여러 샷을 한 번에 이어 생성하는 멀티샷을 지원하고, VAE 복원 단계를 새 디퓨전 비디오 디코더로 교체해 얼굴·텍스트 선명도를 높였다. 텍스트 인코더는 Gemma 4 12B로 교체됐다. 라이선스는 LTX-2.x 커뮤니티 라이선스로, 중소규모 사업은 상업적 사용이 가능하나 매출 임계치를 넘는 대기업은 별도 라이선스가 필요한 구조(Llama 라이선스와 유사한 매출 기준 조항). HF 확인: lastModified 2026-11-26. cocy.io에서 쓸모: 로컬 캐릭터 모션 파이프라인에서 쓰는 LTX-2.3 대비 멀티샷·오디오 동기화가 개선된 후속 버전으로 교체 검토 대상.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Lightricks/LTX-2.5",
+      "publishedAt": "2026-11-26T10:57:37.000Z"
     }
   ]
 }
