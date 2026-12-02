@@ -2137,6 +2137,48 @@
         "annotation"
       ],
       "addedAt": "2026-12-01"
+    },
+    {
+      "title": "GitHub README Manager",
+      "description": "프로젝트와 GitHub 프로필 README를 분석·설계·최적화하고 GitHub API 렌더링으로 미리 보는 OpenClaw 호환 SKILL.md 패키지.\n관리 구간만 안전하게 갱신하며 전체 재작성과 커밋·푸시는 각각 명시적 확인을 거치도록 설계됐다.",
+      "icon": "🪪",
+      "category": "dev",
+      "url": "https://github.com/codeteenager/github-readme-manager",
+      "tags": [
+        "github",
+        "readme",
+        "documentation",
+        "openclaw"
+      ],
+      "addedAt": "2026-12-02"
+    },
+    {
+      "title": "MIND Memory",
+      "description": "OpenClaw 에이전트가 답변 전 장기 기억을 검색하고 결정·사실·세션 기록을 MIND 지식 그래프에 저장하는 SKILL.md 패키지.\nNode.js와 MIND API 키를 사용해 여러 에이전트·앱 사이의 기억을 공유한다.",
+      "icon": "🧠",
+      "category": "productivity",
+      "url": "https://github.com/theastraway/mind-openclaw",
+      "tags": [
+        "memory",
+        "knowledge-graph",
+        "openclaw",
+        "agent"
+      ],
+      "addedAt": "2026-12-02"
+    },
+    {
+      "title": "명운지인",
+      "description": "팔자·자미두수·기문둔갑·육임·육효 등 중국 전통 역술을 설명하고 로컬 배포 엔진으로 계산하는 OpenClaw SKILL.md 패키지.\n개인정보를 외부로 보내지 않고 오락·전통문화 참고 범위에서 해석하도록 안전 경계를 둔다.",
+      "icon": "☯️",
+      "category": "lifestyle",
+      "url": "https://github.com/Nuvolemaple/mingyun-zhiyin",
+      "tags": [
+        "traditional-culture",
+        "offline",
+        "openclaw",
+        "chinese"
+      ],
+      "addedAt": "2026-12-02"
     }
   ]
 }
