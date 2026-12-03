@@ -2179,6 +2179,33 @@
         "chinese"
       ],
       "addedAt": "2026-12-02"
+    },
+    {
+      "title": "Where We Left Off",
+      "description": "작업 종료 시 목표·결정·실패한 접근·정확한 다음 단계를 HANDOFF.md로 남기고 다음 세션 시작 때 Git 상태와 대조하는 SKILL.md 패키지.\nClaude Code·Codex·Cursor·OpenClaw 사이에서도 짧고 검증 가능한 인수인계를 유지한다.",
+      "icon": "🧭",
+      "category": "productivity",
+      "url": "https://github.com/jayahareeswarreddy/where-we-left-off",
+      "tags": ["handoff", "session-continuity", "openclaw", "agent"],
+      "addedAt": "2026-12-03"
+    },
+    {
+      "title": "Only What I Asked",
+      "description": "코드 수정 전 허용 파일 범위를 선언하고 실제 diff에서 범위 밖 변경·테스트 약화·주석 삭제·불필요한 리팩터링을 검사하는 SKILL.md 패키지.\n사용자의 기존 미커밋 작업을 보존하면서 에이전트의 과잉 수정을 자동으로 찾아낸다.",
+      "icon": "🎯",
+      "category": "dev",
+      "url": "https://github.com/jayahareeswarreddy/only-what-i-asked",
+      "tags": ["scope-control", "diff-check", "code-quality", "openclaw"],
+      "addedAt": "2026-12-03"
+    },
+    {
+      "title": "PixVibe",
+      "description": "이미지·PDF·영상의 압축·변환·크기 조절·배경 제거를 사용자의 브라우저 안에서 처리하도록 안내하는 OpenClaw 호환 SKILL.md 패키지.\n기본 도구는 파일을 서버에 올리지 않아 계약서·신분증·개인 사진 같은 민감 파일 작업에 적합하다.",
+      "icon": "🖼️",
+      "category": "media",
+      "url": "https://github.com/Funovate-Technology/pixvibe-skills",
+      "tags": ["browser", "image-tools", "pdf", "privacy"],
+      "addedAt": "2026-12-03"
     }
   ]
 }
