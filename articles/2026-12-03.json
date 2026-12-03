@@ -1,1 +1,158 @@
-{"date":"2026-12-03","articles":[{"id":"1","title":"[2보] '사상 최대' 825조 규모 내년도 예산안, 국회 본회의 통과","summary":"2027년도 예산안이 법정 처리 시한인 2일 국회 본회의를 통과했다. 총지출은 정부 원안보다 4조1천억원 순증됐고 미래대응기금 신설이 포함됐다.","category":"economy","source":"연합뉴스","sourceUrl":"https://www.yna.co.kr/view/AKR20261202182300001","publishedAt":"2026-12-02T23:40:00+09:00"},{"id":"2","title":"'반도체기술 유출 가담' 로펌 대표변호사 구속…\"증거인멸 염려\"","summary":"삼성전자 자회사 세메스의 웨이퍼 이송장치 설계도면 유출에 가담한 혐의를 받는 대형 로펌 대표변호사가 증거인멸 우려로 구속됐다.","category":"domestic","source":"연합뉴스","sourceUrl":"https://www.yna.co.kr/view/AKR20261202181600004","publishedAt":"2026-12-02T22:29:00+09:00"},{"id":"3","title":"김정은, 中톈진서 귀국길 오른 듯…첫 국빈방중 마무리","summary":"김정은 북한 국무위원장이 중국 톈진에서 전용열차를 타고 귀국길에 오른 것으로 파악됐다. 집권 후 첫 중국 국빈 방문 일정이 마무리된 것으로 보인다.","category":"world","source":"연합뉴스","sourceUrl":"https://www.yna.co.kr/amp/view/AKR20261203000200083","publishedAt":"2026-12-03T00:18:00+09:00"},{"id":"4","title":"An AI-assisted hacking campaign stole over 50,000 logins from 19,000 servers in 10 days","summary":"보안업체 CloudSEK은 React Server Components 취약점을 노린 React2Keys 캠페인이 열흘 동안 1만9천대 서버에서 5만건이 넘는 로그인 정보를 탈취했다고 보고했다.","category":"tech","source":"TechRadar","sourceUrl":"https://www.techradar.com/pro/security/an-ai-assisted-hacking-campaign-stole-over-50-000-logins-from-19-000-servers-in-10-days","publishedAt":"2026-12-01T17:00:00+00:00"},{"id":"5","title":"Anaconda Introduces On-Demand Vulnerability Remediation","summary":"Anaconda가 기업이 사용 중인 Python 패키지와 의존성의 취약점을 환경 호환성에 맞춰 패치하고 검증하는 주문형 취약점 개선 서비스를 발표했다.","category":"tech","source":"Anaconda","sourceUrl":"https://www.anaconda.com/press/introducing-vulnerability-remediation","publishedAt":"2026-12-01T16:58:00+00:00"},{"id":"6","title":"Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope","summary":"유럽우주국의 가이아 우주망원경이 약 20억개 별의 구조·운동·거리·특성을 담은 가장 포괄적인 3차원 은하수 지도 데이터를 공개했다.","category":"science","source":"AP","sourceUrl":"https://apnews.com/article/42889bec400d26921e33048c1b4d2ffd","publishedAt":"2026-12-02T09:00:33+00:00"},{"id":"7","title":"Hansa Biopharma announces publication of Phase 2 study results evaluating imlifidase in severe Guillain-Barré syndrome","summary":"중증 길랭-바레 증후군 환자를 대상으로 이믈리피다제를 평가한 2상 연구 결과가 NEJM Evidence에 게재됐다. 회사는 치료 후 빠른 기능 개선이 관찰됐다고 밝혔다.","category":"science","source":"Hansa Biopharma","sourceUrl":"https://www.hansabiopharma.com/files/Main/1219/4432054/2026-12-02-gbs-publication-eng-final.pdf","publishedAt":"2026-12-02T00:00:00+01:00"},{"id":"8","title":"Valve cancels Steam's February 2027 Next Fest as it faces deluge of AI-generated games","summary":"Valve가 행사 형식 개선이 2027년 1분기까지 완료되지 않을 것이라며 2027년 2월 Steam Next Fest를 취소했다. 개발자 대상 다음 행사는 6월로 예정됐다.","category":"gaming","source":"Tom's Hardware","sourceUrl":"https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format","publishedAt":"2026-12-01T12:59:11+00:00"},{"id":"9","title":"초경량 스트리밍 음성 합성기 ‘VelvetVoice’ 공개…CPU에서도 음성 복제 지원","summary":"[Audio] VelvetVoice는 1단계 플로 매칭 구조로 음성 복제, 저지연 스트리밍, 텍스트 지시 기반 음색·감정 제어를 지원하는 영어 TTS다. 모델카드 기준 GPU에서 실시간 대비 60~600배, CPU에서 2~20배 속도를 표방하며 모델은 CC-BY-4.0, 코드는 Apache-2.0으로 상업 이용 시 저작자 표시가 필요하다. HF API 기준 2026-11-28 공개됐다. cocy.io에서 쓸모: 로컬 NPC 대사나 사용자 맞춤 음성을 낮은 메모리 비용으로 즉시 합성하는 후보로 시험할 수 있다.","category":"ai-tech","source":"Hugging Face","sourceUrl":"https://huggingface.co/YatharthS/VelvetVoice","publishedAt":"2026-11-28T21:48:50.000Z"},{"id":"10","title":"450만 매개변수 아랍어 TTS ‘tiny-voca-arabic v2.1’ 공개…CPU·ONNX 실행","summary":"[Audio] tiny-voca-arabic v2.1은 현대 표준 아랍어용 453만 매개변수 TTS로, 네 가지 말투의 남녀 음성 8개와 24kHz 출력을 제공한다. 모델카드는 4개 CPU 스레드에서 실시간 대비 약 200배 생성을 제시하며 ONNX Runtime으로 실행할 수 있고 Apache-2.0 라이선스다. HF API 기준 2026-11-24 공개됐다. cocy.io에서 쓸모: 아랍어권 게임 안내·스토리·프로모션 음성을 서버 없이 생성하는 경량 현지화 파이프라인에 활용할 수 있다.","category":"ai-tech","source":"Hugging Face","sourceUrl":"https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1","publishedAt":"2026-11-24T21:46:44.000Z"},{"id":"11","title":"오프라인 음성 비서 묶음 ‘GigaEdge Models’ 공개…ASR·TTS·웨이크워드를 ONNX/TFLite로 통합","summary":"[Edge] GigaEdge Models는 러시아어 웨이크워드, 음성 인식, 발화 종료 감지, 남녀 TTS를 오프라인 비서 그래프로 묶은 엣지 배포용 모델 세트다. 웨이크워드는 TFLite, ASR·발화 종료·TTS는 ONNX Runtime을 사용하고 ASR 인코더는 INT8로 양자화됐다. HF API 기준 2026-11-25 공개, 저장소 메타 라이선스는 MIT이며 구성 요소별 고지는 모델카드에 정리돼 있다. cocy.io에서 쓸모: 네트워크 없이 동작하는 게임 음성 명령·응답 구조를 설계할 때 모듈 조합과 온디바이스 배포 방식을 참고할 수 있다.","category":"ai-tech","source":"Hugging Face","sourceUrl":"https://huggingface.co/ai-sage/GigaEdge-Models","publishedAt":"2026-11-25T20:31:40.000Z"},{"id":"12","title":"29B 영상 모델 PAN 2를 16.3GB로 줄인 ComfyUI용 NVFP4 빌드 공개","summary":"[Video] PAN2-NVFP4-ComfyUI는 PAN 2의 528개 선형층 가중치와 활성값을 4비트로 양자화해 29B 영상 모델을 16.33GB 파일로 줄인 비공식 ComfyUI 빌드다. 모델카드의 RTX 5090 측정에서 1248×704 영상 생성 시 공식 INT8보다 5초 클립은 16%, 20초 클립은 26% 빨랐고 텍스트·이미지 투 비디오 워크플로 3종을 제공한다. HF API 기준 2026-11-16 공개, Apache-2.0 라이선스다. cocy.io에서 쓸모: RTX 50 계열 한 장으로 게임 홍보 영상과 이미지 기반 애니메이션을 만드는 로컬 ComfyUI 파이프라인을 검토할 수 있다.","category":"ai-tech","source":"Hugging Face","sourceUrl":"https://huggingface.co/BennyDaBall/PAN2-NVFP4-ComfyUI","publishedAt":"2026-11-16T15:33:44.000Z"}]}
+{
+    "date": "2026-12-03",
+    "articles": [
+        {
+            "id": "1",
+            "title": "[2\ubcf4] '\uc0ac\uc0c1 \ucd5c\ub300' 825\uc870 \uaddc\ubaa8 \ub0b4\ub144\ub3c4 \uc608\uc0b0\uc548, \uad6d\ud68c \ubcf8\ud68c\uc758 \ud1b5\uacfc",
+            "summary": "2027\ub144\ub3c4 \uc608\uc0b0\uc548\uc774 \ubc95\uc815 \ucc98\ub9ac \uc2dc\ud55c\uc778 2\uc77c \uad6d\ud68c \ubcf8\ud68c\uc758\ub97c \ud1b5\uacfc\ud588\ub2e4. \ucd1d\uc9c0\ucd9c\uc740 \uc815\ubd80 \uc6d0\uc548\ubcf4\ub2e4 4\uc8701\ucc9c\uc5b5\uc6d0 \uc21c\uc99d\ub410\uace0 \ubbf8\ub798\ub300\uc751\uae30\uae08 \uc2e0\uc124\uc774 \ud3ec\ud568\ub410\ub2e4.",
+            "category": "economy",
+            "source": "\uc5f0\ud569\ub274\uc2a4",
+            "sourceUrl": "https://www.yna.co.kr/view/AKR20261202182300001",
+            "publishedAt": "2026-12-02T23:40:00+09:00"
+        },
+        {
+            "id": "2",
+            "title": "'\ubc18\ub3c4\uccb4\uae30\uc220 \uc720\ucd9c \uac00\ub2f4' \ub85c\ud38c \ub300\ud45c\ubcc0\ud638\uc0ac \uad6c\uc18d\u2026\"\uc99d\uac70\uc778\uba78 \uc5fc\ub824\"",
+            "summary": "\uc0bc\uc131\uc804\uc790 \uc790\ud68c\uc0ac \uc138\uba54\uc2a4\uc758 \uc6e8\uc774\ud37c \uc774\uc1a1\uc7a5\uce58 \uc124\uacc4\ub3c4\uba74 \uc720\ucd9c\uc5d0 \uac00\ub2f4\ud55c \ud610\uc758\ub97c \ubc1b\ub294 \ub300\ud615 \ub85c\ud38c \ub300\ud45c\ubcc0\ud638\uc0ac\uac00 \uc99d\uac70\uc778\uba78 \uc6b0\ub824\ub85c \uad6c\uc18d\ub410\ub2e4.",
+            "category": "domestic",
+            "source": "\uc5f0\ud569\ub274\uc2a4",
+            "sourceUrl": "https://www.yna.co.kr/view/AKR20261202181600004",
+            "publishedAt": "2026-12-02T22:29:00+09:00"
+        },
+        {
+            "id": "3",
+            "title": "\uae40\uc815\uc740, \u4e2d\ud188\uc9c4\uc11c \uadc0\uad6d\uae38 \uc624\ub978 \ub4ef\u2026\uccab \uad6d\ube48\ubc29\uc911 \ub9c8\ubb34\ub9ac",
+            "summary": "\uae40\uc815\uc740 \ubd81\ud55c \uad6d\ubb34\uc704\uc6d0\uc7a5\uc774 \uc911\uad6d \ud188\uc9c4\uc5d0\uc11c \uc804\uc6a9\uc5f4\ucc28\ub97c \ud0c0\uace0 \uadc0\uad6d\uae38\uc5d0 \uc624\ub978 \uac83\uc73c\ub85c \ud30c\uc545\ub410\ub2e4. \uc9d1\uad8c \ud6c4 \uccab \uc911\uad6d \uad6d\ube48 \ubc29\ubb38 \uc77c\uc815\uc774 \ub9c8\ubb34\ub9ac\ub41c \uac83\uc73c\ub85c \ubcf4\uc778\ub2e4.",
+            "category": "world",
+            "source": "\uc5f0\ud569\ub274\uc2a4",
+            "sourceUrl": "https://www.yna.co.kr/amp/view/AKR20261203000200083",
+            "publishedAt": "2026-12-03T00:18:00+09:00"
+        },
+        {
+            "id": "4",
+            "title": "An AI-assisted hacking campaign stole over 50,000 logins from 19,000 servers in 10 days",
+            "summary": "\ubcf4\uc548\uc5c5\uccb4 CloudSEK\uc740 React Server Components \ucde8\uc57d\uc810\uc744 \ub178\ub9b0 React2Keys \ucea0\ud398\uc778\uc774 \uc5f4\ud758 \ub3d9\uc548 1\ub9cc9\ucc9c\ub300 \uc11c\ubc84\uc5d0\uc11c 5\ub9cc\uac74\uc774 \ub118\ub294 \ub85c\uadf8\uc778 \uc815\ubcf4\ub97c \ud0c8\ucde8\ud588\ub2e4\uace0 \ubcf4\uace0\ud588\ub2e4.",
+            "category": "tech",
+            "source": "TechRadar",
+            "sourceUrl": "https://www.techradar.com/pro/security/an-ai-assisted-hacking-campaign-stole-over-50-000-logins-from-19-000-servers-in-10-days",
+            "publishedAt": "2026-12-01T17:00:00+00:00"
+        },
+        {
+            "id": "5",
+            "title": "Anaconda Introduces On-Demand Vulnerability Remediation",
+            "summary": "Anaconda\uac00 \uae30\uc5c5\uc774 \uc0ac\uc6a9 \uc911\uc778 Python \ud328\ud0a4\uc9c0\uc640 \uc758\uc874\uc131\uc758 \ucde8\uc57d\uc810\uc744 \ud658\uacbd \ud638\ud658\uc131\uc5d0 \ub9de\ucdb0 \ud328\uce58\ud558\uace0 \uac80\uc99d\ud558\ub294 \uc8fc\ubb38\ud615 \ucde8\uc57d\uc810 \uac1c\uc120 \uc11c\ube44\uc2a4\ub97c \ubc1c\ud45c\ud588\ub2e4.",
+            "category": "tech",
+            "source": "Anaconda",
+            "sourceUrl": "https://www.anaconda.com/press/introducing-vulnerability-remediation",
+            "publishedAt": "2026-12-01T16:58:00+00:00"
+        },
+        {
+            "id": "6",
+            "title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
+            "summary": "\uc720\ub7fd\uc6b0\uc8fc\uad6d\uc758 \uac00\uc774\uc544 \uc6b0\uc8fc\ub9dd\uc6d0\uacbd\uc774 \uc57d 20\uc5b5\uac1c \ubcc4\uc758 \uad6c\uc870\u00b7\uc6b4\ub3d9\u00b7\uac70\ub9ac\u00b7\ud2b9\uc131\uc744 \ub2f4\uc740 \uac00\uc7a5 \ud3ec\uad04\uc801\uc778 3\ucc28\uc6d0 \uc740\ud558\uc218 \uc9c0\ub3c4 \ub370\uc774\ud130\ub97c \uacf5\uac1c\ud588\ub2e4.",
+            "category": "science",
+            "source": "AP",
+            "sourceUrl": "https://apnews.com/article/42889bec400d26921e33048c1b4d2ffd",
+            "publishedAt": "2026-12-02T09:00:33+00:00"
+        },
+        {
+            "id": "7",
+            "title": "Hansa Biopharma announces publication of Phase 2 study results evaluating imlifidase in severe Guillain-Barr\u00e9 syndrome",
+            "summary": "\uc911\uc99d \uae38\ub7ad-\ubc14\ub808 \uc99d\ud6c4\uad70 \ud658\uc790\ub97c \ub300\uc0c1\uc73c\ub85c \uc774\ubbc8\ub9ac\ud53c\ub2e4\uc81c\ub97c \ud3c9\uac00\ud55c 2\uc0c1 \uc5f0\uad6c \uacb0\uacfc\uac00 NEJM Evidence\uc5d0 \uac8c\uc7ac\ub410\ub2e4. \ud68c\uc0ac\ub294 \uce58\ub8cc \ud6c4 \ube60\ub978 \uae30\ub2a5 \uac1c\uc120\uc774 \uad00\ucc30\ub410\ub2e4\uace0 \ubc1d\ud614\ub2e4.",
+            "category": "science",
+            "source": "Hansa Biopharma",
+            "sourceUrl": "https://www.hansabiopharma.com/files/Main/1219/4432054/2026-12-02-gbs-publication-eng-final.pdf",
+            "publishedAt": "2026-12-02T00:00:00+01:00"
+        },
+        {
+            "id": "8",
+            "title": "Valve cancels Steam's February 2027 Next Fest as it faces deluge of AI-generated games",
+            "summary": "Valve\uac00 \ud589\uc0ac \ud615\uc2dd \uac1c\uc120\uc774 2027\ub144 1\ubd84\uae30\uae4c\uc9c0 \uc644\ub8cc\ub418\uc9c0 \uc54a\uc744 \uac83\uc774\ub77c\uba70 2027\ub144 2\uc6d4 Steam Next Fest\ub97c \ucde8\uc18c\ud588\ub2e4. \uac1c\ubc1c\uc790 \ub300\uc0c1 \ub2e4\uc74c \ud589\uc0ac\ub294 6\uc6d4\ub85c \uc608\uc815\ub410\ub2e4.",
+            "category": "gaming",
+            "source": "Tom's Hardware",
+            "sourceUrl": "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
+            "publishedAt": "2026-12-01T12:59:11+00:00"
+        },
+        {
+            "id": "9",
+            "title": "\ucd08\uacbd\ub7c9 \uc2a4\ud2b8\ub9ac\ubc0d \uc74c\uc131 \ud569\uc131\uae30 \u2018VelvetVoice\u2019 \uacf5\uac1c\u2026CPU\uc5d0\uc11c\ub3c4 \uc74c\uc131 \ubcf5\uc81c \uc9c0\uc6d0",
+            "summary": "[Audio] VelvetVoice\ub294 1\ub2e8\uacc4 \ud50c\ub85c \ub9e4\uce6d \uad6c\uc870\ub85c \uc74c\uc131 \ubcf5\uc81c, \uc800\uc9c0\uc5f0 \uc2a4\ud2b8\ub9ac\ubc0d, \ud14d\uc2a4\ud2b8 \uc9c0\uc2dc \uae30\ubc18 \uc74c\uc0c9\u00b7\uac10\uc815 \uc81c\uc5b4\ub97c \uc9c0\uc6d0\ud558\ub294 \uc601\uc5b4 TTS\ub2e4. \ubaa8\ub378\uce74\ub4dc \uae30\uc900 GPU\uc5d0\uc11c \uc2e4\uc2dc\uac04 \ub300\ube44 60~600\ubc30, CPU\uc5d0\uc11c 2~20\ubc30 \uc18d\ub3c4\ub97c \ud45c\ubc29\ud558\uba70 \ubaa8\ub378\uc740 CC-BY-4.0, \ucf54\ub4dc\ub294 Apache-2.0\uc73c\ub85c \uc0c1\uc5c5 \uc774\uc6a9 \uc2dc \uc800\uc791\uc790 \ud45c\uc2dc\uac00 \ud544\uc694\ud558\ub2e4. HF API \uae30\uc900 2026-11-28 \uacf5\uac1c\ub410\ub2e4. cocy.io\uc5d0\uc11c \uc4f8\ubaa8: \ub85c\uceec NPC \ub300\uc0ac\ub098 \uc0ac\uc6a9\uc790 \ub9de\ucda4 \uc74c\uc131\uc744 \ub0ae\uc740 \uba54\ubaa8\ub9ac \ube44\uc6a9\uc73c\ub85c \uc989\uc2dc \ud569\uc131\ud558\ub294 \ud6c4\ubcf4\ub85c \uc2dc\ud5d8\ud560 \uc218 \uc788\ub2e4.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/YatharthS/VelvetVoice",
+            "publishedAt": "2026-11-28T21:48:50.000Z"
+        },
+        {
+            "id": "10",
+            "title": "450\ub9cc \ub9e4\uac1c\ubcc0\uc218 \uc544\ub78d\uc5b4 TTS \u2018tiny-voca-arabic v2.1\u2019 \uacf5\uac1c\u2026CPU\u00b7ONNX \uc2e4\ud589",
+            "summary": "[Audio] tiny-voca-arabic v2.1\uc740 \ud604\ub300 \ud45c\uc900 \uc544\ub78d\uc5b4\uc6a9 453\ub9cc \ub9e4\uac1c\ubcc0\uc218 TTS\ub85c, \ub124 \uac00\uc9c0 \ub9d0\ud22c\uc758 \ub0a8\ub140 \uc74c\uc131 8\uac1c\uc640 24kHz \ucd9c\ub825\uc744 \uc81c\uacf5\ud55c\ub2e4. \ubaa8\ub378\uce74\ub4dc\ub294 4\uac1c CPU \uc2a4\ub808\ub4dc\uc5d0\uc11c \uc2e4\uc2dc\uac04 \ub300\ube44 \uc57d 200\ubc30 \uc0dd\uc131\uc744 \uc81c\uc2dc\ud558\uba70 ONNX Runtime\uc73c\ub85c \uc2e4\ud589\ud560 \uc218 \uc788\uace0 Apache-2.0 \ub77c\uc774\uc120\uc2a4\ub2e4. HF API \uae30\uc900 2026-11-24 \uacf5\uac1c\ub410\ub2e4. cocy.io\uc5d0\uc11c \uc4f8\ubaa8: \uc544\ub78d\uc5b4\uad8c \uac8c\uc784 \uc548\ub0b4\u00b7\uc2a4\ud1a0\ub9ac\u00b7\ud504\ub85c\ubaa8\uc158 \uc74c\uc131\uc744 \uc11c\ubc84 \uc5c6\uc774 \uc0dd\uc131\ud558\ub294 \uacbd\ub7c9 \ud604\uc9c0\ud654 \ud30c\uc774\ud504\ub77c\uc778\uc5d0 \ud65c\uc6a9\ud560 \uc218 \uc788\ub2e4.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1",
+            "publishedAt": "2026-11-24T21:46:44.000Z"
+        },
+        {
+            "id": "11",
+            "title": "\uc624\ud504\ub77c\uc778 \uc74c\uc131 \ube44\uc11c \ubb36\uc74c \u2018GigaEdge Models\u2019 \uacf5\uac1c\u2026ASR\u00b7TTS\u00b7\uc6e8\uc774\ud06c\uc6cc\ub4dc\ub97c ONNX/TFLite\ub85c \ud1b5\ud569",
+            "summary": "[Edge] GigaEdge Models\ub294 \ub7ec\uc2dc\uc544\uc5b4 \uc6e8\uc774\ud06c\uc6cc\ub4dc, \uc74c\uc131 \uc778\uc2dd, \ubc1c\ud654 \uc885\ub8cc \uac10\uc9c0, \ub0a8\ub140 TTS\ub97c \uc624\ud504\ub77c\uc778 \ube44\uc11c \uadf8\ub798\ud504\ub85c \ubb36\uc740 \uc5e3\uc9c0 \ubc30\ud3ec\uc6a9 \ubaa8\ub378 \uc138\ud2b8\ub2e4. \uc6e8\uc774\ud06c\uc6cc\ub4dc\ub294 TFLite, ASR\u00b7\ubc1c\ud654 \uc885\ub8cc\u00b7TTS\ub294 ONNX Runtime\uc744 \uc0ac\uc6a9\ud558\uace0 ASR \uc778\ucf54\ub354\ub294 INT8\ub85c \uc591\uc790\ud654\ub410\ub2e4. HF API \uae30\uc900 2026-11-25 \uacf5\uac1c, \uc800\uc7a5\uc18c \uba54\ud0c0 \ub77c\uc774\uc120\uc2a4\ub294 MIT\uc774\uba70 \uad6c\uc131 \uc694\uc18c\ubcc4 \uace0\uc9c0\ub294 \ubaa8\ub378\uce74\ub4dc\uc5d0 \uc815\ub9ac\ub3fc \uc788\ub2e4. cocy.io\uc5d0\uc11c \uc4f8\ubaa8: \ub124\ud2b8\uc6cc\ud06c \uc5c6\uc774 \ub3d9\uc791\ud558\ub294 \uac8c\uc784 \uc74c\uc131 \uba85\ub839\u00b7\uc751\ub2f5 \uad6c\uc870\ub97c \uc124\uacc4\ud560 \ub54c \ubaa8\ub4c8 \uc870\ud569\uacfc \uc628\ub514\ubc14\uc774\uc2a4 \ubc30\ud3ec \ubc29\uc2dd\uc744 \ucc38\uace0\ud560 \uc218 \uc788\ub2e4.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/ai-sage/GigaEdge-Models",
+            "publishedAt": "2026-11-25T20:31:40.000Z"
+        },
+        {
+            "id": "12",
+            "title": "29B \uc601\uc0c1 \ubaa8\ub378 PAN 2\ub97c 16.3GB\ub85c \uc904\uc778 ComfyUI\uc6a9 NVFP4 \ube4c\ub4dc \uacf5\uac1c",
+            "summary": "[Video] PAN2-NVFP4-ComfyUI\ub294 PAN 2\uc758 528\uac1c \uc120\ud615\uce35 \uac00\uc911\uce58\uc640 \ud65c\uc131\uac12\uc744 4\ube44\ud2b8\ub85c \uc591\uc790\ud654\ud574 29B \uc601\uc0c1 \ubaa8\ub378\uc744 16.33GB \ud30c\uc77c\ub85c \uc904\uc778 \ube44\uacf5\uc2dd ComfyUI \ube4c\ub4dc\ub2e4. \ubaa8\ub378\uce74\ub4dc\uc758 RTX 5090 \uce21\uc815\uc5d0\uc11c 1248\u00d7704 \uc601\uc0c1 \uc0dd\uc131 \uc2dc \uacf5\uc2dd INT8\ubcf4\ub2e4 5\ucd08 \ud074\ub9bd\uc740 16%, 20\ucd08 \ud074\ub9bd\uc740 26% \ube68\ub790\uace0 \ud14d\uc2a4\ud2b8\u00b7\uc774\ubbf8\uc9c0 \ud22c \ube44\ub514\uc624 \uc6cc\ud06c\ud50c\ub85c 3\uc885\uc744 \uc81c\uacf5\ud55c\ub2e4. HF API \uae30\uc900 2026-11-16 \uacf5\uac1c, Apache-2.0 \ub77c\uc774\uc120\uc2a4\ub2e4. cocy.io\uc5d0\uc11c \uc4f8\ubaa8: RTX 50 \uacc4\uc5f4 \ud55c \uc7a5\uc73c\ub85c \uac8c\uc784 \ud64d\ubcf4 \uc601\uc0c1\uacfc \uc774\ubbf8\uc9c0 \uae30\ubc18 \uc560\ub2c8\uba54\uc774\uc158\uc744 \ub9cc\ub4dc\ub294 \ub85c\uceec ComfyUI \ud30c\uc774\ud504\ub77c\uc778\uc744 \uac80\ud1a0\ud560 \uc218 \uc788\ub2e4.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/BennyDaBall/PAN2-NVFP4-ComfyUI",
+            "publishedAt": "2026-11-16T15:33:44.000Z"
+        },
+        {
+            "id": "13",
+            "title": "스마트폰 NPU용 SANA-Video LiteRT 빌드 공개…안드로이드에서 5초 영상 생성",
+            "summary": "[Video] SANA-Video-LiteRT-NPU는 SANA-Video 2B를 LiteRT로 변환하고 MediaTek MT6989·MT6991·MT6993와 Google Tensor G5·G6 NPU용으로 사전 컴파일한 안드로이드 빌드다. 832×480 해상도에서 17프레임과 81프레임 구성을 제공하며, HF API 확인값은 createdAt 2026-11-28, lastModified 2026-12-02, license apache-2.0이다. 단, 포함된 LTX-2 VAE 디코더에는 Lightricks 별도 라이선스가 적용된다. cocy.io에서 쓸모: 서버 없이 모바일에서 짧은 게임 홍보 루프나 배경 영상을 만드는 온디바이스 실험 기반으로 쓸 수 있다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/timmyboy26/SANA-Video-LiteRT-NPU",
+            "publishedAt": "2026-12-02T16:05:59.000Z"
+        },
+        {
+            "id": "14",
+            "title": "브라우저용 31M 영어 TTS 'Phonon' Q8 GGUF 고정 배포본 공개",
+            "summary": "[Audio] ryusei-46/phonon-31m-en은 Gradium의 Phonon 31M 영어 TTS에서 브라우저 실행에 필요한 Q8 GGUF·토크나이저·설정·라이선스만 특정 커밋으로 고정한 배포본이다. Q8 모델 파일은 약 64.5MB이며 npm phonon-tts와 함께 쓸 수 있다. HF API 확인값은 createdAt 2026-12-03, lastModified 2026-12-03, license apache-2.0이다. cocy.io에서 쓸모: 웹 게임 NPC의 짧은 영어 대사를 서버 호출 없이 브라우저에서 합성하는 초경량 후보로 바로 시험할 수 있다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/ryusei-46/phonon-31m-en",
+            "publishedAt": "2026-12-03T01:51:45.000Z"
+        },
+        {
+            "id": "15",
+            "title": "Pocket TTS 다국어 ONNX INT8 배포본 공개…브라우저에서 4개 언어 합성",
+            "summary": "[Audio] pocket-tts-onnx-int8은 Kyutai Pocket TTS의 독일어·스페인어·포르투갈어·이탈리아어 ONNX INT8 가중치와 토크나이저를 브라우저용으로 묶은 배포본이다. 음성 복제용 mimi_encoder는 포함하지 않으며 ONNX Runtime Web에서 실행하도록 구성됐다. HF API 확인값은 createdAt 2026-12-03, lastModified 2026-12-03, license cc-by-4.0으로 상업 사용 시 저작자 표시가 필요하다. cocy.io에서 쓸모: 유럽권 게임 안내 음성을 클라이언트에서 생성해 현지화 음성 파일 제작 비용을 줄일 수 있다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/ryusei-46/pocket-tts-onnx-int8",
+            "publishedAt": "2026-12-03T01:52:25.000Z"
+        },
+        {
+            "id": "16",
+            "title": "Inworld Voice Isolator의 Apple Silicon용 Core ML 변환본 공개",
+            "summary": "[Audio] Inworld Voice Isolator v1 Core ML은 48kHz 모노 녹음에서 목소리를 분리하는 64M 모델을 Apple Silicon용 22개 Core ML 단계로 컴파일한 배포본이다. 8초 창과 2초 중첩 처리, Swift 런타임 패치를 함께 제공한다. HF API 확인값은 createdAt 2026-11-24, lastModified 2026-11-24, license apache-2.0이다. cocy.io에서 쓸모: 맥에서 녹음한 게임 대사와 홍보 영상 보이스를 클라우드 업로드 없이 정리하는 전처리 단계로 붙일 수 있다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/aufklarer/Inworld-Voice-Isolator-v1-CoreML",
+            "publishedAt": "2026-11-24T13:42:48.000Z"
+        },
+        {
+            "id": "17",
+            "title": "llama.cpp 1.1.0 출시…TTS·음악·풀듀플렉스 음성 모델 지원 대폭 확대",
+            "summary": "[Tool] llama.cpp 1.1.0은 Kokoro·Zonos3-Mini·tiny-voca TTS, MiniMax-Music3·YuE2 음악 생성, Fish S2·VoxCPM2·Higgs Audio v3, Kyutai Hibiki/Moshi 실시간 풀듀플렉스 음성을 추가했다. 모델별 언어·음성·참조 발화를 지정하는 TTS 옵션과 목표 크기 기반 자동 양자화도 포함한다. 공식 GitHub 릴리스는 2026-11-26 공개됐고 저장소 라이선스는 MIT다. cocy.io에서 쓸모: 여러 로컬 음성·음악 모델을 단일 GGUF 추론 엔진과 서버 API로 묶어 게임 오디오 생성 파이프라인을 단순화할 수 있다.",
+            "category": "ai-tech",
+            "source": "GitHub",
+            "sourceUrl": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
+            "publishedAt": "2026-11-26T09:16:47Z"
+        }
+    ]
+}
