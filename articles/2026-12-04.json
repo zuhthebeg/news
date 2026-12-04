@@ -81,6 +81,51 @@
       "source": "PocketGamer.biz",
       "sourceUrl": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
       "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "10",
+      "title": "미니맥스 H3 이미지 생성을 2단계로 줄이는 pDMD 로라 공개",
+      "summary": "[Image] MiniMax-H3-Image용 pDMD 로라는 기존 6단계 고정 스케줄 대신 2번의 디노이징 평가로 이미지를 완성하도록 증류됐으며, Diffusers 로라와 ComfyUI용 단일 체크포인트·워크플로를 함께 제공한다. HF API 기준 2026-11-10 공개됐고 라이선스는 Apache-2.0이다. cocy.io에서 쓸모: 고해상도 게임 카드와 홍보 이미지의 프롬프트·시드 반복 시간을 줄이는 ComfyUI 가속 옵션으로 시험할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/akhaliq/minimax-h3-image-pdmd-2step",
+      "publishedAt": "2026-11-10T15:21:45.000Z"
+    },
+    {
+      "id": "11",
+      "title": "영상·오디오 생성 프롬프트를 다듬는 젬마4 기반 모델 공개",
+      "summary": "[Video] Gemma4-for-MiniMax-H3-Prompt-Extend는 Gemma 4 12B IT를 미세조정해 텍스트·첫 프레임·마지막 프레임·참조 이미지 조건을 장면, 동작, 카메라와 소리 설명으로 재구성하며 BF16·FP8·INT8 버전과 ComfyUI 워크플로를 제공한다. HF API 기준 2026-11-16 공개됐고 라이선스는 Apache-2.0이다. cocy.io에서 쓸모: 짧은 한국어 아이디어를 영상 생성기에 맞는 구조화 프롬프트로 자동 확장해 게임 홍보 클립 제작의 수작업을 줄일 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+      "publishedAt": "2026-11-16T02:49:24.000Z"
+    },
+    {
+      "id": "12",
+      "title": "완2.1 VACE 영상 편집 모델의 1.47GB GGUF 양자화판 공개",
+      "summary": "[Video] Wan2.1-VACE-1.3B-GGUF는 텍스트·참조 영상 생성과 포즈·깊이·마스크 기반 영상 편집 모델을 F16부터 Q4_K_M까지 단일 GGUF로 변환했으며, Q4_K_M 파일은 1.47GB다. stable-diffusion.cpp와 ComfyUI-GGUF에서 실행할 수 있고 HF API 기준 2026-11-22 공개, Apache-2.0 라이선스다. cocy.io에서 쓸모: 제한된 VRAM의 로컬 장비에서 게임 영상의 포즈·마스크 편집 파이프라인을 검증하는 경량 후보가 된다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/moonbox-dev/Wan2.1-VACE-1.3B-GGUF",
+      "publishedAt": "2026-11-22T21:17:02.000Z"
+    },
+    {
+      "id": "13",
+      "title": "이미지·영상 해상도와 프레임률을 한 번에 높이는 스텝 업스케일러 공개",
+      "summary": "[Tool] Steppe-Wan2.1은 Wan 2.1 계열 VAE 잠재공간에서 이미지·영상 해상도를 2배로 높이고 영상 프레임률도 2배로 보간하는 생성형 업스케일러다. 기본 222M 모델은 1단계 추론을 지원하며 ComfyUI 노드와 예제 워크플로가 제공된다. HF API 기준 2026-11-21 공개됐고 라이선스는 MIT다. cocy.io에서 쓸모: 생성한 게임 트레일러를 별도 재생성 없이 고해상도·고프레임률로 후처리하는 로컬 파이프라인에 붙일 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/TensorForger/Steppe-Wan2.1",
+      "publishedAt": "2026-11-21T01:47:43.000Z"
+    },
+    {
+      "id": "14",
+      "title": "모스 이미지용 오픈포즈 제어 로라 공개",
+      "summary": "[Image] MOSS-Image-pose-control-lora는 DWPose·OpenPose의 몸·손·얼굴 키포인트를 구조 조건으로 받아 프롬프트의 캐릭터·의상·장면을 해당 자세에 맞춰 생성하는 ControlNet형 로라다. ComfyUI 워크플로와 가중치를 제공하며 HF API 기준 2026-11-10 공개, Apache-2.0 라이선스다. cocy.io에서 쓸모: 같은 캐릭터를 지정한 전투·승리·패배 자세로 반복 제작하는 게임 일러스트 파이프라인에 활용할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/thedeoxen/MOSS-Image-pose-control-lora",
+      "publishedAt": "2026-11-10T04:10:35.000Z"
     }
   ]
 }

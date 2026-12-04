@@ -2206,6 +2206,33 @@
       "url": "https://github.com/Funovate-Technology/pixvibe-skills",
       "tags": ["browser", "image-tools", "pdf", "privacy"],
       "addedAt": "2026-12-03"
+    },
+    {
+      "title": "Browserless Web Scraper",
+      "description": "자바스크립트·쿠키 장벽·일반적인 봇 차단이 있는 페이지를 클라우드 브라우저로 렌더링해 마크다운으로 수집하는 OpenClaw SKILL.md 패키지.\n단일 페이지 읽기부터 검색·사이트 URL 지도·범위 크롤링까지 Browserless MCP 도구를 작업 규모에 맞게 선택한다.",
+      "icon": "🕸️",
+      "category": "data",
+      "url": "https://github.com/browserless/browserless-mcp/tree/main/openclaw/clawhub-skills/browserless-web-scraper",
+      "tags": ["web-scraping", "browserless", "mcp", "openclaw"],
+      "addedAt": "2026-12-04"
+    },
+    {
+      "title": "Botkits Motion Picker",
+      "description": "페이지·다이어그램·짧은 영상에 필요한 애니메이션 라이브러리를 하나만 고르고 차분함·빠름·장난스러움 프리셋을 적용하는 SKILL.md 패키지.\n라이선스 함정과 prefers-reduced-motion을 함께 점검해 과도한 움직임 없이 접근 가능한 모션을 설계한다.",
+      "icon": "🎞️",
+      "category": "dev",
+      "url": "https://github.com/botkitsdev/botkits/tree/main/skills/design/botkits-motion-picker",
+      "tags": ["animation", "accessibility", "frontend", "skill-md"],
+      "addedAt": "2026-12-04"
+    },
+    {
+      "title": "Botkits Source Check",
+      "description": "게시 전 초안의 수치·날짜·인용·비교 등 검증 가능한 주장을 원출처까지 추적하고 정확성 상태를 매기는 SKILL.md 패키지.\n근거 부족 문장을 임의로 고치지 않고 출처 보강·표현 완화·삭제 권고와 발행 준비 판정을 보고한다.",
+      "icon": "🔎",
+      "category": "productivity",
+      "url": "https://github.com/botkitsdev/botkits/tree/main/skills/writing/botkits-source-check",
+      "tags": ["fact-check", "sources", "writing", "skill-md"],
+      "addedAt": "2026-12-04"
     }
   ]
 }
