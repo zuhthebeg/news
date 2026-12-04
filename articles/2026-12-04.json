@@ -126,6 +126,51 @@
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/thedeoxen/MOSS-Image-pose-control-lora",
       "publishedAt": "2026-11-10T04:10:35.000Z"
+    },
+    {
+      "id": "15",
+      "title": "ACE-Step 1.5 로컬 음악 생성용 GGUF Q8_0 묶음 공개",
+      "summary": "[Audio] mixmate/ace-step-1.5-gguf는 ACE-Step 1.5의 2B·4B DiT와 1.7B·4B LM을 acestep.cpp용 Q8_0 GGUF로 변환한 오프라인 음악 생성 묶음이다. 모델카드 기준 표준 티어는 5.6GB이며, HF API 확인값은 최초 공개 2026-12-03T22:22:22Z·최종 수정 2026-12-03T22:24:12Z·MIT다. cocy.io에서 쓸모: RTX 로컬 환경에서 게임 BGM 초안과 루프 소재를 계정·API 비용 없이 반복 생성하는 후보로 바로 시험할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/mixmate/ace-step-1.5-gguf",
+      "publishedAt": "2026-12-03T22:22:22.000Z"
+    },
+    {
+      "id": "16",
+      "title": "CosyVoice 3 0.5B의 RTX용 TensorRT 엔진 공개",
+      "summary": "[Audio] Fun-CosyVoice3-0.5B-2512-TensorRT는 음성 복제·다국어 TTS용 CosyVoice 3을 RTX 30·40·50 시리즈에서 재빌드 없이 쓰도록 만든 TensorRT 10.13+ 엔진이다. 모델카드의 FP16 벤치마크는 4.7GB 사용과 RTF 0.37~0.38이며, HF API 확인값은 최초 공개 2026-12-04T01:29:00Z·최종 수정 2026-12-04T01:31:00Z·Apache-2.0이다. cocy.io에서 쓸모: 게임 캐릭터 대사와 프로토타입 보이스를 현재 RTX 3080 Ti에서 빠르게 합성하는 로컬 TTS 후보가 된다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/moonbox-dev/Fun-CosyVoice3-0.5B-2512-TensorRT",
+      "publishedAt": "2026-12-04T01:29:00.000Z"
+    },
+    {
+      "id": "17",
+      "title": "SeedVR2 3B 영상 복원·업스케일용 TensorRT 엔진 공개",
+      "summary": "[Video] SeedVR2-3B-TensorRT는 ByteDance Seed의 원스텝 확산 영상 복원·초해상도 모델을 Ampere 이후 RTX용 TensorRT 엔진으로 패키징했다. 모델카드 벤치마크는 클립당 24~28초·피크 10.7GB이며, HF API 확인값은 최초 공개 2026-12-03T13:27:55Z·최종 수정 2026-12-03T13:32:52Z·Apache-2.0이다. cocy.io에서 쓸모: 생성형 게임 홍보 영상과 저해상도 플레이 캡처를 12GB RTX 장비에서 복원하는 후처리 후보로 검증할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/moonbox-dev/SeedVR2-3B-TensorRT",
+      "publishedAt": "2026-12-03T13:27:55.000Z"
+    },
+    {
+      "id": "18",
+      "title": "FLUX.2 klein 4B의 안드로이드 오프라인 GGUF 번들 공개",
+      "summary": "[Edge] FLUX.2-klein-4B-GGUF는 Q4_0 이미지 모델, Q3_K_S 텍스트 인코더, 경량 VAE를 묶어 stable-diffusion.cpp 기반 안드로이드 오프라인 생성과 사진 리스타일을 겨냥한다. HF API 확인값은 최초 공개 2026-12-03T19:04:28Z·최종 수정 2026-12-03T19:04:30Z·Apache-2.0이다. cocy.io에서 쓸모: 서버 호출 없이 모바일에서 게임 카드·캐릭터 변형을 생성하는 엣지 기능의 기술 타당성을 빠르게 평가할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/LlamaPal/FLUX.2-klein-4B-GGUF",
+      "publishedAt": "2026-12-03T19:04:28.000Z"
+    },
+    {
+      "id": "19",
+      "title": "1.1GB VRAM급 256px 이미지 모델 Hanabi 0.3B 공개",
+      "summary": "[Image] Hanabi-0.3B는 영어 프롬프트로 사진·일러스트를 만드는 256×256 경량 확산 모델이며, 모델카드는 BF16 추론 피크 약 1.10GB와 전체 추론 시스템 0.46B를 명시한다. HF API 확인값은 최초 공개 2026-12-04T02:48:13Z·최종 수정 2026-12-04T02:53:27Z·Apache-2.0이다. cocy.io에서 쓸모: 저사양 로컬 장비에서 아이콘·플레이스홀더·게임 콘셉트 썸네일을 대량 생성하는 초경량 베이스라인으로 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/KEMO16858/Hanabi-0.3B",
+      "publishedAt": "2026-12-04T02:48:13.000Z"
     }
   ]
 }
