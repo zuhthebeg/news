@@ -2233,6 +2233,33 @@
       "url": "https://github.com/botkitsdev/botkits/tree/main/skills/writing/botkits-source-check",
       "tags": ["fact-check", "sources", "writing", "skill-md"],
       "addedAt": "2026-12-04"
+    },
+    {
+      "title": "Visual Explainer",
+      "description": "시스템·코드 변경·계획·데이터를 한눈에 이해되는 자체 포함 HTML 시각 설명으로 바꾸는 SKILL.md 패키지.\n다이어그램·비교표·슬라이드·애니메이션·내레이션 MP4까지 만들고 브라우저 렌더 검증 절차도 함께 제공한다.",
+      "icon": "🧭",
+      "category": "dev",
+      "url": "https://github.com/nicobailon/visual-explainer",
+      "tags": ["visualization", "diagram", "html", "skill-md"],
+      "addedAt": "2026-12-05"
+    },
+    {
+      "title": "Text to CAD",
+      "description": "자연어 요구를 build123d 기반 파라메트릭 3D 부품·조립체·2D 절단 도면으로 구현하는 SKILL.md 모음.\nSTEP·STL·3MF·GLB·DXF 입출력, 치수 검사, 기구 동작, 제조 가능성 점검까지 에이전트 작업 절차로 묶었다.",
+      "icon": "📐",
+      "category": "dev",
+      "url": "https://github.com/earthtojake/text-to-cad",
+      "tags": ["cad", "3d", "manufacturing", "skill-md"],
+      "addedAt": "2026-12-05"
+    },
+    {
+      "title": "Agent Video Toolkit",
+      "description": "장면 명세 하나로 음성·이미지·클립·음악·자막을 조립하고 품질 검사를 거친 MP4를 만드는 에이전트용 SKILL.md 툴킷.\n짧은 설명 영상 자동 작업과 Remotion·Blender·FFmpeg 기반 세션형 제작을 모두 지원한다.",
+      "icon": "🎬",
+      "category": "media",
+      "url": "https://github.com/digitalsamba/agent-video-toolkit",
+      "tags": ["video", "automation", "remotion", "skill-md"],
+      "addedAt": "2026-12-05"
     }
   ]
 }
