@@ -256,7 +256,8 @@ async function factCheck(btn) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        model: "spark",
+        model: "gpt-6.2-sol",
+        response_format: { type: "json_object" },
         messages: [
           {
             role: "system",
@@ -291,6 +292,7 @@ JSON에 journalist_name, journalist_media 필드 추가.
     });
 
     const data = await res.json();
+    if (!res.ok || data.model !== "gpt-6.2-sol") throw new Error("AI 분석 실패");
     const text = data.choices?.[0]?.message?.content || "";
     const match = text.match(/\{[\s\S]*\}/);
     if (!match) throw new Error("파싱 실패");
