@@ -2260,6 +2260,15 @@
       "url": "https://github.com/digitalsamba/agent-video-toolkit",
       "tags": ["video", "automation", "remotion", "skill-md"],
       "addedAt": "2026-12-05"
+    },
+    {
+      "title": "Cloudflare DNS & Tunnels (cf CLI)",
+      "description": "공식 cf CLI로 Cloudflare DNS 레코드·터널 호스트네임을 관리하고 DNS·SSL·Access 오류를 진단하는 SKILL.md.\n삭제·zone apex 등 위험 작업은 조회→백업→드라이런→확인 순으로 진행하는 안전 절차를 포함한다.",
+      "icon": "☁️",
+      "category": "dev",
+      "url": "https://clawhub.ai/macman321/skills/cf-dns-tunnels",
+      "tags": ["cloudflare", "dns", "tunnel", "devops"],
+      "addedAt": "2026-12-06"
     }
   ]
 }
