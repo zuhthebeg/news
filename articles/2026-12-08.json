@@ -81,6 +81,42 @@
       "source": "BBC",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wcENzNHdOalZRM0FQdDhWRGctZHV0UzJFRGtzN2R2UUxXZGJkMkdDSFdpcWhLeVZfY1dOQmt1UFIyeUlXdnhrUkNtUl9rMHZkSU5FMEwtcEY0dUU?oc=5",
       "publishedAt": "2026-12-06T10:17:43Z"
+    },
+    {
+      "id": "10",
+      "title": "NVIDIA SANA-Video 2.5 공개 — 16B 모델로 소리까지 동시 생성하는 영상 생성",
+      "summary": "[Video] SANA-Video 2.5는 NVIDIA의 하이브리드 선형 어텐션 백본을 16B로 확장한 영상 생성 모델로, 14B 영상 스트림과 2B 오디오 스트림을 함께 학습시켜 5~15초 768p 영상에 입체음향·대화·음악까지 동시에 생성한다. 8~4스텝으로 증류한 버전은 단일 GPU에서 실시간보다 빠르게 동작한다. HF 확인: createdAt 2026-11-30, license apache-2.0. cocy.io에서 쓸모: 게임 트레일러나 홍보 영상에 배경음까지 한 번에 뽑아내는 파이프라인으로 검토할 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+      "publishedAt": "2026-11-30T10:53:11.000Z"
+    },
+    {
+      "id": "11",
+      "title": "Higgsfield 오픈소스 대체 'Open-Higgsfield' 공개 — 240여개 모델을 한 앱에서",
+      "summary": "[Tool] Open-Higgsfield는 Seedance·Kling·Veo·FLUX·Wan·MiniMax 등 240여개 이미지·영상·오디오 모델을 CLI·MCP·데스크톱 앱으로 한 번에 쓸 수 있게 묶은 오픈소스 스튜디오로, 자체 콘텐츠 필터 없이 셀프호스팅이나 자기 GPU에서 돌릴 수 있다. GitHub 확인: 2026-12-04 공개, license MIT. cocy.io에서 쓸모: 여러 생성 모델을 API 키 하나로 실험할 때 모델별 개별 세팅 없이 빠르게 비교해볼 수 있는 허브로 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/synvia-corp/Open-Higgsfield",
+      "publishedAt": "2026-12-04T00:36:38.000Z"
+    },
+    {
+      "id": "12",
+      "title": "화웨이 MACaQ 양자화 공개 — 122B 모델도 64분·32GB로 GGUF 변환",
+      "summary": "[Edge] MACaQ는 텍스트뿐 아니라 이미지·영상·오디오 모델까지 llama.cpp·vLLM·Diffusers·PyTorch에서 양자화·구동할 수 있는 모델-무관 보정 양자화 기법으로, 122B 모델을 32.5GB 메모리로 64분 안에 양자화하며 AAAI 2027 채택을 공식 발표했다. GitHub 확인: 2026-11-10 공개, license apache-2.0. cocy.io에서 쓸모: 로컬 FLUX·SDXL류 이미지/영상 모델을 더 가볍게 양자화해 VRAM이 적은 환경에서도 돌릴 여지를 테스트해볼 수 있다.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/huawei-csl/MACaQ",
+      "publishedAt": "2026-11-10T08:52:22.000Z"
+    },
+    {
+      "id": "13",
+      "title": "코딩 에이전트용 로컬 게임 에셋 툴킷 'asset-kicking-skills' 공개",
+      "summary": "[Tool] asset-kicking-skills는 Claude Code·Codex 같은 코딩 에이전트가 한 문장 지시로 설치해 쓰는 로컬 게임 에셋 도구 모음으로, 채색 컨셉아트·실제 픽셀아트·이미지→3D·오토리깅/애니메이션·사운드 이펙트를 6GB급 GPU에서 생성하며 상업 이용 가능한 모델만 쓴다고 명시한다. GitHub 확인: 2026-11-23 공개, license MIT. cocy.io에서 쓸모: 게임 에셋 제작을 에이전트에 통째로 맡기는 구성을 참고하거나 구성요소를 cocy 기존 파이프라인과 비교해볼 수 있다.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/barretV/asset-kicking-skills",
+      "publishedAt": "2026-11-23T18:26:03.000Z"
     }
   ]
 }

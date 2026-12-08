@@ -2269,6 +2269,15 @@
       "url": "https://clawhub.ai/macman321/skills/cf-dns-tunnels",
       "tags": ["cloudflare", "dns", "tunnel", "devops"],
       "addedAt": "2026-12-06"
+    },
+    {
+      "title": "Asset Kicking Skills",
+      "description": "6GB급 GPU에서 돌리는 로컬 게임 에셋 스킬 모음(컨셉아트·픽셀아트·이미지→3D·오토리깅/애니메이션·SFX).\n코딩 에이전트가 AGENTS.md 지시 한 줄로 설치하고 상업 이용 가능한 모델만 쓴다.",
+      "icon": "🛠️",
+      "category": "media",
+      "url": "https://github.com/barretV/asset-kicking-skills",
+      "tags": ["game-assets", "pixel-art", "sfx", "local-gpu"],
+      "addedAt": "2026-12-08"
     }
   ]
 }
