@@ -108,6 +108,51 @@
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
       "publishedAt": "2026-11-25T04:02:44.000Z"
+    },
+    {
+      "id": "13",
+      "title": "Cohere Transcribe 2.0 공개 — 오픈 ASR 본체+나노 경량판 동시 출시",
+      "summary": "[Audio][Edge] Cohere Transcribe 2.0은 apache-2.0으로 공개된 음성인식(ASR) 모델로, 일반형과 엣지/로컬용 경량 nano 버전을 함께 제공한다. HF 확인: createdAt 2026-12-04, lastModified 2026-12-07, license apache-2.0, likes 486(nano 246). cocy.io에서 쓸모: 현재 llm.cocy.io STT로 쓰는 VibeVoice-ASR-BitNet 대비 정확도·속도 비교 대상으로 평가해볼 만하다(쇼츠 자막·음성 녹취 자동화 후보).",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "14",
+      "title": "Spero-1 공개 — 영어 전용 1.7B 스트리밍 TTS, Design Arena 1위",
+      "summary": "[Audio] Spero-1은 Qwen3-TTS 1.7B를 베이스로 post-train한 영어 전용 TTS로 스트리밍 생성을 지원하며 Design Arena 벤치마크 1위를 기록했다. 가중치와 학습 코드를 apache-2.0으로 공개. HF 확인: createdAt 2026-12-03, lastModified 2026-12-07, license apache-2.0. cocy.io에서 쓸모: 쇼츠 표준보이스(CosyVoice3)가 간헐적으로 Edge-TTS로 폴백되는 문제의 대체 후보로, 영어 콘텐츠 한정 테스트 가치가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/cloud0day3/spero-1",
+      "publishedAt": "2026-12-03T23:11:51.000Z"
+    },
+    {
+      "id": "15",
+      "title": "Irodori-TTS v5 Small 공개 — 캡션만으로 목소리를 설계하는 일본어 TTS",
+      "summary": "[Audio] Irodori-TTS-v5-Small은 RF-DiT 구조로 레퍼런스 음성 없이 캡션만으로 목소리를 설계하거나 기존 녹음을 이어서 최대 60초까지 생성할 수 있는 일본어 전용 TTS다. HF 확인: createdAt 2026-12-07, lastModified 2026-12-08, license mit, likes 120. cocy.io에서 쓸모: 일본어 전용이라 당장 적용처는 없지만, 캡션 기반 보이스 디자인 방식은 voicematch·쇼츠 음성의 다국어 확장 설계 참고용으로 볼 가치가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Aratako/Irodori-TTS-v5-Small",
+      "publishedAt": "2026-12-07T14:17:43.000Z"
+    },
+    {
+      "id": "16",
+      "title": "Unlimited-SVG2Real 공개 — 손으로 그린 SVG 구도를 그대로 사진처럼 변환",
+      "summary": "[Image] Unlimited-SVG2Real은 FLUX.2-klein-base-4B에 어댑터를 얹어, 손으로 그린 SVG의 구도·색·가림 관계를 유지한 채 사실적인 이미지로 바꿔주는 모델이다. HF 확인: createdAt 2026-12-08, lastModified 2026-12-08, license apache-2.0. cocy.io에서 쓸모: 게임 씬·카드 레이아웃을 SVG로 먼저 스케치하고 FLUX 계열 아트로 뽑는 중간 단계로, 캐릭터 일관성 파이프라인의 레이아웃 고정 보조 수단이 될 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/gulucaptain/Unlimited-SVG2Real",
+      "publishedAt": "2026-12-08T09:23:33.000Z"
+    },
+    {
+      "id": "17",
+      "title": "Magnitude 깃허브 트렌딩 — GPU+RAM+SSD를 묶어 큰 로컬 모델을 일반 PC에서 돌리는 추론 엔진",
+      "summary": "[Edge][Tool] Magnitude는 MoE 모델의 전문가(expert) 레이어를 VRAM·시스템 RAM·NVMe SSD 3단 계층에 자동 배치하고 다음에 쓸 전문가를 미리 프리페치해, 일반 Mac·PC에서도 큰 오픈 모델을 돌리는 추론 엔진이다. OpenAI/Anthropic API 호환 서버 포함. GitHub 확인: 저장소 생성 2026-06-12, 최근 1주 스타 3,172개(누적 13,282개), license apache-2.0. cocy.io에서 쓸모: RTX 3080Ti 12GB VRAM 한계로 못 돌리던 대형 로컬 LLM/MoE를 RAM·SSD로 오프로딩해 구동 가능한지 Laya 로컬 판단모델 등에 테스트해볼 가치가 있다.",
+      "category": "ai-tech",
+      "source": "GitHub Trending",
+      "sourceUrl": "https://github.com/magnitudedev/magnitude",
+      "publishedAt": "2026-06-12T09:06:26Z"
     }
   ]
 }
