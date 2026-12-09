@@ -81,6 +81,33 @@
       "source": "GameSpot",
       "sourceUrl": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
       "publishedAt": "2026-12-08T00:00:00Z"
+    },
+    {
+      "id": "10",
+      "title": "Libra-TTS 공개 — 16개 언어·8가지 목소리를 0.3B로 실시간보다 빠르게",
+      "summary": "[Audio] Libra-TTS는 Qwen3-TTS를 기반으로 한국어 포함 16개 언어, 8가지 목소리를 0.3B 파라미터로 처리하는 경량 TTS로, ONNX·MLX·CUDA를 지원해 Mac·PC CPU에서도 실시간보다 빠르게 음성을 합성한다. HF 확인: createdAt 2026-11-19, license apache-2.0. cocy.io에서 쓸모: 게임 NPC 대사나 다국어 안내 음성을 클라우드 비용 없이 로컬에서 바로 뽑아볼 수 있다(한국어 지원 확인됨).",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Ekam/Libra-TTS",
+      "publishedAt": "2026-11-19T08:32:49.000Z"
+    },
+    {
+      "id": "11",
+      "title": "MidiMus-GPT 공개 — 11M 파라미터로 문장 한 줄을 MIDI로 바꾸는 초경량 모델",
+      "summary": "[Audio] MidiMus-GPT는 장르·조성·BPM·박자·코드진행·악기를 적은 캡션 한 문장을 받아 멜로디+베이스 MIDI 구절을 생성하는 11M짜리 트랜스포머로, CPU에서 곡 하나를 0.25초 만에 뽑아낸다. HF 확인: createdAt 2026-12-07, license apache-2.0. cocy.io에서 쓸모: 게임 BGM을 ACE-Step으로 오디오화하기 전, 멜로디 라인 초안을 캡션만으로 즉석에서 스케치해볼 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/RedCatTeam/MidiMus-GPT",
+      "publishedAt": "2026-12-07T18:24:39.000Z"
+    },
+    {
+      "id": "12",
+      "title": "Ming-Image-0.2-Design 공개 — UI 목업·캐릭터 파츠를 투명 레이어로 분리하는 디자인 특화 이미지 생성",
+      "summary": "[Image] Ming-Image-0.2-Design은 앤트그룹 Ling 계열의 6B 디자인 특화 이미지 생성 모델로, 복잡한 구도·조명·텍스트 렌더링을 개선했고 캐릭터 파츠 단위까지 투명(RGBA) 레이어로 분리해 후편집·애니메이션용 소스를 뽑아준다. HF 확인: createdAt 2026-11-25, license mit. cocy.io에서 쓸모: 게임 UI 목업이나 캐릭터 일러스트를 레이어 분리 상태로 받아 조커런·마작 같은 기존 아트 파이프라인의 편집용 소재로 바로 써볼 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "publishedAt": "2026-11-25T04:02:44.000Z"
     }
   ]
 }

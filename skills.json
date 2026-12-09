@@ -2186,7 +2186,12 @@
       "icon": "🧭",
       "category": "productivity",
       "url": "https://github.com/jayahareeswarreddy/where-we-left-off",
-      "tags": ["handoff", "session-continuity", "openclaw", "agent"],
+      "tags": [
+        "handoff",
+        "session-continuity",
+        "openclaw",
+        "agent"
+      ],
       "addedAt": "2026-12-03"
     },
     {
@@ -2195,7 +2200,12 @@
       "icon": "🎯",
       "category": "dev",
       "url": "https://github.com/jayahareeswarreddy/only-what-i-asked",
-      "tags": ["scope-control", "diff-check", "code-quality", "openclaw"],
+      "tags": [
+        "scope-control",
+        "diff-check",
+        "code-quality",
+        "openclaw"
+      ],
       "addedAt": "2026-12-03"
     },
     {
@@ -2204,7 +2214,12 @@
       "icon": "🖼️",
       "category": "media",
       "url": "https://github.com/Funovate-Technology/pixvibe-skills",
-      "tags": ["browser", "image-tools", "pdf", "privacy"],
+      "tags": [
+        "browser",
+        "image-tools",
+        "pdf",
+        "privacy"
+      ],
       "addedAt": "2026-12-03"
     },
     {
@@ -2213,7 +2228,12 @@
       "icon": "🕸️",
       "category": "data",
       "url": "https://github.com/browserless/browserless-mcp/tree/main/openclaw/clawhub-skills/browserless-web-scraper",
-      "tags": ["web-scraping", "browserless", "mcp", "openclaw"],
+      "tags": [
+        "web-scraping",
+        "browserless",
+        "mcp",
+        "openclaw"
+      ],
       "addedAt": "2026-12-04"
     },
     {
@@ -2222,7 +2242,12 @@
       "icon": "🎞️",
       "category": "dev",
       "url": "https://github.com/botkitsdev/botkits/tree/main/skills/design/botkits-motion-picker",
-      "tags": ["animation", "accessibility", "frontend", "skill-md"],
+      "tags": [
+        "animation",
+        "accessibility",
+        "frontend",
+        "skill-md"
+      ],
       "addedAt": "2026-12-04"
     },
     {
@@ -2231,7 +2256,12 @@
       "icon": "🔎",
       "category": "productivity",
       "url": "https://github.com/botkitsdev/botkits/tree/main/skills/writing/botkits-source-check",
-      "tags": ["fact-check", "sources", "writing", "skill-md"],
+      "tags": [
+        "fact-check",
+        "sources",
+        "writing",
+        "skill-md"
+      ],
       "addedAt": "2026-12-04"
     },
     {
@@ -2240,7 +2270,12 @@
       "icon": "🧭",
       "category": "dev",
       "url": "https://github.com/nicobailon/visual-explainer",
-      "tags": ["visualization", "diagram", "html", "skill-md"],
+      "tags": [
+        "visualization",
+        "diagram",
+        "html",
+        "skill-md"
+      ],
       "addedAt": "2026-12-05"
     },
     {
@@ -2249,7 +2284,12 @@
       "icon": "📐",
       "category": "dev",
       "url": "https://github.com/earthtojake/text-to-cad",
-      "tags": ["cad", "3d", "manufacturing", "skill-md"],
+      "tags": [
+        "cad",
+        "3d",
+        "manufacturing",
+        "skill-md"
+      ],
       "addedAt": "2026-12-05"
     },
     {
@@ -2258,7 +2298,12 @@
       "icon": "🎬",
       "category": "media",
       "url": "https://github.com/digitalsamba/agent-video-toolkit",
-      "tags": ["video", "automation", "remotion", "skill-md"],
+      "tags": [
+        "video",
+        "automation",
+        "remotion",
+        "skill-md"
+      ],
       "addedAt": "2026-12-05"
     },
     {
@@ -2267,7 +2312,12 @@
       "icon": "☁️",
       "category": "dev",
       "url": "https://clawhub.ai/macman321/skills/cf-dns-tunnels",
-      "tags": ["cloudflare", "dns", "tunnel", "devops"],
+      "tags": [
+        "cloudflare",
+        "dns",
+        "tunnel",
+        "devops"
+      ],
       "addedAt": "2026-12-06"
     },
     {
@@ -2276,8 +2326,26 @@
       "icon": "🛠️",
       "category": "media",
       "url": "https://github.com/barretV/asset-kicking-skills",
-      "tags": ["game-assets", "pixel-art", "sfx", "local-gpu"],
+      "tags": [
+        "game-assets",
+        "pixel-art",
+        "sfx",
+        "local-gpu"
+      ],
       "addedAt": "2026-12-08"
+    },
+    {
+      "title": "Free Ride - Unlimited free AI",
+      "description": "OpenRouter의 무료 AI 모델을 자동으로 품질순 랭킹해 OpenClaw 기본 모델로 설정해준다.\n레이트리밋 시 대체 모델로 자동 전환하고 openclaw.json을 안전하게 백업·수정한다.",
+      "icon": "🆓",
+      "category": "dev",
+      "url": "https://clawhub.ai/shaivpidadi/free-ride",
+      "tags": [
+        "openrouter",
+        "free-models",
+        "cost-saving"
+      ],
+      "addedAt": "2026-12-09"
     }
   ]
 }
