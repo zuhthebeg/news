@@ -72,6 +72,15 @@
       "source": "게임뷰",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6NEI3NGdzZkkxSEhlQUFldFNYbmhmZnc3WTdFUzE3YWx4czM4dWhISXVPbDcwZjVfS2hCeGZnUHZwM2FNTjVIeW9KcFJtZWJuOE5Gd2JEd0JzdmFYTnRNU3M2UEpWWEJTVmc?oc=5",
       "publishedAt": "2026-12-09T12:07:26Z"
+    },
+    {
+      "id": "9",
+      "title": "[Edge] 로컬 추론 엔진 Strata, 어떤 하드웨어든 원클릭으로 LLM·VLM 돌려 일주일 만에 스타 8천+ 급증",
+      "summary": "[Edge] 오픈소스 로컬 추론 엔진 Strata(Niko1221)가 Windows·Linux·Mac에서 Intel·AMD·Nvidia·Apple 칩 어디서든 원클릭 설치로 LLM과 VLM(이미지 처리 모델)을 로컬 실행하게 해주는 도구로, 이번 주 깃허브 트렌딩에서 스타가 8,500개 이상 급증했다(누적 5만8천+). 2026년 12월 8일 v0.2.29를 릴리즈했고 MIT 라이선스라 상업적 사용도 자유롭다. cocy.io에서는 CUDA 전용 빌드에 묶이지 않고 다양한 하드웨어에서 로컬 라우팅·판단 모델 백엔드를 돌릴 대안으로 참고할 만하다.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/Niko1221/Strata",
+      "publishedAt": "2026-12-08T06:29:11Z"
     }
   ]
 }

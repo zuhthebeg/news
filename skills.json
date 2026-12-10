@@ -1,6 +1,33 @@
 {
   "skills": [
     {
+      "title": "iCloud MCP",
+      "description": "icloud-mcp 서버로 iCloud 캘린더·연락처·메일·드라이브·사진·미리 알림을 읽고 쓰는 스킬. 읽기 우선 기본값에 ETag/last-modified 선행조건과 멱등성 키까지 갖춰 의도치 않은 쓰기를 방지한다.",
+      "icon": "☁️",
+      "category": "productivity",
+      "url": "https://clawhub.ai/thomascrouzet/icloud-mcp",
+      "tags": [
+        "icloud",
+        "mcp",
+        "calendar",
+        "macos"
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
+      "title": "diffoniq",
+      "description": "폴더·압축파일·Office 문서까지 diff/cmp/unzip보다 정확하게 비교하는 스킬. 이름이 바뀐 파일을 추적하고 압축파일 내부·줄바꿈 노이즈까지 구분해 백업 완전성 확인에 쓴다.",
+      "icon": "🔀",
+      "category": "dev",
+      "url": "https://clawhub.ai/csitte/diffoniq",
+      "tags": [
+        "diff",
+        "backup-verification",
+        "archive"
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
       "title": "Skill Vetter",
       "description": "스킬 설치 전 먼저 돌리는 보안 점검 프로토콜. curl/eval·자격증명 접근·MEMORY.md 읽기 등 레드플래그를 체크리스트로 훑어 설치 승인 여부를 판단한다.",
       "icon": "🔒",
