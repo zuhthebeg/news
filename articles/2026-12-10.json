@@ -81,6 +81,51 @@
       "source": "GitHub",
       "sourceUrl": "https://github.com/Niko1221/Strata",
       "publishedAt": "2026-12-08T06:29:11Z"
+    },
+    {
+      "id": "10",
+      "title": "[Video][Audio] Kandinsky 6.0 Pro 8스텝 증류판 공개, 비디오+오디오+립싱크 동시생성 12.5배 가속",
+      "summary": "[Video][Audio] Kandinsky Lab이 2026-12-08 자사 29B 파라미터 text-to-audio-video 모델 Kandinsky 6.0 Pro를 NVIDIA FastGen의 Parallel Decoding Distillation(PDD)으로 8스텝까지 증류한 Kandinsky-6.0-FastGen-PDD를 HF에 공개했다. 교사 모델은 50스텝×CFG5(총 100회 포워드)가 필요하지만 학생 모델은 8회 포워드만으로 동일한 480×864, 24fps, 44.1kHz 오디오(발화·립싱크 포함) 5초 클립을 생성해 연산량이 12.5배 줄었다. MIT 라이선스로 상업적 사용 제한 없음. cocy.io에서 쓸모: 게임 트레일러·쇼츠용 음성 동기화 짧은 비디오 클립을 로컬에서 빠르게 뽑는 대안으로, 기존 ACE-Step/FLUX 조합과 품질·속도 비교 대상.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/kandinskylab/Kandinsky-6.0-FastGen-PDD",
+      "publishedAt": "2026-12-08T15:02:03Z"
+    },
+    {
+      "id": "11",
+      "title": "[Audio][Edge] Qwen3-TTS 커스텀보이스 모델, 모바일용 1.3GB 경량화 'Slim' 버전으로 재배포",
+      "summary": "[Audio][Edge] 알리바바가 2026년 1월 Apache-2.0으로 공개한 TTS 모델 Qwen3-TTS-12Hz-1.7B-CustomVoice를 오늘(2026-12-10) mlpupil이 4비트 양자화+프루닝으로 2.31GB→1.34GB(-42%)까지 줄인 Slim 버전으로 재배포했다(해당 리포지토리도 Apache-2.0). 15만1,936 토큰 전체 보캐뷸러리와 커스텀 보이스 컨트롤, 토커/코드프리딕터 가중치는 그대로 유지했다. cocy.io에서 쓸모: 고스톱 콜 음성처럼 수동 녹음 대신 커스텀 보이스 TTS를 모바일·저사양 서버에서 돌릴 때 용량 제약이 풀려, 향후 멀티 음성·신규 캐릭터 보이스 생성 후보로 검토할 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/mlpupil/Qwen3-TTS-12Hz-1.7B-CustomVoice-Slim",
+      "publishedAt": "2026-12-10T00:31:26Z"
+    },
+    {
+      "id": "12",
+      "title": "[Image][Tool] 바이두 Unlimited-SVG, 래스터 대신 벡터 SVG를 직접 생성하는 MIT 모델 공개",
+      "summary": "[Image][Tool] 바이두가 2026-11-25 공개한 Unlimited-SVG(3B, image-text-to-text)는 픽셀 이미지를 생성한 뒤 벡터화하는 방식이 아니라 SVG 코드를 직접 출력하는 모델로, HF에서 좋아요 2,997개·다운로드 3만3천을 기록했다. MIT 라이선스라 상업적 사용·재배포 모두 자유롭다. cocy.io에서 쓸모: 게임 아이콘·로고·UI 벡터 에셋을 SDXL 래스터 생성 대신 확대해도 깨지지 않는 SVG로 바로 뽑아, 과거 game-icons CDN 핫링크 인증서 만료 사고 같은 외부 의존 문제를 줄이는 대안으로 검토할 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/baidu/Unlimited-SVG",
+      "publishedAt": "2026-11-25T03:40:42Z"
+    },
+    {
+      "id": "13",
+      "title": "[Edge] 로컬 추론엔진 Magnitude, GPU+RAM+SSD 자동 분산으로 일반 PC에서 대형모델 구동·이번 주 스타 4,600+ 급증",
+      "summary": "[Edge] 오픈소스 추론엔진 Magnitude(magnitudedev)는 모델 가중치를 GPU·RAM·SSD에 자동 분산 로딩해 평범한 맥·PC에서도 대형 모델을 돌리게 해주며 Apple Silicon·Nvidia·AMD·Intel·CPU를 모두 지원한다. 레포 자체는 2026년 6월 생성됐지만 이번 주 깃허브 위클리 트렌딩에서 스타가 4,609개 급증(누적 1만5천)했고 Apache-2.0 라이선스라 상업 이용 제한이 없다. cocy.io에서 쓸모: VRAM 12GB(3080Ti)로 못 돌리는 더 큰 로컬 판단·캐릭터 생성 모델을 RAM/SSD 오프로드로 시도해볼 백엔드 후보.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/magnitudedev/magnitude",
+      "publishedAt": "2026-12-10T02:56:55Z"
+    },
+    {
+      "id": "14",
+      "title": "[Video] Lightricks LTX-2.5, 멀티샷 연속장면+오디오 동기생성 지원…매출 1000만달러 미만은 무료 상업 라이선스",
+      "summary": "[Video] Lightricks가 2026-07-23 공개하고 2026-11-26까지 갱신한 오픈웨이트 비디오 모델 LTX-2.5는 여러 샷에서 캐릭터·조명·스타일을 유지하는 네이티브 멀티샷 생성, 새 디퓨전 비디오 디코더, Gemma 4 12B 텍스트 인코더를 추가했다(HF 다운로드 316만·좋아요 1만5천). 자체 'LTX-2.x Community License'로 연간 매출 1,000만 달러 미만 엔티티는 무료 상업적 사용이 가능하고, 그 이상은 별도 유료 라이선스가 필요하다. cocy.io에서 쓸모: 매출 규모상 무료 티어에 해당해 조공 페이지·쇼츠용 멀티샷 비디오를 자체 서버에서 돌릴 수 있는 옵션으로, 로컬 Wan/FLUX 파이프라인과 품질·속도 비교 대상.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Lightricks/LTX-2.5",
+      "publishedAt": "2026-07-23T07:55:24Z"
     }
   ]
 }
