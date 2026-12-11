@@ -2373,6 +2373,19 @@
         "cost-saving"
       ],
       "addedAt": "2026-12-09"
+    },
+    {
+      "title": "BotKelp",
+      "description": "검증된 CI 통과 컴포넌트를 원격 MCP로 조합해 Next.js 앱 뼈대를 생성한다.\n인증·Supabase·Stripe·UI를 포함한 SaaS MVP와 대시보드의 초기 구축 시간을 줄여준다.",
+      "icon": "🧩",
+      "category": "dev",
+      "url": "https://clawhub.ai/botkelp/skills/botkelp",
+      "tags": [
+        "nextjs",
+        "mcp",
+        "scaffolding"
+      ],
+      "addedAt": "2026-12-11"
     }
   ]
 }
