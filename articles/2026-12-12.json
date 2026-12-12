@@ -108,6 +108,51 @@
       "source": "GitHub",
       "sourceUrl": "https://github.com/laconova/phoenix/releases/tag/v1.10.2",
       "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "13",
+      "title": "코히어 트랜스크라이브 2.0 나노, 14개 언어 지원 경량 음성인식 모델 공개",
+      "summary": "[Audio] CohereLabs가 12월 4일 공개하고 12월 11일 갱신한 cohere-transcribe-2.0-nano는 한국어를 포함한 14개 언어의 전사와 단어 타임스탬프를 지원한다. HF API에서 createdAt 2026-12-04, lastModified 2026-12-11, Apache-2.0을 확인해 상업적 사용이 가능하다. cocy.io에서 쓸모: 게임 음성 자막 생성과 대사 타이밍 추출을 로컬 파이프라인으로 붙일 후보가 된다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "publishedAt": "2026-12-04T16:26:26.000Z"
+    },
+    {
+      "id": "14",
+      "title": "코히어 트랜스크라이브 2.0 나노, 애플 뉴럴 엔진·GGUF용 로컬 변환판 갱신",
+      "summary": "[Edge] Glimpse-Dictation의 변환판은 코히어 트랜스크라이브 2.0 나노를 Apple Silicon용 Core ML 인코더와 GGUF 디코더, 범용 Q8_0 GGUF로 제공한다. HF API에서 createdAt 2026-12-07, lastModified 2026-12-12, Apache-2.0을 확인했다. cocy.io에서 쓸모: 맥에서는 Neural Engine, 윈도우·CPU 환경에서는 GGUF로 같은 음성인식 기능을 배포하는 경로를 비교할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Glimpse-Dictation/Cohere-Transcribe-2.0-Nano-coreml",
+      "publishedAt": "2026-12-07T23:04:01.000Z"
+    },
+    {
+      "id": "15",
+      "title": "영·중 스트리밍 음성복제 모델 ‘Hojo-TTS-Light V2’ 공개",
+      "summary": "[Audio] HojoAI가 12월 11일 공개한 Hojo-TTS-Light V2는 영어·중국어 대상 스트리밍 TTS와 참조 음성 기반 제로샷 음성복제를 지원하며 24kHz 음성을 생성한다. HF API에서 createdAt 2026-12-11, lastModified 2026-12-12, Apache-2.0을 확인했다. cocy.io에서 쓸모: NPC 대사를 재생 시작 지연이 짧은 스트리밍 방식으로 합성하는 실험 후보로 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/HojoAI/Hojo-TTS-Light-V2",
+      "publishedAt": "2026-12-11T06:24:01.000Z"
+    },
+    {
+      "id": "16",
+      "title": "게임 음성 정제용 ‘Voice Isolator’ ONNX·WebGPU 변환판 공개",
+      "summary": "[Audio] Younicorn이 12월 12일 Inworld Voice Isolator의 FP32 ONNX 변환판을 공개했다. 모델카드는 CPU·GPU·WebGPU 실행과 ONNX Runtime 및 Transformers.js 로딩을 명시하며, HF API에서 createdAt 2026-12-12, lastModified 2026-12-12, Apache-2.0을 확인했다. cocy.io에서 쓸모: 녹음 대사에서 배경 잡음을 분리하는 전처리를 브라우저 또는 로컬 런타임에 넣을 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Younicorn/voice-isolator-ONNX",
+      "publishedAt": "2026-12-12T01:36:11.000Z"
+    },
+    {
+      "id": "17",
+      "title": "이미지·영상 배경 제거 모델 ‘BEN3’ 오픈 체크포인트 갱신",
+      "summary": "[Image] PramaLLC의 BEN3 오픈 모델은 이미지·영상 전경 분할, 투명 영상 출력과 배경 교체를 지원하며 12월 10일 갱신됐다. HF API에서 createdAt 2026-12-01, lastModified 2026-12-10, MIT 라이선스를 확인했으며, 별도 고급 상용판과 달리 이 저장소의 오픈 가중치·코드가 MIT 대상이다. cocy.io에서 쓸모: 캐릭터·아이템 원본에서 배경을 제거해 투명 게임 에셋과 짧은 투명 영상을 만드는 자동화에 붙일 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/PramaLLC/BEN3",
+      "publishedAt": "2026-12-10T12:22:08.000Z"
     }
   ]
 }
