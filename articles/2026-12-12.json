@@ -72,6 +72,42 @@
       "source": "아이뉴스24",
       "sourceUrl": "https://comm.inews24.com/v/2036507",
       "publishedAt": "2026-12-11T14:20:00+09:00"
+    },
+    {
+      "id": "9",
+      "title": "31M 초경량 TTS ‘포논’의 CPU 스트리밍 ONNX판 공개",
+      "summary": "[Audio] Rasa가 3,100만 매개변수 영어 TTS 포논을 ONNX Runtime에서 구동하는 변환판을 12월 12일 공개했다. 24kHz 음성을 프레임 단위로 스트리밍하면서 단어별 시작·종료 시각도 함께 내보내며, PyTorch나 Transformers 없이 CPU 추론이 가능하다. 원본과 변환판은 Apache 2.0으로 상업적 사용이 가능하다. cocy.io에서 쓸모: 게임 대사 재생과 자막 하이라이트를 단어 타임스탬프로 동기화하는 경량 로컬 음성 파이프라인에 바로 시험할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/rasa/phonon-31m-en-onnx",
+      "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "10",
+      "title": "단일 무료 T4에서 학습한 28M 초소형 영상 확산 모델 ‘몽타주1’ 공개",
+      "summary": "[Video] OpenCompose가 2,800만 매개변수의 초소형 영상 확산 모델 몽타주1을 12월 11일 공개했다. 사전학습 모델 없이 UCF101 영상으로 약 80분간 학습했으며, 24개 동작 범주에서 64×64 해상도 16프레임·2초 영상을 생성한다. MIT 라이선스로 상업적 사용이 가능하지만 결과가 저해상도이고 범주가 제한된 실험용 모델이다. cocy.io에서 쓸모: 짧은 캐릭터 동작 생성기나 영상 파이프라인의 빠른 로컬 프로토타입·회귀 테스트용으로 활용할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/opencompose/montage1",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "11",
+      "title": "마젠타 리얼타임 2, 윈도우 GPU용 ONNX 변환판 공개",
+      "summary": "[Audio] MIGAMO Magic Keys가 구글 마젠타 리얼타임 2 소형 모델을 ONNX로 변환해 12월 11일 공개했다. CUDA·TensorRT·DirectML에서 텍스트와 MIDI 입력으로 48kHz 스테레오 음악을 프레임 단위 생성하며, 모델 가중치는 CC BY 4.0이라 출처를 표시하면 상업적으로 사용할 수 있다. cocy.io에서 쓸모: RTX 3080 Ti 윈도우 환경에서 MIDI 입력에 반응하는 실시간 게임 BGM을 기존 JAX 스택 없이 검증할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/mikegao/magic-keys-mrt2-onnx",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "12",
+      "title": "로컬 AI 제작 통합툴 ‘피닉스 1.10.2’, C2PA·워터마크·이미지→3D 추가",
+      "summary": "[Tool] MIT 오픈소스 로컬 제작 워크벤치 피닉스가 11월 30일 1.10.2를 공개했다. ComfyUI 기반 이미지·영상·음성·3D 파이프라인과 Blender·Unreal 연동에 더해 PNG·MP4·WAV C2PA 서명, 선택형 비가시 워터마크, Meshy 이미지→3D 경로와 재질 미리보기를 추가했다. 다만 내장 워크플로의 개별 모델 라이선스는 각각 확인해야 한다. cocy.io에서 쓸모: 게임 에셋 생성부터 Blender·Unreal 반입, 결과물 출처 표기까지 하나의 로컬 작업대로 묶는 기준 파이프라인으로 검토할 수 있다.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/laconova/phoenix/releases/tag/v1.10.2",
+      "publishedAt": "2026-11-30"
     }
   ]
 }

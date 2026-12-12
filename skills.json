@@ -1,6 +1,45 @@
 {
   "skills": [
     {
+      "title": "People Also Ask Research",
+      "description": "구글의 ‘사람들이 함께 묻는 질문’ 데이터를 주제별로 조사하는 SKILL.md 기반 리서치 스킬.\n질문 묶음을 기사 개요·FAQ·콘텐츠 브리프·영상 아이디어로 정리한다.",
+      "icon": "🔎",
+      "category": "data",
+      "url": "https://clawhub.ai/xindex2/skills/people-also-ask",
+      "tags": [
+        "research",
+        "seo",
+        "content-planning"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "title": "AutoReels",
+      "description": "얼굴 없는 숏폼 영상 시리즈의 생성·예약·채널 운영을 관리하는 OpenClaw 스킬.\n틱톡·유튜브·인스타그램·페이스북·블루스카이·텔레그램·X 게시 흐름을 자동화한다.",
+      "icon": "🎞️",
+      "category": "media",
+      "url": "https://clawhub.ai/xindex2/skills/autoreels",
+      "tags": [
+        "short-video",
+        "social-media",
+        "automation"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "title": "Will It Run?",
+      "description": "로컬 LLM이 특정 GPU·애플 실리콘·통합 메모리 장비에 들어가는지 계산하는 SKILL.md 기반 스킬.\n필요 VRAM·메모리와 예상 생성 속도를 비교해 실행 가능한 모델을 고른다.",
+      "icon": "🧮",
+      "category": "dev",
+      "url": "https://clawhub.ai/hudsonsuth/skills/will-it-run",
+      "tags": [
+        "local-llm",
+        "vram",
+        "hardware"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
       "title": "iCloud MCP",
       "description": "icloud-mcp 서버로 iCloud 캘린더·연락처·메일·드라이브·사진·미리 알림을 읽고 쓰는 스킬. 읽기 우선 기본값에 ETag/last-modified 선행조건과 멱등성 키까지 갖춰 의도치 않은 쓰기를 방지한다.",
       "icon": "☁️",
