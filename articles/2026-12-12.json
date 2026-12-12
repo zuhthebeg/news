@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-12",
+  "articles": [
+    {
+      "id": "1",
+      "title": "코스피 오천피 턱걸이…미국 추가 긴축 우려에 AI 자금난 공포 겹쳐",
+      "summary": "미국의 추가 긴축 우려와 AI 산업 자금조달 불안이 겹치며 코스피가 급락했고, 장중 매도 사이드카가 발동됐다.",
+      "category": "economy",
+      "source": "중앙일보",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486905",
+      "publishedAt": "2026-12-12T01:38:00+09:00"
+    },
+    {
+      "id": "2",
+      "title": "위성락 “미와 핵잠 협의 신속 재개 합의”",
+      "summary": "위성락 국가안보실장이 미국 측과 한국의 핵추진 잠수함 건조 및 핵연료 농축·재처리 관련 협의를 신속히 재개하기로 했다고 밝혔다.",
+      "category": "domestic",
+      "source": "중앙일보",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486910",
+      "publishedAt": "2026-12-12T01:44:00+09:00"
+    },
+    {
+      "id": "3",
+      "title": "천대엽 “참담” 긴급 대법관회의…전국법관대표도 21일 임시회의",
+      "summary": "사법부 현안을 논의하기 위한 긴급 대법관회의가 열렸고 전국법관대표회의도 임시회의를 예고했다.",
+      "category": "domestic",
+      "source": "중앙일보",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486912",
+      "publishedAt": "2026-12-12T01:46:00+09:00"
+    },
+    {
+      "id": "4",
+      "title": "인젠트 개발자, PostgreSQL 19 개발 참여…수정 9건 반영",
+      "summary": "인젠트 개발자가 오픈소스 DBMS PostgreSQL 19 개발에 참여해 성능과 안정성 관련 수정 9건을 반영했다.",
+      "category": "tech",
+      "source": "전자신문",
+      "sourceUrl": "https://www.etnews.com/20261209000467",
+      "publishedAt": "2026-12-09T17:15:00+09:00"
+    },
+    {
+      "id": "5",
+      "title": "과기정통부, LG 계열사 3곳 해킹 사고 민관합동조사 착수",
+      "summary": "과기정통부가 LG CNS·LG에너지솔루션·LG전자 침해사고의 연관성, 피해 규모와 원인을 밝히기 위해 민관합동조사단을 구성했다.",
+      "category": "tech",
+      "source": "전자신문",
+      "sourceUrl": "https://www.etnews.com/20261210000525",
+      "publishedAt": "2026-12-10T18:41:00+09:00"
+    },
+    {
+      "id": "6",
+      "title": "유럽·일본 수성 궤도선 2기 분리 성공…내년 4월 관측 개시",
+      "summary": "유럽우주국과 일본우주항공연구개발기구의 베피콜롬보 수성 궤도선 2기가 분리에 성공해 독립 비행에 들어갔다.",
+      "category": "science",
+      "source": "연합뉴스",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261211044100009",
+      "publishedAt": "2026-12-11T09:39:00+09:00"
+    },
+    {
+      "id": "7",
+      "title": "연말 신작 쏟아내는 넥슨…자체 개발부터 외부 IP까지",
+      "summary": "넥슨이 자체 개발, 퍼블리싱, 외부 IP 개방을 병행하며 연말 신작 6종의 출시와 테스트 일정을 이어가고 있다.",
+      "category": "gaming",
+      "source": "뉴스;트리",
+      "sourceUrl": "https://www.newstree.kr/article/view/ntr202612110016",
+      "publishedAt": "2026-12-11T17:20:00+09:00"
+    },
+    {
+      "id": "8",
+      "title": "국내 게임사, TGA 2026서 신작 영상 공개…내년 출시·테스트 예고",
+      "summary": "넥슨·엔씨·시프트업·스마일게이트가 TGA 2026에서 신작 영상과 내년 글로벌 테스트·출시 계획을 공개했다.",
+      "category": "gaming",
+      "source": "아이뉴스24",
+      "sourceUrl": "https://comm.inews24.com/v/2036507",
+      "publishedAt": "2026-12-11T14:20:00+09:00"
+    }
+  ]
+}
