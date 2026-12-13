@@ -81,6 +81,15 @@
             "source": "Forbes",
             "sourceUrl": "https://www.forbes.com/sites/kalaichik/2026/12/11/franchises-dominate-60-of-announcements-at-the-2026-game-awards/",
             "publishedAt": "2026-12-12T00:44:59+09:00"
+        },
+        {
+            "id": "10",
+            "title": "루프 트랜스포머 기반 로컬 실행 음악 생성 모델 'ACE Music v1 Flash' 공개",
+            "summary": "[Audio] TimeDomain이 12월 11일 공개한 ACE Music v1 Flash는 Qwen3.5 2B를 루프 트랜스포머로 변형한 음악 생성 모델로, 설명 한 줄과 선택적 가사만으로 최대 10분 길이의 48kHz 스테레오 곡을 노트북 GPU에서 생성한다. RTX 5090에서 4.4초, 8GB급 노트북 GPU에서도 구동되며 WildSongBench 기준 오픈웨이트 모델 중 가장 빠른 첫 음성 출력과 최고 종합 점수를 기록했다. 커뮤니티 라이선스상 연매출 50만 달러 미만이거나 '게임처럼 주목적이 음악이 아닌 제품'에 쓰면 별도 허락 없이 상업적으로 쓸 수 있다. cocy.io에서 쓸모: 게임 내 BGM을 ACE-Step 대신 더 빠른 로컬 추론과 ABC 악보 편집 기능으로 실험해볼 신규 후보가 된다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+            "publishedAt": "2026-12-11T04:24:00.000Z"
         }
     ]
 }
