@@ -1,0 +1,86 @@
+{
+    "date": "2026-12-13",
+    "articles": [
+        {
+            "id": "1",
+            "title": "탄핵안 가결 첫 주말…\"당장 기각해야\"·\"겁박 멈춰야\"",
+            "summary": "조희대 대법원장 탄핵소추안 가결 이후 첫 주말을 맞아 국민의힘과 더불어민주당이 각각 헌재에 기각과 신속 심판을 요구하며 공방을 벌였다.",
+            "category": "domestic",
+            "source": "KBS 뉴스",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QZnNOWDRKYmszY1daMFlYSmZVbWdxTGtwbkp1cFltZExFb1U1S043S2hTVFpveDM5QnE0cjhJMC1LWGpaYkV2b1Z5NjE5N2tBYXFBbEpkQ1hfVEk?oc=5",
+            "publishedAt": "2026-12-12T19:39:00+09:00"
+        },
+        {
+            "id": "2",
+            "title": "세르비아 화약공장 연쇄 폭발로 최소 11명 숨져…러시아 배후설 증폭",
+            "summary": "세르비아 국영 화약공장에서 연쇄 대형 폭발이 발생해 최소 11명이 숨지고 1700여명이 다쳤으며, 당국은 사보타주 가능성을 배제하지 않고 있다.",
+            "category": "world",
+            "source": "한겨레",
+            "sourceUrl": "https://www.hani.co.kr/arti/international/international_general/1291724.html",
+            "publishedAt": "2026-12-13T06:42:00+09:00"
+        },
+        {
+            "id": "3",
+            "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘",
+            "summary": "대규모 무역수지 흑자와 수출업체의 달러 매도세, 한미 금리차 축소가 겹치며 달러 강세 속에서도 원화 강세 흐름이 내년 상반기까지 이어질 것으로 전망된다.",
+            "category": "economy",
+            "source": "연합뉴스",
+            "sourceUrl": "https://www.yna.co.kr/view/AKR20261212046500002",
+            "publishedAt": "2026-12-13T05:30:03+09:00"
+        },
+        {
+            "id": "4",
+            "title": "Researchers derailed AI cyberattacks with video games",
+            "summary": "보안기업 Tracebit이 테트리스, 네트핵, 프로거 등 비디오게임 미끼를 시스템에 심어 공격형 AI 에이전트의 해킹 시도를 지연·방해하는 데 성공했다.",
+            "category": "tech",
+            "source": "The Verge",
+            "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+            "publishedAt": "2026-12-13T04:13:02+09:00"
+        },
+        {
+            "id": "5",
+            "title": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted",
+            "summary": "애플이 펌웨어 9A348을 통해 에어팟에 로우·미드·하이 3밴드 커스텀 이퀄라이저를 배포하며, 단순한 조작성이 이용자들이 원했던 방식이라고 설명했다.",
+            "category": "tech",
+            "source": "Engadget",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIX0llRVB6ZE52ajVnM2ZqamVSd1I2LTdzVlNsNEk5UmE5V2FIWFRSVzllY1kzWHJxc0VNZnotYUtLYkJ3VUJQYUE2RGJVRWktMUx6ZVBmSnJhMWRkeWNTRDEzbUZjeEF2M3ZDZm5qYnZRbl9NUWtmVA?oc=5",
+            "publishedAt": "2026-12-12T04:10:26+09:00"
+        },
+        {
+            "id": "6",
+            "title": "Voyager 1 is sending data again, but its troubles are not over",
+            "summary": "NASA의 보이저 1호가 비행데이터 서브시스템 리셋 이후 엔지니어링 데이터 전송을 재개했지만, 과학 데이터 송신 중단은 여전히 해결되지 않았다.",
+            "category": "science",
+            "source": "CNN",
+            "sourceUrl": "https://www.msn.com/en-us/news/other/voyager-1-is-sending-data-again-but-its-troubles-are-not-over/ar-AA2jlufV?ocid=BingNewsVerp",
+            "publishedAt": "2026-12-12T05:07:30+09:00"
+        },
+        {
+            "id": "7",
+            "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+            "summary": "한해 가장 화려한 유성우로 꼽히는 쌍둥이자리 유성우가 이번 주말 절정에 달해 최적의 조건에서는 시간당 50~150개의 유성을 관측할 수 있을 것으로 예상된다.",
+            "category": "science",
+            "source": "NPR",
+            "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WQVpRLUctNU4ySFNYNFBoSjhlS1h3UWJLMGxOQXpJaE80YWNnS3ZuSUdaRWIyblFYX2ZHdVNzLVZzTk93ZV9LZjUyQ1RBNmRfMUtYVlZnWTBCZGF0Ul9qM1FyNVpPZVdTcUxDd1o3YVNMYUppZ05Sd1FTQ2hxZw?oc=5",
+            "publishedAt": "2026-12-13T05:20:28+09:00"
+        },
+        {
+            "id": "8",
+            "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
+            "summary": "락스타게임즈의 'GTA 6'가 2026 게임 어워드에서 올해의 게임을 포함해 8개 부문을 석권하며 압도적인 성과를 거뒀다.",
+            "category": "gaming",
+            "source": "The Guardian",
+            "sourceUrl": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+            "publishedAt": "2026-12-11T20:14:00+09:00"
+        },
+        {
+            "id": "9",
+            "title": "Franchises Dominate 60% Of Announcements At The 2026 Game Awards",
+            "summary": "2026 게임 어워드에서 신작 발표는 전체의 40%에 그쳤고, 나머지 60%는 기존 프랜차이즈의 속편·확장 발표가 차지하며 업계의 프랜차이즈 의존 경향이 두드러졌다.",
+            "category": "gaming",
+            "source": "Forbes",
+            "sourceUrl": "https://www.forbes.com/sites/kalaichik/2026/12/11/franchises-dominate-60-of-announcements-at-the-2026-game-awards/",
+            "publishedAt": "2026-12-12T00:44:59+09:00"
+        }
+    ]
+}
