@@ -90,6 +90,51 @@
             "source": "Hugging Face",
             "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
             "publishedAt": "2026-12-11T04:24:00.000Z"
+        },
+        {
+            "id": "11",
+            "title": "구글 딥마인드, 실시간 음악·오디오 생성 모델 '마젠타 리얼타임 3' 공개",
+            "summary": "[Audio] 구글 딥마인드가 12월 7일 공개한 Magenta RealTime 3는 텍스트·오디오 프롬프트로 음악과 사운드를 실시간 생성하는 오디오-투-오디오 모델이다. HF API에서 createdAt 2026-12-07을 확인했으며 가중치는 CC BY 4.0(코드는 Apache 2.0)으로 출처 표시 시 상업적 사용이 가능하다. audio-cpp가 12월 9일 공개한 GGUF 변환판으로 로컬 CPU 추론도 가능하다. cocy.io에서 쓸모: 이미 쓰고 있는 Magenta RT2 JAX 로컬 파이프라인을 RT3나 GGUF 경량판으로 교체해 실시간 게임 BGM 반응성을 다시 검증할 근거가 된다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/google/magenta-realtime-3",
+            "publishedAt": "2026-12-07T16:20:48.000Z"
+        },
+        {
+            "id": "12",
+            "title": "NVIDIA SANA-Video 2.5, 영상과 사운드를 한 번에 생성하는 16B 모델 공개",
+            "summary": "[Video] NVIDIA Efficient-Large-Model 팀의 SANA-Video 2.5는 16B 파라미터(비디오 14B+오디오 2B)로 5~15초 768p 영상을 대사·효과음·음악이 동기화된 스테레오 사운드와 함께 한 번에 생성한다. HF API에서 createdAt 2026-11-30, lastModified 2026-12-11, Apache-2.0을 확인했다(서드파티 구성요소는 별도 라이선스 적용). cocy.io에서 쓸모: 게임 홍보 쇼츠나 컷신 프로토타입을 영상과 사운드를 동시에 뽑아 제작 단계를 줄이는 실험 후보가 된다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+            "publishedAt": "2026-11-30T10:53:11.000Z"
+        },
+        {
+            "id": "13",
+            "title": "브라우저용 0.87B 경량 오케스트레이터 모델, WebGPU로 로컬 구동",
+            "summary": "[Edge] MubitLabs가 12월 12일 공개한 Mubit-Browser-Qwen3.5-0.8B-MiniOrchestrator는 Qwen3.5-0.8B를 특화 학습한 0.87B 모델로, Q4 양자화 시 WebGPU 메모리 약 560MB만 차지하면서 스크린샷 기반 UI 라우팅·도구 호출 정확도를 25.5%에서 93.6%로 끌어올렸다고 모델카드 자체 평가(N=47)에서 보고한다. HF API에서 createdAt 2026-12-12, Apache-2.0을 확인했다. cocy.io에서 쓸모: 브라우저 자동화의 폼 채우기·화면 상태 판단을 서버 LLM 없이 클라이언트에서 처리하는 경량 로컬 라우터 후보로 검토할 수 있다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/MubitLabs/Mubit-Browser-Qwen3.5-0.8B-MiniOrchestrator",
+            "publishedAt": "2026-12-12T03:19:21.000Z"
+        },
+        {
+            "id": "14",
+            "title": "일본어 TTS 'Irodori-TTS v5', 보이스 디자인·태그 제어·60초 생성 지원",
+            "summary": "[Audio] Aratako가 공개한 Irodori-TTS-v5-Small은 1.19B 파라미터 RF-DiT 기반 일본어 TTS로, 레퍼런스 음성 없이 캡션만으로 목소리를 설계하거나 기존 녹음을 이어 생성할 수 있고 대사 중 감정·숨소리 태그를 구간별로 제어한다. HF API에서 createdAt 2026-12-07, MIT를 확인했다. cocy.io에서 쓸모: 일본어 로케일 NPC 대사나 보이스 디자인 실험에서 레퍼런스 음성 없이 캐릭터 목소리를 만들어볼 후보가 된다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/Aratako/Irodori-TTS-v5-Small",
+            "publishedAt": "2026-12-07T14:17:43.000Z"
+        },
+        {
+            "id": "15",
+            "title": "이미지 생성 모델 'Z-Image Turbo', 휴대폰용 LiteRT 4비트 변환판 공개",
+            "summary": "[Edge] lightbyte가 12월 12일 공개한 z-image-turbo-litert-int4는 알리바바 통이랩의 소수단계 이미지 생성 모델 Z-Image Turbo(Qwen3 4B 텍스트 인코더 포함)를 4비트 GPTQ로 줄여 구글 LiteRT로 변환한 판으로, 320px 해상도의 휴대폰 온디바이스 추론을 겨냥한다. HF API에서 createdAt 2026-12-12, Apache-2.0을 확인했다. cocy.io에서 쓸모: 서버 호출 없이 앱 안에서 바로 이미지를 생성하는 모바일 전용 기능을 실험할 근거가 된다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/lightbyte/z-image-turbo-litert-int4",
+            "publishedAt": "2026-12-12T19:37:48.000Z"
         }
     ]
 }
