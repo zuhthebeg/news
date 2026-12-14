@@ -72,6 +72,33 @@
       "source": "VICE",
       "sourceUrl": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/",
       "publishedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "9",
+      "title": "큐원4 35B-A3B 공개, 라마.cpp·MLX에서 돌리는 멀티모달 MoE",
+      "summary": "[Edge] 알리바바 큐원 팀이 2026-12-03 공개한 Qwen4-35B-A3B는 텍스트·이미지·비디오 입력과 100만 토큰 문맥을 지원하며, 약 350억 주 파라미터 중 토큰당 약 38억 개를 활성화하는 멀티모달 MoE 모델이다. HF API 확인값은 createdAt 2026-12-03, lastModified 2026-12-08, license apache-2.0이며 Transformers·llama.cpp·MLX·GGUF를 첫날부터 지원한다. cocy.io에서 쓸모: 로컬 게임 에셋 검수와 이미지·영상 장면 분석을 하나의 온프레미스 모델로 묶는 후보로 시험할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publishedAt": "2026-12-03T02:45:46Z"
+    },
+    {
+      "id": "10",
+      "title": "트랜스크라이브Psy2 공개, 휴대폰용 4비트 GGUF까지 제공하는 다국어 음성인식",
+      "summary": "[Edge] 테더 AI 리서치가 2026-12-01 공개한 TranscribePsy2-0.6B는 25개 유럽 언어를 인식하는 6.27억 파라미터 ASR 모델로, NeMo 체크포인트와 16비트~4비트 GGUF를 제공해 GPU·노트북·휴대폰에서 실행할 수 있다. HF API 확인값은 createdAt 2026-12-01, lastModified 2026-12-11, license apache-2.0이며 모델카드가 공개한 4비트 파일 크기는 411MiB다. cocy.io에서 쓸모: 영어·유럽어 게임 음성, 영상 더빙 원본, 사용자 녹음의 로컬 자막 생성 파이프라인에 붙일 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+      "publishedAt": "2026-12-01T09:39:42Z"
+    },
+    {
+      "id": "11",
+      "title": "SD.Next 12월 업데이트, 이미지·영상 생성에 대화형 워크플로와 스토리 모드 추가",
+      "summary": "[Tool] Apache-2.0 오픈소스 생성 도구 SD.Next가 2026-12-02 업데이트에서 이미지·영상 생성·편집을 대화로 자동화하는 새 인터페이스와 장면별 프롬프트를 주는 스토리 모드, 워터마크 모듈, 오프로딩 개선을 공개했다. 공식 변경 기록에는 MiniMax-H3-Image·PunaAI-H3-Image·BluePixel-Turbo 지원과 MOSS-Image·Krea-2의 참조·스타일·아이덴티티 LoRA 확장도 포함됐다. cocy.io에서 쓸모: 캐릭터 일관성을 유지한 게임 장면과 홍보 영상의 반복 제작을 한 로컬 UI에서 검증하는 데 활용할 수 있다.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/vladmandic/sdnext/wiki/CHANGELOG",
+      "publishedAt": "2026-12-02T00:00:00Z"
     }
   ]
 }
