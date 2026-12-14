@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "id": "1",
+      "title": "\"82억원→5670억원 됐다\"…SK하이닉스 공매도 잔고, 보름 만에 69배 불었다",
+      "summary": "지난달 25일 82억원까지 줄었던 SK하이닉스 공매도 순보유잔고가 12월 9일 기준 5670억원으로 14일 만에 금액 기준 약 69배, 수량 기준 약 58배 늘었다. AI 산업 투자 불안이 커지는 가운데 삼성전자 공매도 잔고는 오히려 줄어 두 대형주의 수급 흐름이 엇갈리고 있다.",
+      "category": "economy",
+      "source": "헤럴드경제",
+      "sourceUrl": "https://n.news.naver.com/article/016/0002736392",
+      "publishedAt": "2026-12-14T07:21:00+09:00"
+    },
+    {
+      "id": "2",
+      "title": "트럼프 \"나는 이재명 많이 좋아해, 우리는 좋은 관계\"…한미정상 회담 열릴까",
+      "summary": "트럼프 미국 대통령이 12일(현지시간) 플로리다 출발 전 이재명 대통령과 만날 계획을 묻는 질문에 \"만날 것\"이라며 \"좋은 관계를 맺고 있다\"고 말했다. 14~15일 마이애미에서 열리는 G20 정상회의를 계기로 한미 정상회담 성사 여부에 관심이 쏠린다.",
+      "category": "world",
+      "source": "국제신문",
+      "sourceUrl": "https://n.news.naver.com/article/658/0000163879",
+      "publishedAt": "2026-12-13T00:00:00+09:00"
+    },
+    {
+      "id": "3",
+      "title": "감사원 \"유승민, 대학 동기 통해 딸 채용 청탁\"… 임용 취소 요구는 안 해",
+      "summary": "감사원 감사 결과 유승민 전 의원이 딸의 인천대 교수 임용 과정에서 대학 동기인 퇴직 교수에게 세 차례 전화해 청탁한 사실이 드러났다. 심사위원들이 합격자를 미리 정해놓고 심사한 정황도 확인됐으나, 감사원은 고의 허위기재가 없었다는 이유로 임용 취소는 요구하지 않았다.",
+      "category": "domestic",
+      "source": "한국일보",
+      "sourceUrl": "https://n.news.naver.com/article/469/0000971192",
+      "publishedAt": "2026-12-14T00:00:00+09:00"
+    },
+    {
+      "id": "4",
+      "title": "Cyberattacks spark run on cash as Woolworths shortages continue",
+      "summary": "Australia's ongoing cyberattack crisis has triggered a surge in demand for physical cash as businesses worry about the vulnerability of online payment systems. Woolworths customers in south-east Queensland and Adelaide continue to face bare shelves, with the retailer estimating nearly A$180 million (US$117.4 million) in lost sales since the attacks began.",
+      "category": "tech",
+      "source": "Australian Financial Review",
+      "sourceUrl": "https://www.afr.com/companies/retail/cyberattacks-spark-run-on-cash-as-woolworths-shortages-continue-20261213-p61m2o",
+      "publishedAt": "2026-12-13T00:00:00+11:00"
+    },
+    {
+      "id": "5",
+      "title": "Discord Phoenix app: what changes on Mac, iPhone and Windows",
+      "summary": "Discord began rolling out Phoenix, its app rebuilt from scratch in Rust, to Nitro subscribers in early access on December 10, 2026. Phoenix replaces the old Electron (desktop) and React Native (mobile) foundations, opening faster and using a fraction of the memory; a wider free rollout is planned once stable.",
+      "category": "tech",
+      "source": "AppleScoop",
+      "sourceUrl": "https://applescoop.org/story/discord-rebuilt-app-phoenix-what-changes-mac-iphone-windows",
+      "publishedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "6",
+      "title": "Astronomers discover two supermassive black holes just 570 light-years apart",
+      "summary": "Using NASA's Chandra X-ray Observatory and the MUSE instrument on Chile's Very Large Telescope, astronomers identified two actively growing supermassive black holes only 570 light-years apart in the distant galaxy system MG B2016+112. The light observed dates back about 11.8 billion years, making this the closest confirmed such pair known in the early universe, per Reuters.",
+      "category": "science",
+      "source": "Khaama Press (citing Reuters)",
+      "sourceUrl": "https://www.khaama.com/supermassive-black-holes-570-light-years-apart/",
+      "publishedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "id": "7",
+      "title": "Every Major Announcement at The Game Awards 2026",
+      "summary": "The Game Awards 2026 delivered a wave of major reveals: BioShock got both a new installment and a remake, Saber Interactive officially unveiled its Star Wars: Knights of the Old Republic remake, Warner Bros. confirmed Injustice 3, FromSoftware announced a new Armored Core, and The Witcher 4 revealed its main antagonist will be played by Lady Gaga.",
+      "category": "gaming",
+      "source": "Outlook Respawn",
+      "sourceUrl": "https://respawn.outlookindia.com/gaming/gaming-originals/every-major-announcement-at-the-game-awards-2026",
+      "publishedAt": "2026-12-12T00:00:00Z"
+    },
+    {
+      "id": "8",
+      "title": "Fortnite Winterfest 2026 Release Date and New Skins Revealed",
+      "summary": "Epic Games officially revealed that Fortnite Winterfest 2026 starts Thursday, December 17, with the update going live around 4 AM PT / 7 AM ET, accompanied by a new cinematic trailer made in collaboration with Sony Pictures Animation and new seasonal skins and free presents.",
+      "category": "gaming",
+      "source": "VICE",
+      "sourceUrl": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/",
+      "publishedAt": "2026-12-13T00:00:00Z"
+    }
+  ]
+}
