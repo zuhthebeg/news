@@ -63,6 +63,51 @@
       "source": "PC Gamer",
       "sourceUrl": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
       "publishedAt": "2026-12-11T00:00:00Z"
+    },
+    {
+      "id": "8",
+      "title": "Stable Audio 3 Small SFX, 브라우저용 4비트 ONNX 변환 공개",
+      "summary": "[Audio] Stable Audio 3 Small SFX의 diffusion transformer를 약 380MB 규모의 4비트 ONNX로 변환해 onnxruntime-web에서 구동할 수 있게 한 모델이다. HF 확인값: createdAt 2026-12-14T21:27:52Z, lastModified 2026-12-14T21:36:29Z, license stability-ai-community-license(연매출 100만 달러 미만 조직은 무료이며 상업 이용 시 Stability AI 등록 필요). cocy.io에서 쓸모: 게임 타격음·환경음 시안을 브라우저 로컬 생성 파이프라인으로 시험할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/phanlipo/stable-audio-3-small-sfx-onnx",
+      "publishedAt": "2026-12-14T21:27:52Z"
+    },
+    {
+      "id": "9",
+      "title": "ZONOS3-Mini, 43개 언어 TTS용 safetensors 미러 공개",
+      "summary": "[Audio] ZONOS3-Mini 체크포인트를 pickle-free safetensors로 변환한 미러로, 43개 언어와 음성 복제·음성 설계·스트리밍 출력·음성 편집을 지원한다고 모델카드가 설명한다. HF 확인값: createdAt 2026-12-14T21:31:08Z, lastModified 2026-12-14T23:38:19Z, license apache-2.0. cocy.io에서 쓸모: 한국어를 포함한 게임 내레이션과 캐릭터 보이스의 로컬 제작 후보로 바로 검토할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/AEmotionStudio/zonos3-mini-models",
+      "publishedAt": "2026-12-14T21:31:08Z"
+    },
+    {
+      "id": "10",
+      "title": "Qualcomm AI Hub용 Supertonic-3 온디바이스 패키지 공개",
+      "summary": "[Edge] Supertonic-3를 TensorFlow Lite·ONNX Runtime·Qualcomm AI Engine Direct용으로 내보낼 수 있는 Qualcomm AI Hub 패키지다. HF 확인값: createdAt 2026-12-13T17:09:09Z, lastModified 2026-12-13T17:09:10Z, license creativeml-openrail-m. cocy.io에서 쓸모: 모바일 게임의 네트워크 없는 온디바이스 TTS 가능성을 실제 Qualcomm 런타임으로 평가할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/qualcomm-ai-hub-community/supertonic-3-ngoan",
+      "publishedAt": "2026-12-13T17:09:09Z"
+    },
+    {
+      "id": "11",
+      "title": "Wan2.2 TI2V 5B, MACaQ Diff4Diff W4A4 양자화 체크포인트 공개",
+      "summary": "[Video] Wan2.2 TI2V 5B의 transformer를 MACaQ W4A4와 Diff4Diff로 양자화한 체크포인트로, 모델카드 기준 transformer 가중치는 2.90GB다. HF 확인값: createdAt 2026-12-13T15:28:03Z, lastModified 2026-12-13T15:28:11Z, license apache-2.0. cocy.io에서 쓸모: 짧은 게임 티저와 배경 모션 생성의 로컬 GPU 비용을 낮출 후보로 벤치마크할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/goodmai/Wan2.2-TI2V-5B-MACaQ-Diff4Diff-W4A4",
+      "publishedAt": "2026-12-13T15:28:03Z"
+    },
+    {
+      "id": "12",
+      "title": "Intel, DiffusionGemma 26B A4B MXFP8 양자화판 공개",
+      "summary": "[Image] DiffusionGemma 26B A4B의 routed experts와 텍스트 self-attention projection을 MXFP8 W8A8로 양자화한 AutoRound RTN 체크포인트다. HF 확인값: createdAt 2026-12-15T01:28:53Z, lastModified 2026-12-15T01:33:06Z, license apache-2.0(모델카드는 원본 Gemma 약관도 따르도록 안내). cocy.io에서 쓸모: 생성 에셋의 이미지 이해·프롬프트 보정·자동 QA를 로컬 추론으로 붙일 때 메모리 절감 후보가 된다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/intel-ai/diffusiongemma-26B-A4B-it-MXFP8-CT-RTN-AutoRound",
+      "publishedAt": "2026-12-15T01:28:53Z"
     }
   ]
 }
