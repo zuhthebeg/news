@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-15",
+  "articles": [
+    {
+      "id": "1",
+      "title": "이 대통령, 순방 중 한준호 행안장관·강유정 문체장관 임명 재가",
+      "summary": "이재명 대통령이 G20 정상회의 참석차 미국을 방문 중인 가운데 국회 인사청문경과보고서가 채택된 한준호 행정안전부 장관과 강유정 문화체육관광부 장관의 임명을 재가했다.",
+      "category": "domestic",
+      "source": "연합뉴스",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261214107351001",
+      "publishedAt": "2026-12-14T14:54:00+09:00"
+    },
+    {
+      "id": "2",
+      "title": "이상민 징역 9년 확정…12·3 계엄 741일 만에 내란사건 첫 결론",
+      "summary": "대법원이 12·3 비상계엄 당시 내란 중요임무 종사 등 혐의를 받은 이상민 전 행정안전부 장관에게 징역 9년을 선고한 원심을 확정했다. 비상계엄 관련 내란 혐의 피고인 중 첫 확정 유죄 판결이다.",
+      "category": "domestic",
+      "source": "연합뉴스",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261214062252004",
+      "publishedAt": "2026-12-14T12:11:00+09:00"
+    },
+    {
+      "id": "3",
+      "title": "G20 정상들, 러시아·우크라이나 전쟁과 세계 경제 논의",
+      "summary": "미국 마이애미에서 열린 G20 정상회의에서 각국 정상들이 세계 경제, 무역, 인공지능 거버넌스와 러시아·우크라이나 전쟁을 논의했다. 회의 계기에 미국은 베트남·인도와 각각 무역 합의도 체결했다.",
+      "category": "world",
+      "source": "AP",
+      "sourceUrl": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1",
+      "publishedAt": "2026-12-14T13:28:33Z"
+    },
+    {
+      "id": "4",
+      "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+      "summary": "Security researchers said attackers exploited a recently disclosed Microsoft software vulnerability to target U.S. federal, state and local government agencies. The campaign used automated tooling to seek access to government services and systems.",
+      "category": "tech",
+      "source": "AP",
+      "sourceUrl": "https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936",
+      "publishedAt": "2026-12-14T23:25:46Z"
+    },
+    {
+      "id": "5",
+      "title": "Developer runs Microsoft Word 1.0 entirely inside a GPU shader",
+      "summary": "Developer Mark Probst released a WebGPU experiment that runs Microsoft Word for Windows 1.0 inside WGSL shaders. The browser demo handles the interface, rich-text editing, pagination and PDF export on the GPU, with JavaScript limited to input and startup plumbing.",
+      "category": "tech",
+      "source": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+      "publishedAt": "2026-12-14T00:00:00Z"
+    },
+    {
+      "id": "6",
+      "title": "Nancy Grace Roman telescope reveals some of the largest photos of the universe ever taken",
+      "summary": "NASA's Nancy Grace Roman Space Telescope released debut observations demonstrating its wide-field imaging and coronagraph capabilities. The mission is designed to map vast areas of the sky and advance studies of exoplanets, dark matter and dark energy.",
+      "category": "science",
+      "source": "Live Science",
+      "sourceUrl": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
+      "publishedAt": "2026-12-08T17:15:35Z"
+    },
+    {
+      "id": "7",
+      "title": "PlayStation Studios CTO warns that ballooning game budgets are becoming dangerous for the industry",
+      "summary": "PlayStation Studios CTO Luis Villegas warned that blockbuster game budgets have become so large that projects are increasingly too big to fail. He argued that smaller game scopes and more efficient production workflows are needed to control risk.",
+      "category": "gaming",
+      "source": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+      "publishedAt": "2026-12-11T00:00:00Z"
+    }
+  ]
+}
