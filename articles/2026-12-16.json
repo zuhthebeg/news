@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-16",
+  "articles": [
+    {
+      "id": "1",
+      "title": "G20 '도럴선언' 공개…신기술 정책엔 '각국 주권 유지'",
+      "summary": "미국 백악관이 공개한 G20 공동선언은 신기술 거버넌스에서 각국의 주권과 독자 정책을 유지하되 자발적 국제협력을 지지한다는 원칙을 담았다.",
+      "category": "world",
+      "source": "SBS 뉴스",
+      "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894863",
+      "publishedAt": "2026-12-16T06:45:00+09:00"
+    },
+    {
+      "id": "2",
+      "title": "차량 8대 추돌 1명 사망…\"브레이크 안 들어\"",
+      "summary": "서울 영등포구에서 시내버스가 SUV와 오토바이 등 차량 8대를 연쇄 추돌해 70대 오토바이 운전자가 숨졌고 경찰이 차량 결함 여부를 조사하고 있다.",
+      "category": "domestic",
+      "source": "SBS 뉴스",
+      "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894762",
+      "publishedAt": "2026-12-16T06:31:00+09:00"
+    },
+    {
+      "id": "3",
+      "title": "서대문구 빌라 화재 2명 심정지·5명 부상",
+      "summary": "서울 서대문구의 4층 빌라 2층에서 불이 나 7명이 다쳤으며, 이 가운데 2명은 심정지 상태로 파악됐다.",
+      "category": "domestic",
+      "source": "SBS 뉴스",
+      "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894836",
+      "publishedAt": "2026-12-16T06:29:00+09:00"
+    },
+    {
+      "id": "4",
+      "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+      "summary": "보안업체들은 최근 공개된 Microsoft IIS 취약점을 악용한 공격으로 미국 연방·주·지방정부 시스템 다수가 표적이 됐다고 밝혔다.",
+      "category": "tech",
+      "source": "AP News",
+      "sourceUrl": "https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936",
+      "publishedAt": "2026-12-14T23:25:46Z"
+    },
+    {
+      "id": "5",
+      "title": "Tech companies back US call to upgrade digital security systems as AI fears mount",
+      "summary": "Amazon·Apple·Cloudflare·Microsoft·Oracle 등 주요 기술기업들이 미국 정부의 최신 디지털 보안 및 양자내성 암호 표준 전환 권고를 공동 지지했다.",
+      "category": "tech",
+      "source": "AP News",
+      "sourceUrl": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf",
+      "publishedAt": "2026-12-03T10:58:01Z"
+    },
+    {
+      "id": "6",
+      "title": "Electrifying new NASA video captures solar wind in 3D for the first time",
+      "summary": "NASA PUNCH 임무 관측 자료로 태양풍의 첫 3차원 영상이 공개됐으며, 연구진은 우주기상 예보 개선에 활용될 수 있다고 설명했다.",
+      "category": "science",
+      "source": "Live Science",
+      "sourceUrl": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time",
+      "publishedAt": "2026-12-14T20:06:41Z"
+    },
+    {
+      "id": "7",
+      "title": "The Game Awards 2026 recap — everything announced, including BioShock 4, Lord of the Rings, KOTOR Remake and more",
+      "summary": "The Game Awards 2026에서 BioShock 신작과 리메이크, The Lord of the Rings: Legolas, KOTOR 리메이크 등 50편 넘는 게임의 신규 정보가 공개됐다.",
+      "category": "gaming",
+      "source": "Tom's Guide",
+      "sourceUrl": "https://www.tomsguide.com/gaming/the-game-awards-2026-recap-everything-announced-including-bioshock-4-lord-of-the-rings-kotor-remake-and-more",
+      "publishedAt": "2026-12-11T20:23:02Z"
+    },
+    {
+      "id": "8",
+      "title": "Xbox is tearing down barriers for game developers as Microsoft pushes the platform closer to Steam and PC",
+      "summary": "Microsoft가 Xbox 게임 제출의 사전 콘셉트 승인 절차를 없애고 개발 키트와 퍼블리싱 절차를 간소화해 개발자의 출시 진입 장벽을 낮췄다.",
+      "category": "gaming",
+      "source": "Windows Central",
+      "sourceUrl": "https://www.windowscentral.com/gaming/xbox/xbox-removes-concept-approval-for-game-publishing-moving-towards-steam",
+      "publishedAt": "2026-12-02T18:59:00Z"
+    }
+  ]
+}
