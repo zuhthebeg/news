@@ -2425,6 +2425,48 @@
         "scaffolding"
       ],
       "addedAt": "2026-12-11"
+    },
+    {
+      "title": "Vapor Music",
+      "description": "텍스트 악보를 작곡·편집하고 로컬에서 렌더링하는 음악 제작 스킬.\n게임 BGM 초안과 구간별 클립을 빠르게 만들고 점검할 수 있다.",
+      "icon": "🎼",
+      "category": "media",
+      "url": "https://clawhub.ai/vaportown/skills/vapor-music",
+      "tags": [
+        "음악",
+        "작곡",
+        "오디오",
+        "게임에셋"
+      ],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "title": "vlint",
+      "description": "Chromium 렌더링 결과에서 잘림·오버플로·대비·정렬 문제를 찾는 시각 린트 스킬.\n390px 모바일과 반응형 UI 검수를 자동화하는 데 적합하다.",
+      "icon": "🔎",
+      "category": "dev",
+      "url": "https://clawhub.ai/vaportown/skills/vlint",
+      "tags": [
+        "비주얼테스트",
+        "CSS",
+        "반응형",
+        "접근성"
+      ],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "title": "Four-Screen Check for Web Pages",
+      "description": "웹 페이지를 네 가지 대표 화면 크기로 검사하는 반응형 검수 스킬.\n데스크톱·태블릿·모바일 레이아웃 회귀를 배포 전에 빠르게 확인한다.",
+      "icon": "📱",
+      "category": "dev",
+      "url": "https://clawhub.ai/lamaschinerie/skills/four-screen-check",
+      "tags": [
+        "반응형",
+        "웹검수",
+        "모바일",
+        "UI"
+      ],
+      "addedAt": "2026-12-16"
     }
   ]
 }

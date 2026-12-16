@@ -72,6 +72,24 @@
       "source": "Windows Central",
       "sourceUrl": "https://www.windowscentral.com/gaming/xbox/xbox-removes-concept-approval-for-game-publishing-moving-towards-steam",
       "publishedAt": "2026-12-02T18:59:00Z"
+    },
+    {
+      "id": "9",
+      "title": "브라우저에서 이미지·영상·음악을 로컬 생성하는 Diffusers.js 공개",
+      "summary": "[Tool] Hugging Face가 WebGPU 기반 자바스크립트 생성 라이브러리 Diffusers.js를 공개해 브라우저 안에서 이미지·영상·음악 파이프라인을 실행할 수 있게 했다. 프로젝트 라이선스는 Apache-2.0이며, 개별 모델 라이선스는 별도로 확인해야 한다. cocy.io에서 쓸모: 서버 추론 없이 브라우저 로컬 생성 기능을 실험하고, tool.cocy.io의 개인정보 친화형 제작 도구 후보로 검증할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/diffusersjs",
+      "publishedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "id": "10",
+      "title": "실시간 장편 아바타 영상 모델 센스노바 리얼리타 V1.0 공개",
+      "summary": "[Video] SenseNova가 참조 이미지와 텍스트·음성을 받아 청크 단위로 장편 오디오·비디오를 생성하는 Realita V1.0을 공개했다. HF createdAt은 2026-12-02이며, 가중치는 MiniMax H3 커뮤니티 라이선스를 따라 상업 이용 시 UI 표기 의무가 있고 연매출 2천만 달러 초과 서비스는 별도 승인이 필요하다. cocy.io에서 쓸모: 캐릭터 소개 영상이나 게임 NPC 대화 시제품을 로컬 파이프라인으로 검증할 신규 후보가 된다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "publishedAt": "2026-12-02T08:06:58Z"
     }
   ]
 }
