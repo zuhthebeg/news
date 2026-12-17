@@ -81,6 +81,51 @@
       "source": "게임메카",
       "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785787",
       "publishedAt": "2026-12-17T06:22:00+09:00"
+    },
+    {
+      "id": "10",
+      "title": "대만어·중영 혼용과 발화 길이를 제어하는 블루맥파이 TTS V2 공개",
+      "summary": "[Audio] OpenFormosa가 12월 7일 공개한 BlueMagpie-TTS V2는 대만식 중국어·중영 혼용·대만어를 합성하며, 구절 길이·쉼·강세·한자 발음을 입력으로 제어하는 TTS 모델이다. HF API에서 createdAt 2026-12-07과 Apache-2.0 라이선스를 확인했다. cocy.io에서 쓸모: 대만 지역화 게임의 NPC 대사와 정확한 타이밍이 필요한 립싱크 음성 제작 후보로 검토할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/OpenFormosa/BlueMagpie-TTS-v2",
+      "publishedAt": "2026-12-07T07:24:33.000Z"
+    },
+    {
+      "id": "11",
+      "title": "2단계 증류를 지원하는 중·영 확산 TTS 롱캣 오디오DiT2 공개",
+      "summary": "[Audio] Meituan LongCat이 12월 9일 공개한 LongCat-AudioDiT2-NAR-3.5B는 중국어·영어용 비자동회귀 확산 TTS로, 16단계 보상 미세조정 체크포인트와 빠른 2단계 증류 체크포인트를 함께 제공한다. HF API에서 createdAt 2026-12-09와 MIT 라이선스를 확인했다. cocy.io에서 쓸모: 중국어·영어 캐릭터 보이스와 레퍼런스 음성 기반 더빙을 하나의 로컬 파이프라인으로 시험할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B",
+      "publishedAt": "2026-12-09T12:01:46.000Z"
+    },
+    {
+      "id": "12",
+      "title": "압축 음원을 48kHz 스테레오로 복원하는 오버톤 공개",
+      "summary": "[Audio] 12월 12일 공개된 Overtone은 MP3·AAC·Ogg Vorbis·Opus나 저역통과 처리된 음원을 두 번의 플로 매칭 단계로 48kHz 스테레오에 복원하는 모델이다. 모델카드는 30.8M 기본판과 18.7M 소형판을 제공하며, HF API에서 Apache-2.0 라이선스를 확인했다. cocy.io에서 쓸모: 오래된 게임 BGM·효과음과 저비트레이트 소스의 고역 복원 및 리마스터링에 바로 시험할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/mrfakename/overtone",
+      "publishedAt": "2026-12-12T12:23:27.000Z"
+    },
+    {
+      "id": "13",
+      "title": "네이티브 복셀 확산으로 고세밀 3D 메시를 만드는 다이렉트3D V3 1.1 공개",
+      "summary": "[Tool] 12월 11일 공개된 Direct3D-V3-1.1은 VAE 잠재공간 대신 원시 SDF 복셀 격자를 직접 모델링해 참조 이미지나 기존 메시를 512·1024·1536 단계로 정제하고 GLB로 내보내는 3D 생성 모델이다. HF API에서 createdAt 2026-12-11과 MIT 라이선스를 확인했다. cocy.io에서 쓸모: 비스트헌트 몬스터·소품의 거친 메시를 고세밀 GLB 초안으로 정제하는 에셋 파이프라인 후보가 된다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/wushuang98/Direct3D-V3-1.1",
+      "publishedAt": "2026-12-11T09:08:36.000Z"
+    },
+    {
+      "id": "14",
+      "title": "Z-Image Turbo 4비트 ONNX 변환판, WebGPU·모바일 실행 경로 제공",
+      "summary": "[Edge] 12월 12일 공개된 z-image-turbo-ONNX는 Z-Image Turbo 구성요소를 ONNX로 묶어 Python·C++·C#·Transformers.js에서 직접 불러오게 한 변환판이다. 모델카드의 q4f16 구성은 6,338MB이며 WebGPU·브라우저·모바일 태그를 제공하고, HF API에서 Apache-2.0 라이선스를 확인했다. cocy.io에서 쓸모: Diffusers.js 외의 ONNX Runtime Web 경로로 브라우저 로컬 이미지 생성을 비교 검증할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Younicorn/z-image-turbo-ONNX",
+      "publishedAt": "2026-12-12T05:30:39.000Z"
     }
   ]
 }
