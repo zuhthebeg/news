@@ -2467,6 +2467,45 @@
         "UI"
       ],
       "addedAt": "2026-12-16"
+    },
+    {
+      "title": "iko.run 정적 페이지 배포",
+      "description": "정적 HTML·멀티파일 번들·압축 이미지를 가입이나 API 키 없이 공개 URL로 배포하는 OpenClaw 스킬.\n업데이트·삭제용 편집 키와 로컬 이미지 압축 흐름까지 제공한다.",
+      "icon": "🌐",
+      "category": "dev",
+      "url": "https://github.com/tornikeo/openclaw-iko-run",
+      "tags": [
+        "OpenClaw",
+        "배포",
+        "정적사이트"
+      ],
+      "addedAt": "2026-12-18"
+    },
+    {
+      "title": "한국 웹 AI 직접 호출",
+      "description": "다음 이음큐브·SKT A.·카카오 톡톡박사를 브라우저 클릭 없이 호출하는 SKILL.md 패키지.\n한국어 웹 검색 보조와 여러 서비스의 답변 비교에 활용한다.",
+      "icon": "🇰🇷",
+      "category": "korea",
+      "url": "https://github.com/kims6305-bjk/korean-web-ai-direct",
+      "tags": [
+        "한국어",
+        "웹검색",
+        "AI"
+      ],
+      "addedAt": "2026-12-18"
+    },
+    {
+      "title": "원격 CDP 브라우저 프로필",
+      "description": "다른 컴퓨터에서 실행 중인 Chrome을 CDP 포워딩과 허용 목록으로 OpenClaw 브라우저 프로필에 연결하는 스킬.\n원격 브라우저의 생존 확인·복구·실제 제어 검증 절차를 안내한다.",
+      "icon": "🖥️",
+      "category": "dev",
+      "url": "https://github.com/phyrex-net/remote-cdp-browser-profile",
+      "tags": [
+        "OpenClaw",
+        "브라우저",
+        "CDP"
+      ],
+      "addedAt": "2026-12-18"
     }
   ]
 }
