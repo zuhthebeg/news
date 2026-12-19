@@ -72,6 +72,33 @@
       "source": "게임메카",
       "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785993",
       "publishedAt": "2026-12-18T19:26:00+09:00"
+    },
+    {
+      "id": "9",
+      "title": "카카오, 15억 파라미터 한국어 옴니모달 모델 ‘카나나-2-o’ 공개",
+      "summary": "[Edge] 카카오가 텍스트·이미지·오디오를 함께 이해하고 한국어·영어 스트리밍 STT, 최대 7인 화자 분리, 음성 도구 호출을 지원하는 15억 파라미터급 Kanana-2-o-1.3B를 공개했다. 자체 서비스 운영은 별도 상업 라이선스 없이 허용되지만 API 재판매·온디바이스 솔루션 판매에는 별도 계약이 필요하다. cocy.io에서는 한국어 게임 음성 로그 전사와 이미지·문서 기반 운영 도구를 하나의 로컬 모델로 묶는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b",
+      "publishedAt": "2026-12-10T23:03:06+09:00"
+    },
+    {
+      "id": "10",
+      "title": "노트북급 영어 음성인식 모델 ‘Odesa-1 Mini’ 공개",
+      "summary": "[Audio] SperoAI가 20억 파라미터·3.8GiB BF16 규모의 영어 STT 모델 Odesa-1 Mini를 Apache-2.0으로 공개했으며, 공식 모델카드는 HF Open ASR MAIN-7 평균 WER 4.947%를 제시한다. cocy.io에서는 영어 음성 에셋의 대사 검수·자막 초안·검색용 전사를 외부 API 없이 처리하는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/SperoAI/odesa-1-mini",
+      "publishedAt": "2026-11-29T21:56:05+09:00"
+    },
+    {
+      "id": "11",
+      "title": "고처리량 영어 STT 모델 ‘Odesa-1 Fast’ 공개",
+      "summary": "[Audio] SperoAI가 총 266억·토큰당 활성 38억 파라미터의 MoE 영어 STT 모델 Odesa-1 Fast를 Apache-2.0으로 공개했으며, 모델카드는 AA-PUB 평균 WER 3.221%와 H200 배치 처리량 592.8배 실시간을 보고한다. cocy.io에서는 대량의 영어 영상·게임 플레이 녹음을 일괄 전사하는 서버 파이프라인에 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/SperoAI/odesa-1-fast",
+      "publishedAt": "2026-11-29T21:56:24+09:00"
     }
   ]
 }

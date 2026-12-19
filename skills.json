@@ -2506,6 +2506,36 @@
         "CDP"
       ],
       "addedAt": "2026-12-18"
+    },
+    {
+      "title": "Ark 미디어 PAYG",
+      "description": "Volcengine Ark API로 Seedream 이미지 생성·편집과 Seedance 영상 생성을 실행하는 SKILL.md 패키지다. 종량제 미디어 생성 작업을 에이전트 흐름에 연결한다.",
+      "icon": "🎬",
+      "category": "media",
+      "url": "https://clawhub.ai/guoxh/skills/ark-media-payg",
+      "tags": [
+        "OpenClaw",
+        "이미지 생성",
+        "영상 생성",
+        "Seedream",
+        "Seedance"
+      ],
+      "addedAt": "2026-12-19"
+    },
+    {
+      "title": "3D 프린팅",
+      "description": "FreeCAD·Blender·OpenSCAD 등으로 출력용 부품을 설계하고 STL·3MF·STEP·G-code까지 준비하는 SKILL.md 패키지다. 공차·나사·인서트·메시 검사와 슬라이서 흐름을 함께 다룬다.",
+      "icon": "🖨️",
+      "category": "media",
+      "url": "https://clawhub.ai/jhauga/skills/3d-printing",
+      "tags": [
+        "OpenClaw",
+        "3D",
+        "CAD",
+        "STL",
+        "G-code"
+      ],
+      "addedAt": "2026-12-19"
     }
   ]
 }
