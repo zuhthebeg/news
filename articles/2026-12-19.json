@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-19",
+  "articles": [
+    {
+      "id": "1",
+      "title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장",
+      "summary": "국토교통부가 서울 전역과 경기 12개 지역의 토지거래허가구역을 2027년 6월 30일까지 6개월 연장·재지정했다.",
+      "category": "domestic",
+      "source": "연합뉴스",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261218107100003",
+      "publishedAt": "2026-12-18T14:27:00+09:00"
+    },
+    {
+      "id": "2",
+      "title": "정부, 대미투자 1호에 76억달러 추가 송금키로…총 100억달러",
+      "summary": "정부가 미국 텍사스 가스복합화력발전소 사업에 76억달러를 추가 집행해 누적 투자금을 100억달러로 늘리기로 했다.",
+      "category": "economy",
+      "source": "연합뉴스",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261218074100002",
+      "publishedAt": "2026-12-18T11:08:00+09:00"
+    },
+    {
+      "id": "3",
+      "title": "韓美정상, 내일 네번째 대좌…안보협의·조선협력 진전 '촉각'",
+      "summary": "이재명 대통령과 도널드 트럼프 미국 대통령이 마러라고에서 네 번째 정상회담을 열고 안보와 조선·반도체 협력 등을 논의할 예정이다.",
+      "category": "world",
+      "source": "연합뉴스",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261218014300001",
+      "publishedAt": "2026-12-18T11:00:00+09:00"
+    },
+    {
+      "id": "4",
+      "title": "서프샤크, 양자내성 VPN 프로토콜 Dausos 오픈소스로 공개",
+      "summary": "서프샤크가 키 교환과 인증에 양자내성암호를 적용한 VPN 프로토콜 Dausos를 아파치 2.0 라이선스로 공개했다.",
+      "category": "tech",
+      "source": "전자신문",
+      "sourceUrl": "https://m.etnews.com/20261218000102",
+      "publishedAt": "2026-12-18T09:26:00+09:00"
+    },
+    {
+      "id": "5",
+      "title": "과기정통부, AI 활용 보안인재 양성 강화",
+      "summary": "과학기술정보통신부가 사이버 공격 대응 현장에 필요한 역량을 반영하도록 정보보호 인재양성 교육과정을 개편한다.",
+      "category": "tech",
+      "source": "전자신문",
+      "sourceUrl": "https://m.etnews.com/20261217000503",
+      "publishedAt": "2026-12-18T10:30:00+09:00"
+    },
+    {
+      "id": "6",
+      "title": "태양 질량 100배 블랙홀 존재…'우주 신호' 100건 추가발견",
+      "summary": "국제 라이고-비르고-카그라 협력단이 중력파 신호 100건을 추가 확인하고 태양 질량 100배 이상 블랙홀의 존재를 파악했다.",
+      "category": "science",
+      "source": "사이언스타임즈",
+      "sourceUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/258?nscvrgSn=262835",
+      "publishedAt": "2026-12-18T00:00:00+09:00"
+    },
+    {
+      "id": "7",
+      "title": "스팀 최대 행사 '겨울 할인' 시작, 1월 5일까지 진행",
+      "summary": "밸브가 수천 종의 게임을 대상으로 2026 스팀 겨울 할인을 시작했으며 행사는 2027년 1월 5일까지 이어진다.",
+      "category": "gaming",
+      "source": "게임메카",
+      "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785912",
+      "publishedAt": "2026-12-18T07:30:00+09:00"
+    },
+    {
+      "id": "8",
+      "title": "'페이트/엑스트라 레코드' 체험판 배포, 본편 세이브 연동",
+      "summary": "페이트/엑스트라 레코드 체험판이 배포됐으며 저장 데이터는 2027년 1월 28일 출시되는 정식판과 연동된다.",
+      "category": "gaming",
+      "source": "게임메카",
+      "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785993",
+      "publishedAt": "2026-12-18T19:26:00+09:00"
+    }
+  ]
+}
