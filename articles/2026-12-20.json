@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-20",
+  "articles": [
+    {
+      "id": "1",
+      "title": "조희대 탄핵 규탄 대학가 확산…고려대發 서울대·연세대로",
+      "summary": "고려대 학생총회가 조희대 대법원장 탄핵소추 규탄을 의결한 뒤 서울대·연세대 등 전국 30여개 대학으로 규탄 움직임이 확산되고 있다.",
+      "category": "domestic",
+      "source": "뉴스1",
+      "sourceUrl": "https://www.news1.kr/society/incident-accident/6392385",
+      "publishedAt": "2026-12-19T16:47:00+09:00"
+    },
+    {
+      "id": "2",
+      "title": "한은 세종 이전 갈등 격화…이재명 \"예외 없다\"",
+      "summary": "한국은행 세종 이전을 둘러싸고 총재와 노조가 집단 반발하는 가운데 이재명 대통령은 예외는 없다며 협조를 요구했고, 정부는 23일 이전 계획을 발표한다.",
+      "category": "economy",
+      "source": "뉴스1",
+      "sourceUrl": "https://www.news1.kr/economy/trend/6392148",
+      "publishedAt": "2026-12-20T06:30:00+09:00"
+    },
+    {
+      "id": "3",
+      "title": "韓美정상, 핵잠수함·원자력 협의 가속 합의…트럼프는 무역적자 거론",
+      "summary": "이재명 대통령이 트럼프 대통령과의 정상회담에서 핵추진잠수함·원자력 협의 가속화를 요청했고, 트럼프 대통령은 무역적자와 주한미군 주둔비용 문제를 제기했다. 양국은 내년 초 대표단 교류로 안보 협의를 재개하기로 했다.",
+      "category": "world",
+      "source": "뉴스1",
+      "sourceUrl": "https://www.news1.kr/politics/president/6392400",
+      "publishedAt": "2026-12-19T16:13:00+09:00"
+    },
+    {
+      "id": "4",
+      "title": "스페이스X 스타링크, 국내 주행 차량에서도 쓴다",
+      "summary": "스타링크가 한국에서도 주행 중인 차량에서 이용 가능해졌으며, 로밍 요금제에 기본 포함돼 캠핑카·장거리 화물차 운전자 등 개인 고객 시장을 겨냥한다.",
+      "category": "tech",
+      "source": "전자신문",
+      "sourceUrl": "https://m.etnews.com/20261218000418",
+      "publishedAt": "2026-12-20T07:00:00+09:00"
+    },
+    {
+      "id": "5",
+      "title": "H1 클럽, 외부 무단접근으로 회원정보 유출",
+      "summary": "H1 클럽이 외부의 무단 접근으로 일부 회원번호가 유출됐다고 밝혔으며 정확한 사고 원인은 조사 중이다.",
+      "category": "tech",
+      "source": "전자신문",
+      "sourceUrl": "https://m.etnews.com/20261219000064",
+      "publishedAt": "2026-12-19T20:35:00+09:00"
+    },
+    {
+      "id": "6",
+      "title": "스페이스X, 스타십 16차 시험발사서 '더블 캐치' 재도전",
+      "summary": "스페이스X가 텍사스 스타베이스에서 스타십 16차 시험발사를 진행하며 1단과 2단을 모두 회수하는 더블 캐치에 재도전한다. 두 단계를 모두 회수한 사례는 아직 없다.",
+      "category": "science",
+      "source": "전자신문",
+      "sourceUrl": "https://m.etnews.com/20261219000063",
+      "publishedAt": "2026-12-19T19:59:00+09:00"
+    },
+    {
+      "id": "7",
+      "title": "모리셔스, 세계 최초로 당뇨병 유병률 상승세 꺾어",
+      "summary": "모리셔스의 성인 제2형 당뇨병 유병률이 2009년 23.3%에서 2021년 19.9%로 감소했으며, 이동식 클리닉과 무상 공공의료 등 20여년간의 공중보건 정책이 주효했다는 평가가 나왔다.",
+      "category": "science",
+      "source": "사이언스타임즈",
+      "sourceUrl": "https://www.sciencetimes.co.kr/nscvrg/view/menu/251?searchCategory=223&nscvrgSn=262770",
+      "publishedAt": "2026-12-18T00:00:00+09:00"
+    },
+    {
+      "id": "8",
+      "title": "로스트아크, 신규 클래스 '트레이서'와 대격변 23일 적용",
+      "summary": "로스트아크가 겨울 쇼케이스에서 신규 클래스 트레이서와 신대륙 세이크리아 등 대규모 업데이트를 공개했으며 23일 적용된다. 신규 4인 레이드와 동료 시스템도 함께 예고됐다.",
+      "category": "gaming",
+      "source": "게임메카",
+      "sourceUrl": "https://www.gamemeca.com/view.php?gid=1786023",
+      "publishedAt": "2026-12-19T19:41:00+09:00"
+    },
+    {
+      "id": "9",
+      "title": "던전앤파이터, 아라드 귀환 신규 시즌 '제국 전쟁' 공개",
+      "summary": "넥슨이 던전앤파이터 신규 시즌 제국 전쟁을 공개했으며 장비 가치 보존과 거래 가능 장비 도입 등 파밍 구조 개편을 예고했다. 개발진은 이용자 신뢰 회복에 주력하겠다고 밝혔다.",
+      "category": "gaming",
+      "source": "게임메카",
+      "sourceUrl": "https://www.gamemeca.com/view.php?gid=1786024",
+      "publishedAt": "2026-12-19T20:13:00+09:00"
+    }
+  ]
+}
