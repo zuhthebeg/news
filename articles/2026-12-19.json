@@ -99,6 +99,51 @@
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/SperoAI/odesa-1-fast",
       "publishedAt": "2026-11-29T21:56:24+09:00"
+    },
+    {
+      "id": "12",
+      "title": "Chotu-TTS v0.3 업데이트 — 0.95MB INT8 ONNX로 CPU·WASM 스트리밍",
+      "summary": "[Audio][Edge] 11월 26일 공개 후 12월 18일 갱신된 Chotu-TTS v0.3는 Apache-2.0이며, 공식 모델카드 기준 792K 파라미터·0.95MB INT8 ONNX·영어 8개 내장 음성을 CPU와 WASM에서 스트리밍한다. cocy.io에서 쓸모: 브라우저 게임의 짧은 영어 안내·NPC 임시 음성을 서버 호출 없이 매우 작은 번들로 붙이는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
+      "publishedAt": "2026-11-26T04:45:02.000Z"
+    },
+    {
+      "id": "13",
+      "title": "Supertonic 3 Snapdragon NPU 패키지 공개 — 한국어 TTS 871개 레이어 전량 오프로딩",
+      "summary": "[Audio][Edge] 12월 16일 공개된 Supertonic 3 Qualcomm QNN FP16 패키지는 OpenRAIL 라이선스이며, Snapdragon 8 Gen 3·8 Elite·8 Elite Gen 5용 사전 컴파일 바이너리로 한국어·영어·베트남어 TTS의 vector_estimator 871/871 레이어를 NPU에 오프로딩한다. cocy.io에서 쓸모: 안드로이드 게임의 한국어 음성 합성을 오프라인 NPU 경로로 검증하는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/qualcomm-ai-hub-community/supertonic-3-snapdragon-qnn-fp16",
+      "publishedAt": "2026-12-16T07:21:46.000Z"
+    },
+    {
+      "id": "14",
+      "title": "Solstice 62M 16px Head 공개 — 투명 배경 픽셀 스프라이트 직접 생성",
+      "summary": "[Image][Edge] 12월 18일 공개된 Apache-2.0 실험 모델로, Solstice 62M 위에 2.48M 파라미터 헤드를 붙여 16×16 스프라이트를 텍스트에서 직접 만들며 완전 투명/불투명 알파와 1픽셀 외곽선을 지원한다. cocy.io에서 쓸모: 아이템·포션·보물상자 같은 초소형 게임 아이콘 시안을 로컬 ONNX/PyTorch 파이프라인에서 빠르게 뽑는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/ThalisAI/solstice-62m-head16-experimental",
+      "publishedAt": "2026-12-18T00:22:02.000Z"
+    },
+    {
+      "id": "15",
+      "title": "Sky Video Mini 공개 — 무료 T4로 학습한 Wan 2.1 기반 소형 스타일 비디오 LoRA",
+      "summary": "[Video] 12월 16일 공개된 Apache-2.0 모델로, Wan 2.1 T2V 1.3B용 rank-32 LoRA와 ComfyUI용 FP16 병합 가중치를 제공한다. 공식 카드는 512×288·25프레임 예시와 짧은 저해상도 스타일 클립이라는 한계를 명시하며 기본 출력은 무음이다. cocy.io에서 쓸모: 몽환적 배경 루프와 게임 티저 모션 콘셉트를 저비용 ComfyUI 워크플로로 시험하는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/SkyWorldAI/Sky-Video-Mini",
+      "publishedAt": "2026-12-16T10:00:12.000Z"
+    },
+    {
+      "id": "16",
+      "title": "Qwen4 35B-A3B VLM LiteRT-LM 변환 공개 — 단일 INT4 파일로 로컬 이미지·텍스트 추론",
+      "summary": "[Edge][Tool] 12월 18일 공개된 Apache-2.0 변환본으로, Qwen4 35B-A3B 기반 VLM을 29.40GB 단일 INT4 LiteRT-LM 파일에 담아 Apple Silicon GPU 또는 x86-64 CPU에서 텍스트·이미지 입력을 처리한다. 공식 카드는 휴대폰 미검증과 2,048토큰 검증 범위를 명시한다. cocy.io에서 쓸모: 외부 API 없이 에셋 이미지 설명·분류·검수 보조를 로컬에서 시험하는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/mlboydaisuke/ThinkingCap-Qwen4-35B-A3B-LiteRT-LM",
+      "publishedAt": "2026-12-18T01:07:33.000Z"
     }
   ]
 }
