@@ -99,6 +99,51 @@
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/KTibow/HTD_8k",
       "publishedAt": "2026-12-20T10:10:03+09:00"
+    },
+    {
+      "id": "12",
+      "title": "OpenMOSS, 영어·중국어 효과음을 텍스트로 생성하는 'MOSS-SoundEffect v2.0' 공개",
+      "summary": "[Audio] DAC VAE와 Qwen3 텍스트 인코더를 결합한 플로우매칭 Diffusion Transformer로 텍스트 프롬프트에서 효과음을 생성하는 모델. Apache-2.0(상업 이용 가능). HF 메타 확인: createdAt 2026-05-25, lastModified 2026-11-28(11월에 업데이트된 모델, 이번 주 신작 아님). cocy.io에서 쓸모: 비스트헌트 몬스터 타격·환경 SFX 시안을 텍스트만으로 빠르게 뽑아볼 로컬 후보.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "publishedAt": "2026-12-20T12:10:00+09:00"
+    },
+    {
+      "id": "13",
+      "title": "PrismML, FLUX.2 Klein 4B를 1비트로 압축한 브라우저용 이미지 생성 모델 'Bonsai Image' 공개",
+      "summary": "[Image][Edge] FLUX.2-klein-4B를 1비트(binary)·2비트(ternary)로 양자화해 각각 약 0.93GB/1.21GB까지 줄이고, 공개 자료 기준 FP16 대비 품질 88%/95%를 유지한다고 밝힌 모델. Apache-2.0(상업 이용 가능, 베이스 모델도 Apache-2.0 확인). HF 메타 확인: createdAt 2026-05-18~05-21, lastModified 2026-06-01(5~6월 공개, 신작 아님). cocy.io에서 쓸모: 저사양 로컬 PC·브라우저에서 서버 비용 없이 게임 홍보 이미지 초안을 뽑아볼 후보.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-unpacked",
+      "publishedAt": "2026-12-20T12:15:00+09:00"
+    },
+    {
+      "id": "14",
+      "title": "Edge0, 0.6B 크기로 제로샷 보이스클로닝을 지원하는 'Audio8-TTS' 공개",
+      "summary": "[Audio] 6억 파라미터급 멀티링구얼 TTS로 제로샷 보이스클로닝을 지원. 0.6B 버전은 Apache-2.0(상업 이용 가능)이나 같은 라인의 0.1B 버전은 매출 기준에 따라 별도 상업 라이선스가 필요하므로 버전 혼동 주의. HF 메타 확인(공식 Edge0 저장소): createdAt 2026-07-28, lastModified 2026-10-27(7~10월 공개, 신작 아님). cocy.io에서 쓸모: 게임 NPC 다국어 더빙 시안을 로컬에서 저비용으로 만들어볼 후보. 단, 음성 동의·사칭 금지 등 라이선스 부수조항은 실사용 전 재확인 필요.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Edge0/Audio8-TTS-Preview-0.6b",
+      "publishedAt": "2026-12-20T12:20:00+09:00"
+    },
+    {
+      "id": "15",
+      "title": "FLUX.2 Klein 4B, WebGPU용 ONNX 변환판 공개",
+      "summary": "[Image][Edge] Apache-2.0 라이선스인 black-forest-labs/FLUX.2-klein-4B를 브라우저 WebGPU 추론용 ONNX로 변환한 커뮤니티 배포판. 변환판·베이스 모델 모두 Apache-2.0(상업 이용 가능) 확인. HF 메타 확인: createdAt 2026-08-30, lastModified 2026-11-24(11월에 갱신된 변환판, 신작 아님). cocy.io에서 쓸모: 별도 서버 없이 웹페이지 안에서 이미지 생성 데모·체험판을 붙여볼 후보.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/cgb/flux2-klein-4b-onnx-webgpu",
+      "publishedAt": "2026-12-20T12:25:00+09:00"
+    },
+    {
+      "id": "16",
+      "title": "Hugging Face, 브라우저·Node.js용 'transformers.js' v4.3.x 업데이트",
+      "summary": "[Tool][Edge] C++로 재작성한 WebGPU 런타임(ONNX Runtime 팀과 공동 개발)을 품고 브라우저와 Node.js에서 동일 코드로 트랜스포머 추론을 돌리는 JS 라이브러리. v4.3.0은 구조화 출력·신규 모델 아키텍처 3종·Safari 26+ WebGPU 지원을 추가. Apache-2.0(상업 이용 가능, GitHub 라이선스 파일로 확인). GitHub 릴리스 확인: v4.3.0 2026-09-16, v4.3.2 2026-10-28(9~10월 릴리스, 신작 아님). cocy.io에서 쓸모: tool.cocy.io 쪽 배경제거·업스케일 같은 브라우저 내 로컬 추론 도구를 만들 때 기반 런타임 후보로 검토 가능.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/huggingface/transformers.js/releases/tag/4.3.2",
+      "publishedAt": "2026-12-20T12:30:00+09:00"
     }
   ]
 }
