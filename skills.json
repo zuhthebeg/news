@@ -2536,6 +2536,32 @@
         "G-code"
       ],
       "addedAt": "2026-12-19"
+    },
+    {
+      "title": "ohi",
+      "description": "ohi.dev 카탈로그에서 PROV-O·DCAT·SKOS·FOAF 같은 공개 온톨로지를 검색·점검·다운로드하는 CLI 기반 스킬.\n프로젝트의 ohi.yaml/ohi.lock.json에 사용한 온톨로지 버전을 기록해 재사용을 돕는다.",
+      "icon": "🧬",
+      "category": "dev",
+      "url": "https://clawhub.ai/neverblink/skills/ohi",
+      "tags": [
+        "ontology",
+        "linkml",
+        "cli"
+      ],
+      "addedAt": "2026-12-20"
+    },
+    {
+      "title": "Docker VPS Preflight",
+      "description": "공유 우분투 Docker 호스트에 배포하기 전 디스크·메모리·포트·nginx 설정을 읽기 전용으로 점검하는 MIT 라이선스 체크리스트 스킬.\n실제 변경 없이 백업·롤백 계획까지 정리해 배포 사고를 줄인다.",
+      "icon": "🛟",
+      "category": "dev",
+      "url": "https://clawhub.ai/wandersport/skills/docker-vps-preflight",
+      "tags": [
+        "docker",
+        "devops",
+        "deployment-safety"
+      ],
+      "addedAt": "2026-12-20"
     }
   ]
 }

@@ -81,6 +81,24 @@
       "source": "게임메카",
       "sourceUrl": "https://www.gamemeca.com/view.php?gid=1786024",
       "publishedAt": "2026-12-19T20:13:00+09:00"
+    },
+    {
+      "id": "10",
+      "title": "SupraLabs, 엣지 기기용 끼어들기 가능 실시간 음성 대화 모델 'Supra-Talk' 공개",
+      "summary": "[Audio] SupraLabs가 음성인식(Whisper)·소형 언어모델(SmolLM2-360M)·TTS를 하나로 묶어, 말하는 도중 끼어들기(바지인)가 가능한 실시간 양방향 음성 대화를 엣지 기기에서 돌리는 Supra-Talk(약 4.8억 파라미터급)를 공개했다. Apache-2.0 라이선스로 상업적 이용이 가능하다. cocy.io 게임 NPC나 음성 챗봇에 저지연 끼어들기 대화 구조를 붙이는 참고 아키텍처로 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/SupraLabs/Supra-Talk",
+      "publishedAt": "2026-12-20T06:38:45+09:00"
+    },
+    {
+      "id": "11",
+      "title": "KTibow, HTDemucs보다 12배 빠른 초경량 보컬 분리 모델 'HTD_8k' 공개",
+      "summary": "[Edge] 개인 개발자 KTibow가 기존 보컬 분리 모델 HTDemucs의 구조(파형 네트워크·트랜스포머 일부)를 깎아내, 내장형 GPU(Vega 8 iGPU)의 WebGPU에서 3.5분짜리 곡을 5초 만에 처리하는 초경량 모델 HTD_8k(TFLite/ONNX, 26~53MB)를 공개했다. MIT 라이선스로 제약 없이 쓸 수 있다. cocy.io 게임 배경음에서 보컬·반주 분리를 브라우저단에서 즉시 처리해 BGM 리믹스나 SFX 추출 파이프라인에 바로 넣을 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/KTibow/HTD_8k",
+      "publishedAt": "2026-12-20T10:10:03+09:00"
     }
   ]
 }
