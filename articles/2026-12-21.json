@@ -81,6 +81,15 @@
       "source": "게임메카",
       "sourceUrl": "https://www.gamemeca.com/view.php?gid=1786034",
       "publishedAt": "2026-12-20T14:40:00+09:00"
+    },
+    {
+      "id": "10",
+      "title": "로컬 Docker 게임 에셋 제작 스택 'GameAssetStudio' v1.2.0, ComfyUI 기반 스프라이트+애니메이션 자동화",
+      "summary": "[Tool] GitHub API 확인값: 저장소 생성 2026-11-22, 릴리즈 v1.2.0 2026-12-06T21:42:59Z, LICENSE 파일 직접 확인 결과 MIT(단, Wan2.2·MiniMax H3 등 번들 생성모델 가중치는 각자 별도 라이선스 적용). ComfyUI 위에서 돌아가는 로컬 Docker 2D 게임 에셋 제작 스택으로, 프롬프트 한 줄로 캐릭터 스프라이트·4/8방향 걷기 애니메이션·47종 블롭 오토타일·9슬라이스 UI킷을 생성해 Godot4·Unity 포맷으로 바로 내보낸다. v1.2.0에서 애니메이션 백엔드가 Wan2.2/MiniMax H3/커스텀 ComfyUI 워크플로 3종 중 선택 가능해졌고 H3 생성 영상의 오디오를 WSOLA로 타임스트레치해 스프라이트 타임라인에 자동 동기화한다. cocy.io에서 쓸모: game.cocy.io 신작의 2D 캐릭터 스프라이트·걷기 애니메이션·타일맵을 API 비용 없이 로컬 3080Ti에서 대량 초안 생성해보는 파이프라인 후보로 검토할 만하다.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/JaySpiffy/GameAssetStudio",
+      "publishedAt": "2026-12-06T21:42:59Z"
     }
   ]
 }
