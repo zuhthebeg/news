@@ -90,6 +90,51 @@
       "source": "GitHub",
       "sourceUrl": "https://github.com/JaySpiffy/GameAssetStudio",
       "publishedAt": "2026-12-06T21:42:59Z"
+    },
+    {
+      "id": "11",
+      "title": "VAST-AI, 브라우저에서 돌아가는 이미지→3D 모델 'TripoSplat WebGPU' 공개",
+      "summary": "[Image][Edge] HF API 확인값: createdAt 2026-07-15, lastModified 2026-07-16, license MIT. VAST-AI의 image-to-3D 모델 TripoSplat을 ONNX Runtime Web + WebGPU로 변환해 브라우저에서 로컬로 이미지 1장을 3D 가우시안 스플랫으로 변환하는 빌드로, 서버 업로드 없이 사용자 GPU에서 추론한다. cocy.io에서 쓸모: 비스트헌트 등 3D 몬스터 제작 시 레퍼런스 이미지를 빠르게 대략적인 3D 블록아웃/프록시 메시로 변환하는 로컬 보조 도구 후보로 검토할 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Yosun/TripoSplat-WebGPU",
+      "publishedAt": "2026-07-15T22:34:29.000Z"
+    },
+    {
+      "id": "12",
+      "title": "Z-Image-Turbo ONNX 변환판 'Z-Image-Turbo-opt', WebNN·WebGPU로 브라우저 이미지 생성 지원",
+      "summary": "[Image][Edge] HF API 확인값: createdAt 2026-09-09, lastModified 2026-09-09, license apache-2.0(원본 Tongyi-MAI/Z-Image-Turbo도 apache-2.0, createdAt 2025-11-25 확인). Tongyi-MAI의 텍스트-이미지 생성 모델 Z-Image-Turbo를 ONNX로 변환해 WebNN/WebGPU 런타임에서 돌아가게 만든 빌드다. cocy.io에서 쓸모: tool.cocy.io류 브라우저 도구에 서버 비용 없이 클라이언트 측 이미지 생성 기능을 붙여보는 실험에 쓸 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/lwanming/Z-Image-Turbo-opt",
+      "publishedAt": "2026-09-09T04:39:32.000Z"
+    },
+    {
+      "id": "13",
+      "title": "PatientDesk AI, Qwen3-TTS 기반 영어 TTS 'Spero-1' 공개",
+      "summary": "[Audio] HF API 확인값: createdAt 2026-12-03, lastModified 2026-12-12, license apache-2.0. Qwen3-TTS-12Hz-1.7B-Base를 후처리 학습한 영어 TTS로 남성(spero-m1)·여성(spero-f1) 두 목소리를 제공한다. 약 150ms 스트리밍 지연은 1차 모델카드가 아닌 GitHub 큐레이션 README 기준이라 수치 재검증이 필요하며, 가중치·추론 코드는 apache-2.0이지만 학습 데이터·코드는 비공개다. cocy.io에서 쓸모: 게임 NPC 대사나 튜토리얼 음성을 로컬에서 API 비용 없이 영어로 빠르게 더빙해보는 후보.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/cloud0day3/spero-1",
+      "publishedAt": "2026-12-03T23:11:51.000Z"
+    },
+    {
+      "id": "14",
+      "title": "Wan2.2 TI2V-5B 텍스트·이미지→영상 모델, GGUF 양자화판 공개",
+      "summary": "[Video][Edge] HF API 확인값: createdAt 2026-12-20(어제), lastModified 2026-12-20, license apache-2.0(베이스 모델 Wan-AI/Wan2.2-TI2V-5B도 apache-2.0, createdAt 2025-07-18 확인). 원본 Wan2.2-TI2V-5B는 공식 README 기준 RTX4090 등 24GB VRAM에서 5초 720P@24fps 영상을 9분 이내 생성하는 5B 통합 T2V/I2V 모델이며, 이번 GGUF 변환판은 양자화로 더 낮은 VRAM에서 로컬 구동을 노린다(정확한 VRAM 절감폭은 모델카드에 수치가 없어 생략). cocy.io에서 쓸모: 게임 홍보용 짧은 티저 영상을 로컬 3080Ti에서 API 비용 없이 뽑아보는 실험 후보.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/baiwuliaolaishishu/Wan2.2-TI2V-5B-GGUF",
+      "publishedAt": "2026-12-20T08:14:01.000Z"
+    },
+    {
+      "id": "15",
+      "title": "ComfyUI v0.49.0, Seamless Tiling 노드로 이음매 없는 텍스처 생성 지원",
+      "summary": "[Tool] GitHub API 확인값: 저장소 Comfy-Org/ComfyUI, 릴리즈 v0.49.0 공개일 2026-12-15T01:20:26Z, 저장소 라이선스 GPL-3.0(모델 가중치가 아닌 툴 자체 라이선스). 신규 'Seamless Tiling'·'Seamless Tiling (VAE)' 노드가 Flux, Ideogram, Krea, MOSS, Qwen Image, Z-Image, Minimax Image 등 다수 모델 패밀리에서 이음매 없는 반복 텍스처 생성을 지원하고, Spark Attention이 20/16시리즈급 구형 GPU까지 확장됐다. cocy.io에서 쓸모: game.cocy.io 신작의 바닥·벽 등 타일링 텍스처를 로컬 ComfyUI 워크플로에서 이음매 끊김 없이 대량 초안 생성하는 데 바로 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "GitHub",
+      "sourceUrl": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
+      "publishedAt": "2026-12-15T01:20:26Z"
     }
   ]
 }
