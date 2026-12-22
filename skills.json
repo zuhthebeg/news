@@ -2603,6 +2603,48 @@
         "automation"
       ],
       "addedAt": "2026-12-21"
+    },
+    {
+      "title": "OpenClaw Token Audit",
+      "description": "크론·하트비트·채널 라우팅 중 어느 것이 유휴 OpenClaw 에이전트의 토큰을 소모하는지 찾아주는 진단 스킬.",
+      "icon": "🔍",
+      "category": "dev",
+      "url": "https://github.com/acidyards/openclaw-token-audit",
+      "tags": [
+        "openclaw",
+        "token",
+        "audit",
+        "cost"
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
+      "title": "OpenClaw Browser Maintenance",
+      "description": "24/7 브라우저 자동화를 돌리는 OpenClaw 에이전트를 위한 예약 재시작·정리 스킬. 작업 중 강제 종료를 피하면서 브라우저를 주기적으로 청소.",
+      "icon": "🧹",
+      "category": "dev",
+      "url": "https://github.com/acidyards/openclaw-browser-maintenance",
+      "tags": [
+        "openclaw",
+        "browser",
+        "maintenance",
+        "automation"
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
+      "title": "OpenClaw Telegram Triggers",
+      "description": "LLM 호출 없이 텔레그램 채널 메시지에 반응해 스크립트를 실행하는 제로-토큰 트리거 스킬(플러그인+스킬 조합).",
+      "icon": "⚡",
+      "category": "dev",
+      "url": "https://github.com/acidyards/openclaw-telegram-triggers",
+      "tags": [
+        "openclaw",
+        "telegram",
+        "automation",
+        "zero-token"
+      ],
+      "addedAt": "2026-12-22"
     }
   ]
 }

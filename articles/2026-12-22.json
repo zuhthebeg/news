@@ -72,6 +72,33 @@
       "source": "연합뉴스",
       "sourceUrl": "https://www.yna.co.kr/view/AKR20261222017500017",
       "publishedAt": "2026-12-22T08:00:00+09:00"
+    },
+    {
+      "id": "9",
+      "title": "naklecha, 웃음·더듬거림까지 표현하는 로컬 TTS 모델 'Caramel-2' 공개",
+      "summary": "[Audio] 개발자 naklecha가 1.1B 파라미터 영어 TTS 모델 'Caramel-2'를 공개했다(Apache-2.0, 상업적 이용 명시 허용, HF 확인 createdAt 2026-12-16). Apple Silicon 맥에서 완전 오프라인으로 돌아가며 남/여 2개 목소리, 6가지 톤, 일시정지 태그, 웃음·망설임·더듬거림 같은 비언어적 표현까지 지원하고 스트리밍 재생도 가능하다. cocy.io에서 쓸모: 게임 NPC 대사나 내레이션에 감정 표현이 들어간 로컬 TTS를 서버 비용 없이 Mac에서 바로 생성할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/naklecha/caramel-2",
+      "publishedAt": "2026-12-16T10:37:18+09:00"
+    },
+    {
+      "id": "10",
+      "title": "Loyal AI, 27B 모델을 6GB로 압축한 삼진법(ternary) 로컬 모델 'Loyal 6GB' 공개",
+      "summary": "[Edge] Loyal AI가 27B 파라미터 모델을 거의 전부 -1/0/+1 삼진법 가중치로 저장해 6.16GB GGUF 한 파일로 압축한 'Loyal 6GB' 첫 체크포인트를 공개했다(Apache-2.0, HF 확인 createdAt 2026-12-16). 16비트 동일 모델(53.8GB) 대비 8.7배 작으면서도 26만 토큰 컨텍스트와 도구 호출·사고 과정을 유지하며 llama.cpp 기반으로 로컬 추론한다. cocy.io에서 쓸모: 노트북급 하드웨어에서 돌아가는 로컬 AI 비서·도구 호출 백엔드를 서버 비용 없이 구축하는 데 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "publishedAt": "2026-12-16T11:51:33+09:00"
+    },
+    {
+      "id": "11",
+      "title": "오픈소스 로컬 애니메이션 비디오 디렉터 'open-koma', 8GB GPU에서 구동",
+      "summary": "[Tool] 개발자 JiajunRong(jjjjjjjjnnjnn)이 문장 한 줄을 구조화된 애니메이션 샷으로 바꿔주는 '제로-가챠' 로컬 비디오 디렉터 하네스 'open-koma' v0.1.1을 공개했다(Apache-2.0, HF 확인 createdAt 2026-12-21). 모델 가중치 자체는 배포하지 않고 기존 오픈소스 영상·업스케일 모델(Real-CUGAN 등)을 연출·보이스캐스팅·결함 검수·4K 업스케일 파이프라인으로 묶어 8GB급 GPU 노트북에서 폐쇄형 API 과금 없이 돌아간다. cocy.io에서 쓸모: 게임 트레일러·인트로 컷신 초안을 폐쇄형 영상 API 과금 없이 로컬 GPU로 제작하는 파이프라인 후보로 검토할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face / GitHub",
+      "sourceUrl": "https://huggingface.co/JiajunRong/open-koma",
+      "publishedAt": "2026-12-21T15:05:18+09:00"
     }
   ]
 }
