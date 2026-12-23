@@ -81,6 +81,24 @@
       "source": "연합뉴스",
       "sourceUrl": "https://www.yna.co.kr/view/AKR20261223025700017",
       "publishedAt": "2026-12-23T08:37:00+09:00"
+    },
+    {
+      "id": "10",
+      "title": "[Tool] Comfy-Tatami, 사진 한 장으로 PBR 머티리얼 5종 뽑는 오픈소스 LoRA 공개",
+      "summary": "[Tool] Comfy Org가 Qwen-Image-Edit-2509 기반 LoRA 5종을 묶은 'Comfy Tatami'를 공개했다(2026-12-07, Apache-2.0). 평면 텍스처 이미지 한 장을 베이스컬러·노멀·하이트·러프니스·AO 맵으로 변환해 ComfyUI에서 바로 쓸 수 있다. cocy.io 게임 에셋 파이프라인에서 생성·촬영한 텍스처를 수작업 PBR 맵 제작 없이 바로 머티리얼화하는 데 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
+      "publishedAt": "2026-12-07T10:45:05+09:00"
+    },
+    {
+      "id": "11",
+      "title": "[Audio] Kartoffel-TinyVoca-Small, 13M 파라미터로 CPU 1스레드에서 13.9배속 돌아가는 초경량 독일어 TTS 공개",
+      "summary": "[Audio] SebastianBodza가 13.06M 파라미터·fp16 24.9MB 크기의 1-스텝 MeanFlow 음성합성 모델 'Kartoffel-TinyVoca-Small'을 공개했다(2026-12-17, CC-BY-4.0). CPU 한 스레드에서 실시간 대비 13.9배속으로 73개 목소리·8가지 감정을 표현하며 ONNX로 바로 배포된다. 독일어 전용이라 당장 cocy.io 제품에 바로 쓰긴 어렵지만, GPU 없이 NPC 보이스를 라이브 합성하는 초경량 엣지 TTS 설계를 참고할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/SebastianBodza/Kartoffel-TinyVoca-Small",
+      "publishedAt": "2026-12-17T13:49:01+09:00"
     }
   ]
 }
