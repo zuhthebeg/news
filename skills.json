@@ -2671,6 +2671,20 @@
         "research"
       ],
       "addedAt": "2026-12-23"
+    },
+    {
+      "title": "ReelCue",
+      "description": "영상 컷·액션을 분석해 로컬에서 멀티트랙 음악과 마이크로 폴리를 작곡해주는 AI 코딩 에이전트용 영상 스코어링 스킬. 픽처 리비전 시 승인된 스템을 깨지 않고 특정 큐만 다시 작업할 수 있다.",
+      "icon": "🎞️",
+      "category": "media",
+      "url": "https://github.com/bmz404/ReelCue",
+      "tags": [
+        "video-scoring",
+        "sound-design",
+        "audio",
+        "skill-md"
+      ],
+      "addedAt": "2026-12-24"
     }
   ]
 }

@@ -81,6 +81,42 @@
       "source": "연합뉴스",
       "sourceUrl": "https://www.yna.co.kr/view/AKR20261223030000017",
       "publishedAt": "2026-12-23T08:53:18+09:00"
+    },
+    {
+      "id": "10",
+      "title": "77M짜리 게임 전용 SFX 생성 모델 'SFX Forge v4' 공개",
+      "summary": "[Audio] 1인 개발자가 AMD 내장 GPU 한 대로 처음부터 학습시킨 77.5M 파라미터 텍스트→게임SFX 디퓨전 트랜스포머. 100% CC0·절차적 오디오로만 학습했고 가중치·코드·데이터 전부 MIT 라이선스. 0.05~4초 길이의 전투·UI·폴리 효과음을 24kHz로 바로 뽑아낸다. cocy.io에서 쓸모: 비스트헌트 전투 SFX를 로컬에서 대량 시험 생성해 TangoFlux가 못 채우는 짧은 효과음 공백을 메울 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/aretaic/SFX-Forge-78M-DiT",
+      "publishedAt": "2026-12-22T21:48:59+09:00"
+    },
+    {
+      "id": "11",
+      "title": "FLUX.2 기반 3D 게임 에셋 텍스처링 LoRA 'GameAsset-Tex-4B' 공개",
+      "summary": "[Image] 게임 스튜디오 GameAsset.dev가 FLUX.2-klein-4B 위에 올린 Apache-2.0 멀티뷰 2K 3D 메쉬 텍스처링 LoRA. CC0 데이터셋으로 학습했고 RTX 30/40시리즈 12GB급 GPU에서도 ComfyUI로 바로 돌린다(fp8 기준 VRAM 8.3GB). cocy.io에서 쓸모: 비스트헌트 3D 몬스터 텍스처를 로컬 GPU로 빠르게 생성·보정하는 파이프라인에 바로 붙일 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/GameAsset-dev/GameAsset-Tex-4B",
+      "publishedAt": "2026-12-23T19:33:00+09:00"
+    },
+    {
+      "id": "12",
+      "title": "Z-Image-Turbo 기반 RPG 아이템 아이콘 LoRA 'Windmere Icons' 공개",
+      "summary": "[Image] Tongyi Z-Image-Turbo(Apache-2.0, 6B) 위에 학습한 손그림풍 RPG 아이템 아이콘 전용 LoRA. 흰 배경에 중앙 정렬된 단일 아이템을 영어·중국어 프롬프트 모두로 뽑아내고 알파 누끼도 깔끔하게 떨어진다. cocy.io에서 쓸모: 데비나로크·비스트헌트 인벤토리 아이템 아이콘을 같은 화풍으로 빠르게 대량 생성하는 데 참고할 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/shiunko/windmere-icons-zimage-turbo-lora",
+      "publishedAt": "2026-12-24T09:21:35+09:00"
+    },
+    {
+      "id": "13",
+      "title": "Sana Sprint용 경량 이중언어 텍스트 인코더 브리지 'SonicBridge-Sana' 공개",
+      "summary": "[Edge] Apache-2.0 Sana_Sprint_0.6B의 무거운 Gemma-2-2B(5.2GB) 텍스트 인코더를 88M 파라미터 브리지로 교체해 번역기 없이 영어·중국어 2스텝 1024px 생성을 지원하는 연구 프리뷰(v0.1). 인코더 용량을 30분의 1 수준으로 줄여 저사양 GPU·엣지 배포에 유리하다. cocy.io에서 쓸모: 낮은 VRAM 환경에서도 로컬 이미지 생성을 돌릴 수 있는지 검증해볼 가치가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/agentex-ai/SonicBridge-Sana",
+      "publishedAt": "2026-12-23T20:59:22+09:00"
     }
   ]
 }
