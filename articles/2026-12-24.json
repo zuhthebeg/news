@@ -117,6 +117,51 @@
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/agentex-ai/SonicBridge-Sana",
       "publishedAt": "2026-12-23T20:59:22+09:00"
+    },
+    {
+      "id": "14",
+      "title": "OpenBMB VoxCPM2 TTS, WebGPU ONNX 포트로 브라우저 실행 가능",
+      "summary": "OpenBMB의 제로샷 음성복제 TTS 모델 VoxCPM2(2026-04-03 공개, apache-2.0, 11-09 최종 업데이트)가 12/22 WebGPU ONNX 포트(KuroiSenko/voxcpm2-webgpu, apache-2.0)로 변환돼 브라우저에서 바로 추론할 수 있게 됐다. [Edge][TTS] cocy.io에서 쓸모: 게임 튜토리얼·NPC 대사 음성을 서버 TTS 비용 없이 브라우저에서 생성하는 데 바로 테스트해볼 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/KuroiSenko/voxcpm2-webgpu",
+      "publishedAt": "2026-12-22T11:59:24Z"
+    },
+    {
+      "id": "15",
+      "title": "텐센트 Hy-MT3-1.8B 번역모델, WebGPU q4f16 양자화로 브라우저 탑재",
+      "summary": "텐센트의 다국어 번역 모델 Hy-MT3-1.8B(2026-11-17 공개, apache-2.0, 11-27 최종 업데이트)가 12/22 transformers.js용 WebGPU q4f16 양자화 버전(seungduk/hy-mt3-1.8b-q4f16-webgpu, apache-2.0)으로 올라왔다. [Edge][Tool] cocy.io에서 쓸모: 게임·툴 UI 텍스트 다국어 로컬라이제이션 초안을 브라우저에서 즉시 돌려볼 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/seungduk/hy-mt3-1.8b-q4f16-webgpu",
+      "publishedAt": "2026-12-22T13:39:46Z"
+    },
+    {
+      "id": "16",
+      "title": "ffmpeg 기반 MCP 오디오 믹싱 툴 'ReelCue' 공개",
+      "summary": "12/22 공개된 ReelCue(MIT)는 Claude Code 같은 코딩 에이전트가 MCP로 호출해 ffmpeg 기반 비디오 스코어링·사운드 믹싱을 자동화하는 오디오 툴이다. [Audio][Tool] cocy.io에서 쓸모: Threads 홍보 영상이나 게임 트레일러의 배경음·효과음 믹싱을 에이전트가 직접 처리하게 하는 데 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/cashinmyhouse/ReelCue",
+      "publishedAt": "2026-12-22T17:16:04Z"
+    },
+    {
+      "id": "17",
+      "title": "배경 제거 모델 Lucida, WebGPU ONNX 포트로 브라우저 매팅 가능",
+      "summary": "needle-tools가 12/20 공개한 Lucida-webgpu(MIT)는 tomohisa/lucida-web(2026-07-19 공개, MIT) 배경 제거·이미지 매팅 모델의 WebGPU/ONNX 포트다. [Edge][Image] cocy.io에서 쓸모: 기존 tool.cocy.io/bgremove 배경제거 툴과 속도·품질을 비교해볼 만한 로컬 후보다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/needle-tools/Lucida-webgpu",
+      "publishedAt": "2026-12-20T13:27:20Z"
+    },
+    {
+      "id": "18",
+      "title": "NVIDIA SANA-Video 2.5, 오디오 동시생성 지원하는 768p 소수단계 영상모델",
+      "summary": "2026-11-30 공개(apache-2.0, 12-15 최종 업데이트)된 SANA-Video 2.5는 선형 어텐션 기반 소수단계(few-step) 768p 텍스트-투-비디오 모델로, 영상과 오디오를 함께 생성하는 text-to-audio-video 파이프라인을 지원한다. [Video] cocy.io에서 쓸모: 게임 소개 영상의 짧은 컷신·효과 프리뷰를 로컬에서 빠르게 뽑아보는 데 쓸 만한 자원이다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+      "publishedAt": "2026-11-30T10:53:11Z"
     }
   ]
 }
