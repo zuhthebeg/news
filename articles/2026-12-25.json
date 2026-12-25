@@ -117,6 +117,51 @@
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/Fazmaj/pixel-art-atlas-ddpm",
       "publishedAt": "2026-12-23T00:57:05+09:00"
+    },
+    {
+      "id": "14",
+      "title": "[Audio] Zyphra ZONOS3-Small, 음성합성·클로닝·ASR·번역까지 한 모델로 처리하는 any-to-any MoE 공개",
+      "summary": "[Audio] Zyphra가 ZONOS3-Small을 공개했다(최초 공개 12월 17일, 12월 23일 업데이트, Apache-2.0). 음성합성·보이스 클로닝·음성인식(ASR)·음성번역·오디오 캡셔닝/QA·사운드·음악 생성까지 하나의 MoE(Mixture-of-Experts) 모델이 any-to-any 방식으로 처리하며 다국어를 지원한다. cocy.io에서 쓸모: 게임 음성·효과음·다국어 더빙을 한 파이프라인으로 묶어볼 수 있는지 실험할 후보다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Zyphra/ZONOS3-Small",
+      "publishedAt": "2026-12-23T10:30:01+09:00"
+    },
+    {
+      "id": "15",
+      "title": "[Audio] OpenMOSS 'MOSS-SoundEffect v2.0', Diffusion Transformer 기반 텍스트→효과음 모델 업데이트",
+      "summary": "[Audio] OpenMOSS 팀이 'MOSS-SoundEffect v2.0'을 운영 중이다(최초 공개 5월, 11월 28일자 업데이트 확인, Apache-2.0). Diffusion Transformer 백본과 Flow Matching 목적함수, DAC VAE, Qwen3 텍스트 인코더로 구성돼 영어·중국어 텍스트 설명에서 효과음을 생성한다. cocy.io에서 쓸모: 전투·UI 효과음 시안을 텍스트 설명만으로 여러 개 뽑아보는 SFX 파이프라인 후보로 비교할 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+      "publishedAt": "2026-11-28T14:54:55+09:00"
+    },
+    {
+      "id": "16",
+      "title": "[Image][Edge] MiniT2I-B-16-MF-compact, WebGPU·int8 포팅으로 브라우저에서 바로 도는 경량 text-to-image 공개",
+      "summary": "[Image][Edge] andrzej가 lox9973의 'MiniT2I-B-16-MF-compact'(Mean-Flow 경량 text-to-image, MIT)를 WebGPU·onnxruntime-web용 int8 양자화로 포팅해 공개했다(12월 20일 확인, MIT). 브라우저에서 서버 GPU 없이 바로 이미지를 생성한다. cocy.io에서 쓸모: 서버 호출 없이 브라우저에서 즉석 아이콘·썸네일 시안을 뽑는 초경량 WebGPU 이미지 생성 실험에 적합하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/andrzej/MiniT2I-B-16-MF-compact-webgpu-int8",
+      "publishedAt": "2026-12-20T22:03:51+09:00"
+    },
+    {
+      "id": "17",
+      "title": "[Audio][Edge] Irodori-TTS v5 Small, 4-step 일본어 TTS가 WebGPU 포팅으로 브라우저 진입",
+      "summary": "[Audio][Edge] KuroiSenko가 dena-ai의 일본어 TTS 'Irodori-TTS-v5-Small-PDD-4step'(MIT)을 WebGPU·ONNX용으로 포팅해 공개했다(12월 22일 확인, MIT). 4-step 경량 추론으로 브라우저에서 바로 일본어 음성을 합성한다. cocy.io에서 쓸모: 일본어 로케일 게임 안내 음성을 서버 없이 브라우저에서 처리하는 실험에 테스트할 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/KuroiSenko/irodori-v5-small-pdd4-webgpu",
+      "publishedAt": "2026-12-22T20:47:25+09:00"
+    },
+    {
+      "id": "18",
+      "title": "[Video][Edge] 'Sakuga', 약 1천만 파라미터로 완전 오프라인 작동하는 애니메이션 text-to-video 공개",
+      "summary": "[Video][Edge] 'Sakuga'가 공개됐다(12월 24일 확인, Apache-2.0). 장면 이해용 reader.pt(1.9M)와 배경·오브젝트용 sakuga.pt(8.1M) 두 신경망에 손으로 짠 규칙 기반 렌더링을 결합해 텍스트를 5초 단위 애니메이션 영상으로 만들며, 브라우저판은 Rust/WebAssembly 엔진과 WebGL2로 서버 연산 없이 기기에서 완전히 동작한다. cocy.io에서 쓸모: 스토리 프롬프트만으로 가벼운 애니메이션 컷신 시안을 서버 비용 없이 브라우저에서 뽑아보는 실험에 적합하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/thisisisheanesu/sakuga",
+      "publishedAt": "2026-12-24T20:44:59+09:00"
     }
   ]
 }
