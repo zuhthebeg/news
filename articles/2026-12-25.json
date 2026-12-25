@@ -81,6 +81,42 @@
       "source": "연합뉴스",
       "sourceUrl": "https://www.yna.co.kr/view/AKR20261223025700017",
       "publishedAt": "2026-12-23T08:37:07+09:00"
+    },
+    {
+      "id": "10",
+      "title": "[Audio] OptimAI Voice Edge, 43MB로 GPU 없이 브라우저·노트북에서 도는 영어 TTS 공개",
+      "summary": "[Audio] OptimAI가 'OptimAI Voice Edge'를 공개했다(2026-12-24, Apache-2.0). ONNX 런타임 기반 43MB 모델에 4개 영어 목소리를 담아 그래픽카드 없이 브라우저·노트북 CPU만으로 완전 로컬 음성합성을 돌린다. cocy.io에서 쓸모: 서버 호출 없이 브라우저에서 바로 재생되는 초경량 영어 안내/NPC 음성 더빙 실험에 테스트해볼 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/optimainetwork/OptimAI-Voice-Edge",
+      "publishedAt": "2026-12-25T02:02:26+09:00"
+    },
+    {
+      "id": "11",
+      "title": "[Audio] OptimAI Sound Edge, 118MB 온디바이스 모델로 텍스트 한 줄에서 48kHz 스테레오 SFX 생성",
+      "summary": "[Audio] OptimAI가 MOSS-Audio-Tokenizer-Nano를 파인튜닝한 'OptimAI Sound Edge'를 공개했다(2026-12-24, Apache-2.0). 118MB 모델이 GPU 없이 문 여닫는 소리·발소리·군중 함성 같은 효과음 설명을 48kHz 스테레오 오디오로 로컬 생성한다. cocy.io에서 쓸모: 서버/GPU 의존 없이 전투·UI 효과음 시안을 여러 개 빠르게 뽑아보는 저사양 SFX 실험 도구로 테스트할 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/optimainetwork/OptimAI-Sound-Edge",
+      "publishedAt": "2026-12-25T02:02:29+09:00"
+    },
+    {
+      "id": "12",
+      "title": "[Edge] OptimAI Image Edge, 316MB 4스텝 모델로 브라우저 WebGPU에서 바로 그림을 그리는 온디바이스 이미지 생성기",
+      "summary": "[Edge] OptimAI가 lox9973/MiniT2I를 파인튜닝한 'OptimAI Image Edge'를 공개했다(2026-12-24, MIT). 316MB 모델이 onnxruntime-web과 WebGPU로 웹페이지 안에서 서버 없이 512×512 이미지를 4스텝 만에 그려낸다. cocy.io에서 쓸모: tool.cocy.io류 웹 도구에 서버 과금 없는 브라우저 로컬 이미지 생성 기능을 붙이는 실험 소재로 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/optimainetwork/OptimAI-Image-Edge",
+      "publishedAt": "2026-12-25T02:02:30+09:00"
+    },
+    {
+      "id": "13",
+      "title": "[Image] Pixel Art Atlas DDPM, 140만 장 16×16 스프라이트로 처음부터 학습한 클래스 조건부 확산모델",
+      "summary": "[Image] 개발자 Fazmaj가 'Pixel Art Atlas DDPM'을 공개했다(2026-12-22, MIT). Pixel Art Atlas 데이터셋의 16×16 스프라이트 약 140만 장, 6194개 클래스 조건으로 처음부터 학습한 DDPM이며 샘플 이미지·데모 없이 가중치만 올라온 초기 실험 단계다. cocy.io에서 쓸모: 완성도는 낮지만 소규모 스프라이트 데이터로 클래스 조건부 확산모델을 바닥부터 학습하는 레시피 참고용으로 볼 만하다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Fazmaj/pixel-art-atlas-ddpm",
+      "publishedAt": "2026-12-23T00:57:05+09:00"
     }
   ]
 }
