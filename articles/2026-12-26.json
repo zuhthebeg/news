@@ -99,6 +99,51 @@
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/optimainetwork/OptimAI-Drums-Edge",
       "publishedAt": "2026-12-24T17:02:27+09:00"
+    },
+    {
+      "id": "12",
+      "title": "LAION, ACE-Step 1.5 25Hz DiT에 Flow-DPO 적용해 고주파 쉿소리 4.6배 줄인 체크포인트 공개",
+      "summary": "[Audio][Tool] HF API 확인값: 공개 2026-12-24, 라이선스 apache-2.0. 기존 ACE-Step 1.5 XL 25Hz DiT(4.17B)에 오프라인 Flow-DPO를 적용한 파인튠으로, 모델카드 기준 48kHz 12-20kHz 대역 쉿소리를 기존판보다 4.6배(-28.7dB) 줄이면서 추가 추론 비용 없이 497개 장르 평균 미학 점수도 개선했다고 명시. 19개 언어 텍스트→음악, 보컬 트랙을 다른 곡으로 재해석하는 커버 기능을 지원한다. cocy.io에서 쓸모: 로컬 ACE-Step BGM 파이프라인 체크포인트를 이걸로 바꾸면 같은 워크플로로 노이즈 적은 배경음악을 뽑을 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/laion/ACE-Step-1.5-XL-25Hz-DiT-FlowDPO",
+      "publishedAt": "2026-12-24T15:17:05+09:00"
+    },
+    {
+      "id": "13",
+      "title": "Neuphonic, 80MB 온디바이스 TTS 'NeuTTS Mini 1' 공개 — 한국어 포함 9개 언어 보이스클로닝",
+      "summary": "[Audio] HF API 확인값: 공개 2026-12-15, 라이선스 NeuTTS Open License v1.1(연구·비영리 무료, 상업 이용도 연매출 100만 달러 미만까지는 무료이고 그 이상은 별도 유료 라이선스 필요). GPU·PyTorch 없이 CPU만으로 구동되는 80MB 모델로 영어·한국어 등 9개 언어를 지원하며, 몇 초 분량 음성으로 보이스클로닝을 하고 문장을 만드는 동안 오디오를 스트리밍 출력한다. GitHub·모델카드에 2026-12-22 기준 Open TTS Leaderboard 9개 언어 종합 1위(평균 오류율 2.36%, 클로닝 1.94%)라고 명시. cocy.io에서 쓸모: 매출 임계치 안에서는 비용 없이 게임 NPC 음성·한국어 내레이션을 기기에서 바로 뽑아볼 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "publishedAt": "2026-12-15T14:57:55+09:00"
+    },
+    {
+      "id": "14",
+      "title": "Kokoro-82M WebGPU fp16 패치판 공개 — 브라우저 무음·NaN 버그 수정",
+      "summary": "[Audio][Edge] HF API 확인값: 공개 2026-12-18, 라이선스 apache-2.0(원본 hexgrad/Kokoro-82M 승계). onnx-community의 표준 Kokoro-82M fp16 ONNX가 onnxruntime-web(WebGPU)에서 2.7초 이후 무음이 되거나 짧은 문장에서 NaN이 나는 버그를 패치한 163MB(fp32 대비 절반 용량) 버전으로, kokoro-js 로더와 기존 55개 보이스 파일이 그대로 호환된다고 모델카드에 명시. cocy.io에서 쓸모: tool.cocy.io 같은 브라우저 기반 도구에 서버 TTS 비용 없이 Kokoro를 WebGPU로 안전하게 붙일 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/the-cybersapien/kokoro-82m-webgpu-fp16",
+      "publishedAt": "2026-12-18T08:34:36+09:00"
+    },
+    {
+      "id": "15",
+      "title": "VecShape ConvRot INT8 공개 — 이미지 한 장을 3D 메시로 바꾸는 경량 양자화판",
+      "summary": "[Edge][Image→3D] HF API 확인값: 공개 2026-12-23, 라이선스 MIT(원본 wushuang98/VecShape 승계). 이미지 한 장을 입력받아 BiRefNet으로 배경을 분리한 뒤 3D 메시(.obj)를 생성하는 VecShape를 INT8·ConvRot로 양자화해 VRAM 요구량을 낮춘 버전. 원본은 CUDA 전용 파이프라인이며 양자화판도 아직 CUDA 기준 설치 가이드라는 점은 모델카드에서 확인. cocy.io에서 쓸모: 비스트헌트 등 게임 3D 에셋 제작에서 레퍼런스 이미지 한 장으로 러프 메시를 빠르게 뽑아 다듬는 전처리 단계로 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/progalski/VecShape-ConvRot-INT8",
+      "publishedAt": "2026-12-23T14:22:46+09:00"
+    },
+    {
+      "id": "16",
+      "title": "Sprite Forge 75M DiT 공개 — 32×32 RGBA 픽셀 공간에서 바로 찍어내는 스프라이트 생성기",
+      "summary": "[Image] HF API 확인값: 공개 2026-12-21, 라이선스 MIT. VAE·Conv2d 없이 32×32 RGBA 픽셀 공간에서 처음부터 학습한 74.65M 파라미터 Diffusion Transformer로, 텍스트 프롬프트만으로 알파 채널이 살아있는 투명 배경 픽셀아트 스프라이트를 바로 생성한다(모델카드 기준 AMD Radeon 8060S iGPU·ROCm에서 14.2시간 학습). cocy.io에서 쓸모: 픽셀아트 게임의 아이템·캐릭터 스프라이트 시안을 알파 채널 포함 상태로 빠르게 뽑아 비교해볼 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/aretaic/Sprite-Forge-75M-DiT",
+      "publishedAt": "2026-12-21T09:19:25+09:00"
     }
   ]
 }
