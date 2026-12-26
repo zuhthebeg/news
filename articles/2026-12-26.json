@@ -81,6 +81,24 @@
       "source": "연합뉴스",
       "sourceUrl": "https://www.yna.co.kr/view/AKR20261224155000065",
       "publishedAt": "2026-12-24T17:42:43+09:00"
+    },
+    {
+      "id": "10",
+      "title": "OptimAI Text Edge, 422MB 브라우저 로컬 모델로 러프 아이디어를 완성 프롬프트로",
+      "summary": "[Tool] HF API 확인값: 공개 2026-12-25, 라이선스 apache-2.0(Qwen3.5-0.8B 파인튜닝). WebLLM/WebGPU로 브라우저 안에서 서버 호출 없이 돌아가는 422MB 모델로, 사용자가 입력한 짧고 거친 설명을 이미지·영상 생성용 완성 프롬프트나 브리프로 바꿔준다. 17개 언어로 입력받아 영어 등으로 답하며, 일반 대화에는 응답하지 않는 '한 가지 일만 하는' 전용 모델이다. cocy.io에서 쓸모: 게임/툴 페이지의 이미지·영상 생성 입력창에 API 비용 없는 로컬 프롬프트 보강 전처리 단계로 붙일 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/optimainetwork/OptimAI-Text-Edge",
+      "publishedAt": "2026-12-25T12:15:26+09:00"
+    },
+    {
+      "id": "11",
+      "title": "OptimAI Drums Edge, 450KB 순수 연산 모델로 브라우저에서 드럼 그루브 생성",
+      "summary": "[Audio] HF API 확인값: 공개 2026-12-24, 라이선스 apache-2.0(모델카드에 상업적 사용 명시 허용, 학습데이터인 구글 Groove MIDI Dataset은 CC BY 4.0). 신경망 런타임 없이 순수 수치 연산만으로 록·펑크·재즈·라틴 2마디 드럼 그루브를 벨로시티·타이밍 휴먼라이즈까지 포함해 MIDI나 8비트 바이너리로 생성하며, 브라우저에서 2마디 생성에 약 19ms(M1 Pro)가 걸린다. cocy.io에서 쓸모: 게임 BGM/SFX 파이프라인에서 생성한 배경음악에 입힐 드럼 그루브를 API 비용 없이 로컬에서 바로 뽑아 믹스에 쓸 수 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/optimainetwork/OptimAI-Drums-Edge",
+      "publishedAt": "2026-12-24T17:02:27+09:00"
     }
   ]
 }

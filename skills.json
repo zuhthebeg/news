@@ -2685,6 +2685,49 @@
         "skill-md"
       ],
       "addedAt": "2026-12-24"
+    },
+    {
+      "title": "SRE Agent Skills",
+      "description": "Dockerfile 하드닝·Terraform plan 감사·IAM 최소권한·K8s 크래시 트리아지 등 SRE/DevOps 운영 14종을 SKILL.md로 묶은 팩. 전부 읽기전용·조언형이며 CI 검증 배지가 붙어있고, 민감정보 발견 시 자동 [REDACTED] 처리 가이드도 포함.",
+      "icon": "🛠️",
+      "category": "dev",
+      "url": "https://github.com/rajrules21/sre-agent-skills",
+      "tags": [
+        "sre",
+        "devops",
+        "terraform",
+        "kubernetes",
+        "security"
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "title": "non-slop-components",
+      "description": "코딩 에이전트가 매번 보라색 그라디언트·유리카드 같은 뻔한 UI를 재탕하지 않도록, 120개 이상의 실제 컴포넌트/내비게이션 패턴 카탈로그와 선택 기준을 주는 스킬. 브랜드에 맞춘 DESIGN.md 템플릿도 함께 제공.",
+      "icon": "🎨",
+      "category": "dev",
+      "url": "https://github.com/Arthur-Bressan/non-slop-components",
+      "tags": [
+        "frontend",
+        "ui",
+        "design",
+        "claude-code"
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "title": "OpenTiara",
+      "description": "프롬프트 인젝션된 SKILL.md나 악성 MCP 서버가 .env·SSH키·브라우저 쿠키에 접근하려 할 때 2ms 이내 로컬에서 차단하는 에이전트용 보안 방화벽. npm 의존성 0개, Claude Code/OpenClaw 등 9개 플랫폼 지원.",
+      "icon": "🛡️",
+      "category": "dev",
+      "url": "https://github.com/OpenAgenticFlow/tiara",
+      "tags": [
+        "security",
+        "agent-safety",
+        "mcp",
+        "skill-guard"
+      ],
+      "addedAt": "2026-12-26"
     }
   ]
 }
