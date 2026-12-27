@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-28",
+  "articles": [
+    {
+      "id": "1",
+      "title": "헌재, 조희대 탄핵심판 변론준비 하루 앞두고 재판관회의",
+      "summary": "헌법재판소가 조희대 대법원장 탄핵심판 첫 변론준비기일을 하루 앞둔 28일 오후 재판관회의를 열어 양측 입증계획과 답변서를 검토한다. 조 대법원장 측은 국회의 소추권 남용과 위헌성을 주장했고, 국회 측은 전·현직 대법관 등 32명을 증인으로 신청했다.",
+      "category": "domestic",
+      "source": "뉴시스",
+      "sourceUrl": "https://www.newsis.com/view/NISX20261227_0003924987",
+      "publishedAt": "2026-12-28T06:01:00+09:00"
+    },
+    {
+      "id": "2",
+      "title": "수도권·중부·전라권 최대 7㎝ 눈…출근길 빙판길 비상",
+      "summary": "28일 월요일 아침까지 수도권과 중부지방, 전라권에 최대 7cm의 눈이 내리며 도로가 얼어붙어 출근길 교통사고 우려가 커지고 있다.",
+      "category": "domestic",
+      "source": "뉴시스",
+      "sourceUrl": "https://www.newsis.com/view/NISX20261227_0003924991",
+      "publishedAt": "2026-12-28T00:00:00+09:00"
+    },
+    {
+      "id": "3",
+      "title": "서울 아파트 전셋값 올해 9.88%↑…11년 만에 최대 상승",
+      "summary": "올해 서울 아파트 전셋값 누적 상승률이 9.88%를 기록하며 2015년 이후 11년 만에 가장 높은 상승폭을 보였다. 다만 연말 들어 상승폭이 줄고 일부 자치구는 전셋값이 내린 것으로 나타났다.",
+      "category": "economy",
+      "source": "뉴시스",
+      "sourceUrl": "https://www.newsis.com/view/NISX20261227_0003924884",
+      "publishedAt": "2026-12-28T06:00:00+09:00"
+    },
+    {
+      "id": "4",
+      "title": "영국 보다폰, 사이버공격으로 고객 일부 정보 유출",
+      "summary": "영국 최대 이동통신사 보다폰이 지난 12월 22일 발생한 사이버공격으로 2만5천명 미만 고객의 제한된 정보가 유출됐다고 밝혔다. 회사는 피해 고객과 당국에 통보했으며 추가 의심 활동은 발견되지 않았다고 전했다.",
+      "category": "tech",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "publishedAt": "2026-12-27T09:18:00-08:00"
+    },
+    {
+      "id": "5",
+      "title": "북한 해커조직, AI 도구와 소셜엔지니어링으로 암호화폐 4억달러 탈취",
+      "summary": "월스트리트저널 보도에 따르면 북한 해킹조직이 구글·앤스로픽·오픈AI·xAI의 AI 도구와 소셜엔지니어링을 결합해 1400여명의 피해자로부터 4억달러 이상의 암호화폐를 탈취했다. 이 조직은 바이낸스 직원 최소 5명도 포섭해 63억달러 규모 해킹을 일으켰고 바이낸스는 출금을 일시 중단했다.",
+      "category": "tech",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "publishedAt": "2026-12-26T13:30:00-08:00"
+    },
+    {
+      "id": "6",
+      "title": "스페이스X, 스타십 16차 시험비행서 부스터·우주선 동시 회수 첫 성공",
+      "summary": "지난 12월 22일 진행된 스페이스X 스타십 16차 시험비행에서 발사탑이 부스터를 포착하고 22시간 뒤 14바퀴 궤도비행을 마친 우주선까지 회수하며 궤도 발사체 전 구간을 회수한 첫 사례가 됐다. 두 단 모두 아직 재비행하지는 않아 완전 재사용은 입증되지 않았다.",
+      "category": "science",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+      "publishedAt": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "id": "7",
+      "title": "ISS 우주비행사들, 냉각펌프 교체 위해 두 번째 우주유영",
+      "summary": "크리스마스이브 우주유영에서 암모니아 라인을 완전히 분리하지 못해 조슈아 쿠트리크·아닐 메논 우주비행사가 국제우주정거장(ISS) 외부 냉각루프 중 고장난 펌프 교체를 마무리하기 위한 두 번째 우주유영에 나선다. 승무원은 안전하며 나머지 냉각루프는 정상 작동 중이다.",
+      "category": "science",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+      "publishedAt": "2026-12-26T00:00:00-05:00"
+    },
+    {
+      "id": "8",
+      "title": "미 응급의학회, 록스타에 'GTA6' 병원 내 폭력 장면 삭제 요구",
+      "summary": "미국응급의학회(ACEP)가 록스타 게임즈에 'GTA6' 속 병원 내 폭력 장면 삭제와 병원의 보호구역 지정을 공식 요청했다. 록스타 게임즈는 아직 공식 입장을 밝히지 않았다.",
+      "category": "gaming",
+      "source": "게임메카",
+      "sourceUrl": "https://www.gamemeca.com/view.php?gid=1786426",
+      "publishedAt": "2026-12-28T00:02:00+09:00"
+    },
+    {
+      "id": "9",
+      "title": "'킹덤 컴' 원작자 \"AI 외면하는 개발자는 도태될 것\" 발언 논란",
+      "summary": "'킹덤 컴: 딜리버런스' 원작자 다니엘 바브라가 AI와 바이브코딩으로 만든 1인 오픈월드 RPG 프로토타입을 공개하며 AI를 외면하는 개발자는 도태될 것이라 발언해, 과거 수작업 고증을 강조하던 태도와의 괴리로 팬들의 반발을 샀다.",
+      "category": "gaming",
+      "source": "게임메카",
+      "sourceUrl": "https://www.gamemeca.com/view.php?gid=1786427",
+      "publishedAt": "2026-12-28T03:28:00+09:00"
+    }
+  ]
+}
