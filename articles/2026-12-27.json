@@ -72,6 +72,24 @@
       "source": "게임메카",
       "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785343",
       "publishedAt": "2026-12-11T12:09:00+09:00"
+    },
+    {
+      "id": "9",
+      "title": "[Tool] 'Chipclimber', 7.6M 파라미터로 NES풍 칩튠을 라벨 하나로 뽑아내는 오픈소스 모델",
+      "summary": "[Tool] 개인 개발자가 Hugging Face에 공개한 Chipclimber는 7.6M 파라미터 트랜스포머로 장면·조성·에너지·BPM 라벨만 입력하면 NES 4채널 칩튠을 작곡하는 MIT 라이선스 모델이다. 8비트 양자화판을 웹페이지에 올려 브라우저에서 바로 들어볼 수 있고, CLI로 보스전·마을 등 장면별 트랙을 생성한다. cocy.io에서는 비스트헌트 같은 레트로 톤 게임의 임시 BGM 초안이나 8비트 효과음 변주를 빠르게 뽑아내는 프리프로덕션 용도로 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/niclasko/chipclimber",
+      "publishedAt": "2026-12-26T20:54:24+09:00"
+    },
+    {
+      "id": "10",
+      "title": "[Video] AMD 'FoleyWorld(FoleyStream)', 영상 재생과 동시에 소리를 만드는 스트리밍 V2A 모델 공개",
+      "summary": "[Video] AMD가 공개한 FoleyWorld는 HunyuanVideo-Foley XXL을 3단계 인과적 증류로 재학습해, 영상이 끝나길 기다리지 않고 재생 중인 chunk 단위로 폴리 사운드를 실시간 생성하는 Apache-2.0 모델이다. 고정 크기 KV 캐시로 지연 없이 스트리밍 비디오에 오디오를 입히는 구조다. cocy.io 게임 트레일러나 인게임 컷신 제작에서 영상 편집 후 일괄 더빙 대신 실시간 미리듣기용 폴리 트랙을 뽑는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face (AMD)",
+      "sourceUrl": "https://huggingface.co/amd/FoleyStream",
+      "publishedAt": "2026-12-07T02:45:43+09:00"
     }
   ]
 }

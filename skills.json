@@ -2728,6 +2728,21 @@
         "skill-guard"
       ],
       "addedAt": "2026-12-26"
+    },
+    {
+      "title": "Markdown 문서·슬라이드 변환 + 새 앱 세팅 (daohung2u/skills)",
+      "description": "Claude Code용 6종 스킬 묶음. 같은 Markdown을 인쇄형 HTML·Word·PDF·PPTX로 동시에 뽑아내고(md-document-html, md-office-docs), 새 앱 프로젝트를 CLAUDE.md·plan/implement/review 흐름까지 한 번에 세팅(new-app-setup)해준다.",
+      "icon": "📄",
+      "category": "dev",
+      "url": "https://github.com/daohung2u/skills",
+      "tags": [
+        "claude-code",
+        "markdown",
+        "document-export",
+        "project-setup",
+        "skill-md"
+      ],
+      "addedAt": "2026-12-27"
     }
   ]
 }
