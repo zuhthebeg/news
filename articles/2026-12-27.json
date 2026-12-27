@@ -90,6 +90,51 @@
       "source": "Hugging Face (AMD)",
       "sourceUrl": "https://huggingface.co/amd/FoleyStream",
       "publishedAt": "2026-12-07T02:45:43+09:00"
+    },
+    {
+      "id": "11",
+      "title": "[Image] Direct3D-V3-1.1, 이미지 한 장을 3D 메시로 바꾸는 MIT 라이선스 모델에 이번 주 경량화판 쏟아져",
+      "summary": "[Image] Direct3D-V3-1.1(wushuang98)은 이미지 한 장을 고품질 3D 메시로 변환하는 image-to-3d 모델로 MIT 라이선스다(공개 2026-12-11, 최종 업데이트 2026-12-24, 36 좋아요). 이번 주 커뮤니티가 int8·GGUF·MLX 경량화판을 잇따라 올리며 활발히 쓰이고 있다. cocy.io에서는 캐릭터 컨셉 아트를 바로 3D 프리뷰 메시로 뽑아 비스트헌트 몬스터 프로토타이핑 속도를 높이는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/wushuang98/Direct3D-V3-1.1",
+      "publishedAt": "2026-12-11T18:08:36+09:00"
+    },
+    {
+      "id": "12",
+      "title": "[Image] SnapRef Moss v4, 같은 캐릭터를 여러 장면에서 유지해주는 apache-2.0 참조 어댑터 공개",
+      "summary": "[Image] SnapRef Moss v4(0ppxnhximxr)는 OpenMOSS-Team의 MOSS-Image Base용 캐릭터·스타일 일관성 참조 어댑터로 apache-2.0 라이선스다(공개 2026-12-22, 99 좋아요). 인물 사진 한 장으로 여러 장면에서 같은 캐릭터를 유지하거나 다른 이미지의 화풍을 빌려오는 기능을 ComfyUI 노드 하나로 제공한다. cocy.io에서는 게임 캐릭터 원화를 여러 컷·포즈에서 동일 외형으로 유지하는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4",
+      "publishedAt": "2026-12-22T23:26:29+09:00"
+    },
+    {
+      "id": "13",
+      "title": "[Audio][Edge] Pokka 1.0, PyTorch 없이 Rust 하나로 WebGPU·WASM까지 돌아가는 다국어 TTS 공개",
+      "summary": "[Audio][Edge] Pokka 1.0(bgub)은 PyTorch·MLX 의존성 없이 단일 Rust 런타임으로 네이티브 Metal·WebGPU·CPU SIMD·브라우저 WASM을 모두 지원하는 스트리밍 다국어 TTS로 apache-2.0 라이선스다(공개 2026-12-11, 최종 업데이트 2026-12-22, 109 좋아요). 한국어 포함 25개 언어, 제로샷 보이스클로닝, Q8 기준 Mini 모델 162MB를 제공한다. cocy.io에서는 브라우저에서 서버 없이 돌아가는 다국어 내레이션·더빙 후보로 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/bgub/pokka",
+      "publishedAt": "2026-12-11T09:41:19+09:00"
+    },
+    {
+      "id": "14",
+      "title": "[Video][Tool] PixRenderer, 게임엔진 그레이박스 영상을 실시간으로 포토리얼 영상으로 바꾸는 모델 이번 주 공개",
+      "summary": "[Video][Tool] PixRenderer(Enderfga)는 게임 엔진·에이전트가 뽑는 그레이박스·뎁스·와이어프레임·스켈레톤 영상을 입력받아 VAE 없이 12프레임당 4스텝으로 포토리얼한 영상으로 완성하는 Wan2.2-TI2V-5B 기반 모델로 apache-2.0 라이선스다(공개 2026-12-25, 14 좋아요 — 7일 이내 신규 공개). cocy.io에서는 프로토타입 그레이박스 스테이지를 빠르게 스타일 프리뷰로 바꿔 아트 방향을 검토하는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Enderfga/PixRenderer",
+      "publishedAt": "2026-12-25T12:09:29+09:00"
+    },
+    {
+      "id": "15",
+      "title": "[Video][Edge] VOVR, 입력 영상만 보고 1스텝으로 4배 업스케일하는 MIT 라이선스 복원 모델 공개",
+      "summary": "[Video][Edge] VOVR(VCLab-PolyU)는 입력 영상만을 가이드로 써서 단일 확산 스텝으로 영상을 복원·4배 업스케일하는 모델로 MIT 라이선스다(공개 2026-12-17, 12 좋아요). 기본형 VOVR-Fast와 디테일을 더 살리는 --decoder fc 옵션을 제공한다. cocy.io에서는 저해상도로 녹화한 트레일러·모의 플레이 영상을 빠르게 업스케일해 홍보 영상 품질을 올리는 데 쓸모가 있다.",
+      "category": "ai-tech",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/VCLab-PolyU/VOVR",
+      "publishedAt": "2026-12-17T17:28:50+09:00"
     }
   ]
 }
