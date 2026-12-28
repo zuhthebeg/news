@@ -1,0 +1,86 @@
+{
+    "date": "2026-12-29",
+    "articles": [
+        {
+            "id": "1",
+            "title": "이재명 대통령 국정평가 31.6%로 반등…국힘 45.7%·민주 31.7%",
+            "summary": "리얼미터 조사 결과 이재명 대통령의 국정수행 긍정평가가 31.6%로 전주보다 2.3%포인트 올라 5주 만에 반등했다. 정당 지지도는 국민의힘 45.7%, 더불어민주당 31.7%로 두 당의 격차는 14.0%포인트였다.",
+            "category": "domestic",
+            "source": "뉴시스",
+            "sourceUrl": "https://www.newsis.com/photo/graview/?id=NISI20261228_0002333309&cid=photo&page=1",
+            "publishedAt": "2026-12-28T15:32:00+09:00"
+        },
+        {
+            "id": "2",
+            "title": "거주자 외화예금 1579.7억 달러 역대 최대…반도체 호황에 달러예금↑",
+            "summary": "한국은행에 따르면 11월 말 기준 거주자 외화예금 잔액이 1579억7000만달러로 역대 최대치를 기록했다. 반도체 수출 호황 속 미국 달러 예금이 전월 대비 15억5000만달러 늘며 1372억5000만달러로 사상 최대를 나타냈다.",
+            "category": "economy",
+            "source": "뉴시스",
+            "sourceUrl": "https://www.newsis.com/photo/graview/?id=NISI20261228_0002332849&cid=photo&page=1",
+            "publishedAt": "2026-12-28T14:00:00+09:00"
+        },
+        {
+            "id": "3",
+            "title": "경찰, 20만명 몰리는 서울 해넘이·해맞이 행사에 2614명 투입",
+            "summary": "서울경찰청이 12월 31일부터 1월 1일까지 보신각 타종식 등 시내 행사장 27곳에 20만여 명이 몰릴 것에 대비해 기동대와 경찰특공대 등 총 2614명을 투입하는 종합 안전관리 대책을 추진한다. 보신각·명동·DDP 등 중점관리지역 6곳에는 경찰·지자체·안전요원이 합동 근무하며 흉기 난동 등 이상동기 범죄 예방을 위한 순찰도 강화한다.",
+            "category": "domestic",
+            "source": "뉴시스",
+            "sourceUrl": "https://www.newsis.com/view/NISX20261228_0003926687",
+            "publishedAt": "2026-12-29T06:00:00+09:00"
+        },
+        {
+            "id": "4",
+            "title": "구글, 제미나이가 암호화 체계 무력화에 악용되지 않도록 안전장치 추가",
+            "summary": "구글이 최신 제미나이 모델인 Carbon과 Neon부터 널리 쓰이는 암호화를 무력화하는 데 악용되지 못하도록 안전장치를 추가하고, 생성형 AI 정책도 이를 명시적으로 금지하도록 개정했다. 구글은 이번 제한이 극히 일부 특정 요청에만 영향을 줄 것이라면서도 불필요한 답변 거부가 일부 생길 수 있다고 밝혔다.",
+            "category": "tech",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+            "publishedAt": "2026-12-27T11:32:00-08:00"
+        },
+        {
+            "id": "5",
+            "title": "아시아태평양, AI 악용 공격 급증 속 2026년 사이버 경계 최고조로 마무리",
+            "summary": "크리스마스 주간 중국 제3자 결제업체 50여 곳이 AI를 활용한 공격자들의 표적이 돼 한 곳은 수십만 달러의 손실을 입은 것으로 알려졌다. 같은 기간 일본·한국·싱가포르·호주에서도 수백만 명의 개인정보가 유출되는 데이터 유출 사고가 잇따랐다.",
+            "category": "tech",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+            "publishedAt": "2026-12-27T09:00:00-08:00"
+        },
+        {
+            "id": "6",
+            "title": "ISS 우주비행사들, 두 번째 우주유영서 냉각펌프 교체했지만 완전 복구는 실패",
+            "summary": "아닐 메논(NASA)과 조슈아 쿠트리크(캐나다우주국) 우주비행사가 지난 21일 고장난 ISS 냉각시스템 펌프를 교체하는 두 번째 우주유영을 진행했으나 암모니아 라인 재연결을 마치지 못해 작업이 끝나지 않았다. NASA는 이르면 다음 주 화요일 세 번째 우주유영을 통해 나머지 작업을 마무리할 계획이라고 밝혔다.",
+            "category": "science",
+            "source": "Phys.org",
+            "sourceUrl": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html",
+            "publishedAt": "2026-12-28T00:00:00-05:00"
+        },
+        {
+            "id": "7",
+            "title": "제임스웹, 행성상성운서 탄소 기반 분자군 첫 적외선 검출",
+            "summary": "제임스웹 우주망원경이 행성상성운 NGC 7027을 관측해 그동안 차가운 분자운에서 전파로만 검출되던 시아노치환 다환방향족탄화수소(CN-PAH) 계열 분자의 첫 적외선 증거를 포착했다. 동반 연구들은 이 적외선 신호가 중수소화 PAH와 구별되며, 이런 분자가 더 뜨겁고 에너지가 높은 환경에서도 존재할 수 있음을 시사한다고 밝혔다.",
+            "category": "science",
+            "source": "Phys.org",
+            "sourceUrl": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+            "publishedAt": "2026-12-28T00:00:00-05:00"
+        },
+        {
+            "id": "8",
+            "title": "몬헌·바이오하자드·역전재판 등, 캡콤 스토어 서울 용산서 2주간 열린다",
+            "summary": "게임피아가 12월 28일부터 내년 1월 10일까지 서울 용산 아이파크몰 리빙파크 3층 도파민 스테이션에서 캡콤 공식 팝업스토어 '캡콤 스토어 서울'을 연다. 몬스터헌터·바이오하자드·역전재판·스트리트파이터·프래그마타 등 주요 IP 상품과 대형 피규어가 전시·판매되며 구매 금액대별 증정품도 제공된다.",
+            "category": "gaming",
+            "source": "게임메카",
+            "sourceUrl": "https://www.gamemeca.com/view.php?gid=1786481",
+            "publishedAt": "2026-12-28T16:13:00+09:00"
+        },
+        {
+            "id": "9",
+            "title": "한국어 지원, 레이싱 신작 '드리프트 킹 2' 스팀 페이지 공개",
+            "summary": "개인 개발자 기오르기 아벨라슈빌리가 2022년작 '드리프트 킹'의 정식 후속작 '드리프트 킹 2'의 스팀 페이지를 공개하며 공식 한국어 인터페이스 지원을 밝혔다. 15개 오리지널 트랙과 76개 레이아웃, 28종 차량을 제공하며 드리프트 각도·라인·클리핑 포인트를 종합 평가하는 채점 방식과 온라인 협동 플레이를 지원하지만 출시 일정은 아직 발표되지 않았다.",
+            "category": "gaming",
+            "source": "게임메카",
+            "sourceUrl": "https://www.gamemeca.com/view.php?gid=1786488",
+            "publishedAt": "2026-12-28T16:40:00+09:00"
+        }
+    ]
+}
