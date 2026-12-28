@@ -2743,6 +2743,20 @@
         "skill-md"
       ],
       "addedAt": "2026-12-27"
+    },
+    {
+      "title": "not-fine",
+      "description": "에이전트가 '다 됐다'고 말한 결과물을 7가지 관점(숫자·오타·터치/접근성·로딩상태·용어 일관성·정렬 등)으로 다시 훑어 실사용자가 눈치챌 디테일을 잡아내는 SKILL.md. 의존성 없이 약 750토큰, MIT 라이선스.",
+      "icon": "🔍",
+      "category": "dev",
+      "url": "https://github.com/PedramNoSkill/not-fine",
+      "tags": [
+        "code-review",
+        "qa",
+        "polish",
+        "claude-code"
+      ],
+      "addedAt": "2026-12-28"
     }
   ]
 }
