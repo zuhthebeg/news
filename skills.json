@@ -2757,6 +2757,32 @@
         "claude-code"
       ],
       "addedAt": "2026-12-28"
+    },
+    {
+      "title": "Agent Skill Guard",
+      "description": "설치 전 SKILL.md·CLAUDE.md·.cursorrules·mcp.json을 스캔해 숨은 프롬프트 인젝션·자격증명 유출·크립토 주소 조작을 찾는 보안 감사 스킬.\n자동 스캐너 스크립트와 5대 위협 카테고리 체크리스트, SAFE/REVIEW/DANGEROUS 판정 포맷을 제공한다.",
+      "icon": "🛡️",
+      "category": "dev",
+      "url": "https://github.com/bgdnkor/agent-skill-guard",
+      "tags": [
+        "security",
+        "skill-vetting",
+        "prompt-injection"
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "title": "Survival Agent Skills",
+      "description": "자율 에이전트 운영 리스크를 막는 MIT 라이선스 스킬 6종 모음. MCP 보안 감사, PR 보안 리뷰, LLM API 비용 폭주를 막는 회로차단기, Solana 지갑 가드레일, 크립토 알림, 인보이스 대사를 다룬다.\ncocy.io에서는 자율 에이전트의 야간 API 과소비를 막는 cost circuit breaker 설계가 특히 쓸모 있다.",
+      "icon": "🧯",
+      "category": "dev",
+      "url": "https://github.com/pabloamazonantigravity/survival-agent-skills",
+      "tags": [
+        "cost-control",
+        "mcp-security",
+        "agent-ops"
+      ],
+      "addedAt": "2026-12-29"
     }
   ]
 }

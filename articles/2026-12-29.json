@@ -81,6 +81,33 @@
             "source": "게임메카",
             "sourceUrl": "https://www.gamemeca.com/view.php?gid=1786488",
             "publishedAt": "2026-12-28T16:40:00+09:00"
+        },
+        {
+            "id": "10",
+            "title": "코스모스3-엣지 OpenVINO판 공개 — CPU에서 돌아가는 4B 월드모델",
+            "summary": "[Edge] 엔비디아의 40억 매개변수 월드모델 Cosmos3-Edge(텍스트 타워+확산 디코더 혼합구조)를 인텔 공식 튜토리얼 방식대로 CPU 전용(Kaggle 커널, GPU 미사용)으로 OpenVINO IR 변환한 버전이 2026-12-28 공개됐다. 256x256·17프레임 고정 해상도 그래프로 텍스트→영상 추론이 가능하며, 라이선스는 OpenMDW-1.1로 NVIDIA가 Cosmos·Nemotron 계열에 적용 중인 상업 허용 라이선스(MIT·Apache 2.0에 준한다는 평가)다. cocy.io에서 쓸모: 서버 GPU 없이 CPU 환경에서 게임 배경·컷신 프로토타입용 영상 생성을 시험해볼 후보가 된다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/Nekodeus/cosmos3-edge-openvino",
+            "publishedAt": "2026-12-28T17:27:29.000Z"
+        },
+        {
+            "id": "11",
+            "title": "파라키트 TDT 0.6B 보이스커맨드 ONNX INT8판 공개",
+            "summary": "[Edge] 엔비디아 Parakeet TDT 0.6B v2를 짧은 음성 명령어(\"조명 켜줘\" 등)로 파인튜닝해 ONNX INT8로 변환한 모델이 2026-12-28 공개됐다. CC-BY-4.0 라이선스이며, 인텔 i5급 CPU 2코어에서 명령당 0.2~0.45초 응답을 제작자가 직접 측정해 공개했고 sherpa-onnx로 바로 구동된다. cocy.io에서 쓸모: 클라우드 API 호출 없이 게임·앱 내 음성 명령 인식을 로컬 CPU에서 처리하는 경량 ASR 후보로 검증할 수 있다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/Ctbartolillo/parakeet-tdt-0.6b-v2-voice-commands-onnx-int8",
+            "publishedAt": "2026-12-28T23:22:30.000Z"
+        },
+        {
+            "id": "12",
+            "title": "HTDemucs v4 CoreML판 공개 — 애플 실리콘에서 4-스템 음원 분리",
+            "summary": "[Tool] 메타의 음원 분리 모델 HTDemucs v4를 애플 CoreML(.mlpackage)로 변환해 아이폰·맥에서 보컬·베이스·드럼·기타 4종 스템을 분리하는 버전이 2026-12-28 공개됐다. MIT 라이선스이며 FP16(75MB)·FP32(98MB) 두 버전을 제공하고 PyTorch 대비 SNR 43~78dB로 수치 검증했다고 모델 카드에 명시했다. cocy.io에서 쓸모: 레퍼런스 음원에서 보컬을 제거하거나 스템을 분리해 게임 BGM 소재를 로컬 맥 환경에서 가공하는 데 쓸 수 있다.",
+            "category": "ai-tech",
+            "source": "Hugging Face",
+            "sourceUrl": "https://huggingface.co/loscrossos/htdemucs-v4-coreml",
+            "publishedAt": "2026-12-28T13:15:51.000Z"
         }
     ]
 }
